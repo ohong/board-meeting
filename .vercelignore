@@ -1,0 +1,13 @@
+.env*
+.eve/
+.output/
+.next/
+site/
+design/
+docs/
+exports/
+teaser-video/
+tests/
+*.tsbuildinfo
+hey.md
+papercuts.md

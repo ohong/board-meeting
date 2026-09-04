@@ -3,7 +3,7 @@
 /* oxlint-disable next/no-img-element -- Bundled archival portraits use a fixed crop in the Sites runtime. */
 
 import { useEffect, useRef } from 'react';
-import { Cable, Send } from 'lucide-react';
+import { Cable, LoaderCircle, Send } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
@@ -55,6 +55,8 @@ export function RoomMeetingScreen({
   guestThresholdVisible,
   draft,
   actionStatus,
+  isOpening,
+  isEnding,
   onDraft,
   onSend,
   onInvite,
@@ -68,6 +70,8 @@ export function RoomMeetingScreen({
   guestThresholdVisible: boolean;
   draft: string;
   actionStatus: string;
+  isOpening: boolean;
+  isEnding: boolean;
   onDraft: (value: string) => void;
   onSend: () => void;
   onInvite: () => void;
@@ -126,6 +130,7 @@ export function RoomMeetingScreen({
           <Button
             variant="outline"
             onClick={onInvite}
+            disabled={isEnding}
             className="h-10 rounded-lg border-white/18 bg-transparent px-3 text-[#f2eee6] hover:bg-white/8 hover:text-white"
           >
             <Cable className="size-4 text-[#7c9cff]" /> Invite your agent
@@ -133,9 +138,17 @@ export function RoomMeetingScreen({
           <Button
             variant="ghost"
             onClick={onEnd}
+            disabled={isOpening || isEnding}
             className="h-10 rounded-lg px-3 text-white/65 hover:bg-[#a54b34]/16 hover:text-[#ef8f7e]"
           >
-            End meeting
+            {isOpening || isEnding ? (
+              <LoaderCircle className="size-4 animate-spin" />
+            ) : null}
+            {isOpening
+              ? 'Hearing openings'
+              : isEnding
+                ? 'Preparing readout'
+                : 'End meeting'}
           </Button>
         </div>
       </header>
@@ -227,7 +240,8 @@ export function RoomMeetingScreen({
             ))}
             {pendingSpeaker ? (
               <div className="border-b border-[#d7d0c4] py-4 font-mono text-[0.68rem] text-[#68645c]">
-                {pendingSpeaker} · considering privately
+                {pendingSpeaker} ·{' '}
+                {isEnding ? 'preparing the readout' : 'considering privately'}
               </div>
             ) : null}
           </div>
@@ -248,12 +262,18 @@ export function RoomMeetingScreen({
                   }
                 }}
                 placeholder="Add context or call on someone with @"
+                disabled={isOpening || isEnding}
                 className="min-h-14 resize-none border-0 bg-transparent px-3 py-3 text-[0.95rem] shadow-none focus-visible:ring-0"
               />
               <Button
                 size="icon"
                 aria-label="Send message"
-                disabled={!draft.trim() || Boolean(pendingSpeaker)}
+                disabled={
+                  !draft.trim() ||
+                  Boolean(pendingSpeaker) ||
+                  isOpening ||
+                  isEnding
+                }
                 onClick={onSend}
                 className="m-2 size-10 shrink-0 rounded-full bg-[#171714] text-white hover:bg-[#3b3630]"
               >

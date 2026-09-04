@@ -12,7 +12,6 @@ import {
   Copy,
   Download,
   ExternalLink,
-  LoaderCircle,
   MessageCircle,
   Search,
   Share2,
@@ -39,9 +38,13 @@ import {
   findMember,
 } from '@/lib/board-data';
 import {
+  requestBoardTurn,
+  type BoardReadout,
+  type ClosingComment,
+} from '@/lib/board-runtime';
+import {
   registerBoardMeetingTools,
   type BoardMeetingPhase,
-  type BoardMeetingReadout,
   type BoardMeetingToolAdapter,
 } from '@/lib/webmcp';
 
@@ -54,40 +57,7 @@ type TranscriptMessage = {
 };
 
 type WebMcpStatus = 'checking' | 'ready' | 'unavailable' | 'error';
-
-const RECOMMENDATION =
-  'Keep a deliberately constrained free workspace for distribution. Gate high-cost collaboration and support, then run a 30-day cohort test against a time-boxed trial.';
-
-const READOUT: BoardMeetingReadout = {
-  recommendation: RECOMMENDATION,
-  options: [
-    'Keep the current free tier unchanged.',
-    'Replace free with a universal 14-day trial.',
-    'Keep a narrower free workspace and gate costly collaboration features.',
-  ],
-  agreement: [
-    'The discovery loop created by invited collaborators is worth protecting.',
-    'The current support burden is too high for an 18-person company.',
-    'The next move should be reversible and measured by behavior, not instinct.',
-  ],
-  tensions: [
-    'DHH favors a cleaner paid product; Daniel and Lulu place more weight on preserving distribution and trust.',
-    'A trial creates urgency, while a bounded free experience keeps the product easy to discover.',
-  ],
-  assumptions: [
-    'Invited collaborators create more downstream demand than self-created free workspaces.',
-    'Support cost can be reduced by changing entitlement before removing access.',
-  ],
-  openQuestions: [
-    'Which free-workspace behaviors actually predict a paid team six months later?',
-    'What share of support volume comes from active collaborators versus dormant accounts?',
-  ],
-  nextActions: [
-    'Segment free workspaces by acquisition value, support cost, and conversion behavior.',
-    'Prototype a limited free workspace that preserves invitation and sharing loops.',
-    'Run a 30-day cohort test with precommitted keep, change, and stop thresholds.',
-  ],
-};
+type RuntimeStatus = 'idle' | 'thinking' | 'live' | 'finalizing' | 'error';
 
 const INVITATION =
   'You are invited to the active board meeting on this page. Use its Site tools to inspect the meeting, join using the name you know yourself by, share any relevant context you already have, ask Daniel Ek one focused question about whether that evidence changes his view, and request a synthesis of the discussion. After I end the meeting, retrieve the final readout.';
@@ -96,15 +66,16 @@ function messageId() {
   return `message-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
 }
 
-function wait(milliseconds: number) {
-  return new Promise((resolve) => window.setTimeout(resolve, milliseconds));
-}
-
 function normalizeName(value: string) {
   return value.toLowerCase().replace(/[^a-z0-9]/g, '');
 }
 
-function summaryMarkdown(question: string, board: BoardMember[]) {
+function summaryMarkdown(
+  question: string,
+  board: BoardMember[],
+  readout: BoardReadout,
+  closingComments: ClosingComment[],
+) {
   const lines = (items: string[]) =>
     items.map((item) => `- ${item}`).join('\n');
   return [
@@ -114,25 +85,30 @@ function summaryMarkdown(question: string, board: BoardMember[]) {
     `**Board:** ${board.map((member) => member.name).join(', ')}`,
     '',
     '## Recommendation',
-    RECOMMENDATION,
+    readout.recommendation,
     '',
     '## What the board agreed on',
-    lines(READOUT.agreement),
+    lines(readout.agreement),
     '',
     '## Options considered',
-    lines(READOUT.options),
+    lines(readout.options),
     '',
     '## Tensions to preserve',
-    lines(READOUT.tensions),
+    lines(readout.tensions),
     '',
     '## Important assumptions',
-    lines(READOUT.assumptions),
+    lines(readout.assumptions),
     '',
     '## Open questions',
-    lines(READOUT.openQuestions),
+    lines(readout.openQuestions),
     '',
     '## Next actions',
-    lines(READOUT.nextActions),
+    lines(readout.nextActions),
+    '',
+    '## Closing views',
+    closingComments
+      .map(({ name, comment }) => `**${name}:** ${comment}`)
+      .join('\n\n'),
   ].join('\n');
 }
 
@@ -148,9 +124,11 @@ export function BoardApp() {
   const [draft, setDraft] = useState('');
   const [notice, setNotice] = useState('');
   const [inviteOpen, setInviteOpen] = useState(false);
-  const [agentWalkthroughRunning, setAgentWalkthroughRunning] = useState(false);
   const [webMcpStatus, setWebMcpStatus] = useState<WebMcpStatus>('checking');
   const [actionStatus, setActionStatus] = useState('');
+  const [runtimeStatus, setRuntimeStatus] = useState<RuntimeStatus>('idle');
+  const [readout, setReadout] = useState<BoardReadout | null>(null);
+  const [closingComments, setClosingComments] = useState<ClosingComment[]>([]);
 
   const phaseRef = useRef(phase);
   const selectedRef = useRef(selected);
@@ -159,6 +137,10 @@ export function BoardApp() {
   const transcriptRef = useRef(transcript);
   const guestRef = useRef(guest);
   const timersRef = useRef<number[]>([]);
+  const runtimeAbortRef = useRef<AbortController | null>(null);
+  const openingPositionsRef = useRef<Record<string, string>>({});
+  const openingsPendingRef = useRef(false);
+  const pendingSpeakerRef = useRef<string | null>(null);
 
   const selectedMembers = useMemo(
     () =>
@@ -188,6 +170,11 @@ export function BoardApp() {
     setGuest(value);
   }, []);
 
+  const setPendingSpeakerValue = useCallback((value: string | null) => {
+    pendingSpeakerRef.current = value;
+    setPendingSpeaker(value);
+  }, []);
+
   const replaceTranscript = useCallback((value: TranscriptMessage[]) => {
     transcriptRef.current = value;
     setTranscript(value);
@@ -206,6 +193,22 @@ export function BoardApp() {
     for (const timer of timersRef.current) window.clearTimeout(timer);
     timersRef.current = [];
   }, []);
+
+  const liveInput = useCallback(
+    (capability: Parameters<typeof requestBoardTurn>[0]['capability']) => ({
+      capability,
+      briefing: {
+        question: questionRef.current,
+        context: contextRef.current,
+      },
+      transcript: transcriptRef.current.slice(-32).map((message) => ({
+        speaker: message.speaker,
+        kind: message.kind,
+        text: message.text,
+      })),
+    }),
+    [],
+  );
 
   const selectedMemberForName = useCallback((value: string) => {
     const requested = normalizeName(value);
@@ -280,6 +283,14 @@ export function BoardApp() {
       if (!guestRef.current) {
         throw new Error('Join the meeting before addressing a board member.');
       }
+      if (openingsPendingRef.current) {
+        throw new Error(
+          'Wait for the independent opening positions before addressing a board member.',
+        );
+      }
+      if (pendingSpeakerRef.current) {
+        throw new Error(`${pendingSpeakerRef.current} already has the floor.`);
+      }
       const member = selectedMemberForName(memberName);
       if (!member) {
         throw new Error(`${memberName} is not a member of this board.`);
@@ -290,42 +301,74 @@ export function BoardApp() {
         speaker: guestRef.current,
         text: `To ${member.name}: ${text}`,
       });
-      setPendingSpeaker(member.name);
-      await wait(450);
-      if (phaseRef.current !== 'meeting') {
-        setPendingSpeaker(null);
-        throw new Error(
-          'The meeting ended before the board member could respond.',
+      setPendingSpeakerValue(member.name);
+      try {
+        const result = await requestBoardTurn(
+          {
+            ...liveInput('answerDirect'),
+            capability: 'answerDirect',
+            memberId: member.id,
+            prompt: text,
+            openingPosition: openingPositionsRef.current[member.id],
+          },
+          runtimeAbortRef.current?.signal,
         );
+        if (phaseRef.current !== 'meeting') {
+          throw new Error(
+            'The meeting ended before the board member could respond.',
+          );
+        }
+        appendMessage({
+          kind: 'board',
+          speaker: member.name,
+          memberId: member.id,
+          text: result.text,
+        });
+        return {
+          status: 'answered',
+          member: member.name,
+          response: result.text,
+        };
+      } finally {
+        setPendingSpeakerValue(null);
       }
-      appendMessage({
-        kind: 'board',
-        speaker: member.name,
-        memberId: member.id,
-        text: member.followUp,
-      });
-      setPendingSpeaker(null);
-      return {
-        status: 'answered',
-        member: member.name,
-        response: member.followUp,
-      };
     },
-    [appendMessage, selectedMemberForName],
+    // oxlint-disable-next-line react/react-compiler -- WebMCP requires stable imperative callbacks across ordinary renders.
+    [appendMessage, liveInput, selectedMemberForName, setPendingSpeakerValue],
   );
 
-  const requestSynthesis = useCallback(() => {
+  const requestSynthesis = useCallback(async () => {
     if (phaseRef.current !== 'meeting') {
       throw new Error('A synthesis requires an active meeting.');
     }
     if (!guestRef.current) {
       throw new Error('Join the meeting before requesting a synthesis.');
     }
-    const synthesis =
-      'The board agrees that support cost must fall and that the sharing loop has strategic value. The live disagreement is whether a trial or a narrower free workspace creates the better upgrade moment. The unresolved question is which free behaviors actually predict paid adoption.';
-    appendMessage({ kind: 'secretary', speaker: 'Secretary', text: synthesis });
-    return { status: 'added_to_transcript', synthesis };
-  }, [appendMessage]);
+    if (openingsPendingRef.current) {
+      throw new Error(
+        'Wait for the independent opening positions before requesting a synthesis.',
+      );
+    }
+    if (pendingSpeakerRef.current) {
+      throw new Error(`${pendingSpeakerRef.current} already has the floor.`);
+    }
+    setPendingSpeakerValue('Secretary');
+    try {
+      const result = await requestBoardTurn(
+        { ...liveInput('synthesis'), capability: 'synthesis' },
+        runtimeAbortRef.current?.signal,
+      );
+      appendMessage({
+        kind: 'secretary',
+        speaker: 'Secretary',
+        text: result.text,
+      });
+      return { status: 'added_to_transcript', synthesis: result.text };
+    } finally {
+      setPendingSpeakerValue(null);
+    }
+    // oxlint-disable-next-line react/react-compiler -- WebMCP requires stable imperative callbacks across ordinary renders.
+  }, [appendMessage, liveInput, setPendingSpeakerValue]);
 
   const getReadout = useCallback(() => {
     if (phaseRef.current !== 'summary') {
@@ -335,11 +378,16 @@ export function BoardApp() {
           'The final readout is not ready. The human chair must end the meeting first.',
       };
     }
-    if (guestRef.current) {
+    if (guestRef.current && readout) {
       setActionStatus(`Retrieved by ${guestRef.current}.`);
     }
-    return { ready: true as const, readout: READOUT };
-  }, []);
+    return readout
+      ? { ready: true as const, readout }
+      : {
+          ready: false as const,
+          message: 'The executive readout is still being prepared.',
+        };
+  }, [readout]);
 
   const inspectMeeting = useCallback(
     () => ({
@@ -397,7 +445,13 @@ export function BoardApp() {
     return () => controller.abort();
   }, [toolAdapter]);
 
-  useEffect(() => clearTimers, [clearTimers]);
+  useEffect(
+    () => () => {
+      clearTimers();
+      runtimeAbortRef.current?.abort();
+    },
+    [clearTimers],
+  );
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'auto' });
@@ -439,6 +493,15 @@ export function BoardApp() {
     contextRef.current = context.trim();
     setQuestion(cleanQuestion);
     clearTimers();
+    runtimeAbortRef.current?.abort();
+    const controller = new AbortController();
+    runtimeAbortRef.current = controller;
+    openingPositionsRef.current = {};
+    openingsPendingRef.current = true;
+    setReadout(null);
+    setClosingComments([]);
+    setActionStatus('Hearing independent opening positions…');
+    setRuntimeStatus('thinking');
     setGuestValue(null);
     setPhaseValue('meeting');
     const initial: TranscriptMessage[] = [
@@ -451,39 +514,61 @@ export function BoardApp() {
     ];
     replaceTranscript(initial);
 
-    selectedRef.current
+    const members = selectedRef.current
       .map(findMember)
-      .filter((member): member is BoardMember => Boolean(member))
-      .forEach((member, index, members) => {
-        const thinkingTimer = window.setTimeout(
-          () => {
-            setPendingSpeaker(member.name);
+      .filter((member): member is BoardMember => Boolean(member));
+
+    void Promise.allSettled(
+      members.map(async (member) => {
+        const result = await requestBoardTurn(
+          {
+            ...liveInput('formOpeningPosition'),
+            capability: 'formOpeningPosition',
+            memberId: member.id,
           },
-          280 + index * 680,
+          controller.signal,
         );
-        const messageTimer = window.setTimeout(
-          () => {
-            appendMessage({
-              kind: 'board',
-              speaker: member.name,
-              memberId: member.id,
-              text: member.opening,
-            });
-            setPendingSpeaker(
-              index === members.length - 1
-                ? null
-                : (members[index + 1]?.name ?? null),
-            );
-          },
-          620 + index * 680,
+        if (controller.signal.aborted || phaseRef.current !== 'meeting') return;
+        openingPositionsRef.current[member.id] = result.text;
+        appendMessage({
+          kind: 'board',
+          speaker: member.name,
+          memberId: member.id,
+          text: result.text,
+        });
+      }),
+    ).then((results) => {
+      if (controller.signal.aborted || phaseRef.current !== 'meeting') return;
+      openingsPendingRef.current = false;
+      const failures = results.filter(
+        (result) => result.status === 'rejected',
+      ).length;
+      if (failures) {
+        setRuntimeStatus('error');
+        setActionStatus(
+          `${failures} board ${failures === 1 ? 'member was' : 'members were'} unable to answer. You can still continue or start again.`,
         );
-        timersRef.current.push(thinkingTimer, messageTimer);
+        return;
+      }
+      setRuntimeStatus('live');
+      appendMessage({
+        kind: 'system',
+        speaker: 'Boardroom',
+        text: 'Every independent position is now on the record. The discussion is open.',
       });
+    });
   }
 
-  function sendHumanMessage() {
+  async function sendHumanMessage() {
     const text = draft.trim();
-    if (!text || pendingSpeaker) return;
+    if (
+      !text ||
+      pendingSpeaker ||
+      openingsPendingRef.current ||
+      runtimeStatus === 'finalizing'
+    ) {
+      return;
+    }
     appendMessage({ kind: 'human', speaker: 'You', text });
     setDraft('');
 
@@ -497,28 +582,110 @@ export function BoardApp() {
       explicitlyAddressed ??
       selectedMembers[boardTurns % selectedMembers.length];
     if (!member) return;
-    setPendingSpeaker(member.name);
-    const timer = window.setTimeout(() => {
+    setPendingSpeakerValue(member.name);
+    try {
+      const result = await requestBoardTurn(
+        {
+          ...liveInput(explicitlyAddressed ? 'answerDirect' : 'publicTurn'),
+          capability: explicitlyAddressed ? 'answerDirect' : 'publicTurn',
+          memberId: member.id,
+          prompt: text,
+          openingPosition: openingPositionsRef.current[member.id],
+        },
+        runtimeAbortRef.current?.signal,
+      );
       appendMessage({
         kind: 'board',
         speaker: member.name,
         memberId: member.id,
-        text: member.followUp,
+        text: result.text,
       });
-      setPendingSpeaker(null);
-    }, 520);
-    timersRef.current.push(timer);
+      setRuntimeStatus('live');
+    } catch (error) {
+      if (runtimeAbortRef.current?.signal.aborted) return;
+      setRuntimeStatus('error');
+      setActionStatus(
+        error instanceof Error
+          ? error.message
+          : 'The board member could not answer.',
+      );
+    } finally {
+      setPendingSpeakerValue(null);
+    }
   }
 
-  function endMeeting() {
+  async function endMeeting() {
+    if (runtimeStatus === 'finalizing') return;
+    if (openingsPendingRef.current) {
+      setActionStatus(
+        'Wait for every independent opening position before ending the meeting.',
+      );
+      return;
+    }
+    if (pendingSpeaker) {
+      setActionStatus(
+        `Let ${pendingSpeaker} finish before ending the meeting.`,
+      );
+      return;
+    }
     clearTimers();
-    setPendingSpeaker(null);
-    setPhaseValue('summary');
-    setActionStatus('Readout ready.');
+    setRuntimeStatus('finalizing');
+    setPendingSpeakerValue('Secretary');
+    setActionStatus('Preparing closing views and the executive readout…');
+    const controller = runtimeAbortRef.current ?? new AbortController();
+    runtimeAbortRef.current = controller;
+
+    try {
+      const comments = await Promise.all(
+        selectedMembers.map(async (member) => {
+          const result = await requestBoardTurn(
+            {
+              ...liveInput('closingComment'),
+              capability: 'closingComment',
+              memberId: member.id,
+              openingPosition: openingPositionsRef.current[member.id],
+            },
+            controller.signal,
+          );
+          return {
+            memberId: member.id,
+            name: member.name,
+            comment: result.text,
+          } satisfies ClosingComment;
+        }),
+      );
+      const finalReadout = await requestBoardTurn(
+        {
+          ...liveInput('readout'),
+          capability: 'readout',
+          closingComments: comments,
+        },
+        controller.signal,
+      );
+      setClosingComments(comments);
+      setReadout(finalReadout);
+      setPhaseValue('summary');
+      setRuntimeStatus('idle');
+      setActionStatus('Readout ready.');
+    } catch (error) {
+      if (controller.signal.aborted) return;
+      setRuntimeStatus('error');
+      setActionStatus(
+        error instanceof Error
+          ? error.message
+          : 'The board could not finish the readout. Please try again.',
+      );
+    } finally {
+      setPendingSpeakerValue(null);
+    }
   }
 
   function resetMeeting() {
     clearTimers();
+    runtimeAbortRef.current?.abort();
+    runtimeAbortRef.current = null;
+    openingPositionsRef.current = {};
+    openingsPendingRef.current = false;
     setPhaseValue('select');
     selectedRef.current = [];
     setSelected([]);
@@ -531,38 +698,9 @@ export function BoardApp() {
     setDraft('');
     setNotice('');
     setActionStatus('');
-  }
-
-  async function runAgentWalkthrough() {
-    if (agentWalkthroughRunning) return;
-    setAgentWalkthroughRunning(true);
-    setInviteOpen(false);
-    try {
-      joinMeeting('Codex');
-      await wait(360);
-      contributeToMeeting(
-        'One missing detail from prior research: invited free collaborators are 3.4× more likely to join a paid workspace within six months than self-created free accounts.',
-      );
-      await wait(460);
-      const target = selectedMemberForName('Daniel Ek') ?? selectedMembers[0];
-      if (target) {
-        await addressBoardMember(
-          target.name,
-          'Does that evidence change how aggressively you would narrow the free tier?',
-        );
-      }
-      await wait(320);
-      requestSynthesis();
-      setActionStatus('Codex completed the visible WebMCP walkthrough.');
-    } catch (error) {
-      setActionStatus(
-        error instanceof Error
-          ? error.message
-          : 'The walkthrough could not finish.',
-      );
-    } finally {
-      setAgentWalkthroughRunning(false);
-    }
+    setRuntimeStatus('idle');
+    setReadout(null);
+    setClosingComments([]);
   }
 
   async function copyInvitation() {
@@ -571,7 +709,13 @@ export function BoardApp() {
   }
 
   async function shareReadout() {
-    const text = summaryMarkdown(questionRef.current, selectedMembers);
+    if (!readout) return;
+    const text = summaryMarkdown(
+      questionRef.current,
+      selectedMembers,
+      readout,
+      closingComments,
+    );
     try {
       if (navigator.share) {
         await navigator.share({ title: 'Board meeting readout', text });
@@ -588,8 +732,16 @@ export function BoardApp() {
   }
 
   function downloadReadout() {
+    if (!readout) return;
     const blob = new Blob(
-      [summaryMarkdown(questionRef.current, selectedMembers)],
+      [
+        summaryMarkdown(
+          questionRef.current,
+          selectedMembers,
+          readout,
+          closingComments,
+        ),
+      ],
       { type: 'text/markdown;charset=utf-8' },
     );
     const url = URL.createObjectURL(blob);
@@ -619,6 +771,7 @@ export function BoardApp() {
             selectedMembers={selectedMembers}
             guest={guest}
             webMcpStatus={webMcpStatus}
+            runtimeStatus={runtimeStatus}
           />
         ) : null}
 
@@ -661,21 +814,25 @@ export function BoardApp() {
             transcript={transcript}
             guest={guest}
             pendingSpeaker={pendingSpeaker}
-            guestThresholdVisible={inviteOpen || agentWalkthroughRunning}
+            guestThresholdVisible={inviteOpen}
             draft={draft}
             actionStatus={actionStatus}
+            isOpening={runtimeStatus === 'thinking'}
+            isEnding={runtimeStatus === 'finalizing'}
             onDraft={setDraft}
-            onSend={sendHumanMessage}
+            onSend={() => void sendHumanMessage()}
             onInvite={() => setInviteOpen(true)}
-            onEnd={endMeeting}
+            onEnd={() => void endMeeting()}
           />
         ) : null}
 
-        {phase === 'summary' ? (
+        {phase === 'summary' && readout ? (
           <SummaryScreen
             question={question}
             selectedMembers={selectedMembers}
             guest={guest}
+            readout={readout}
+            closingComments={closingComments}
             actionStatus={actionStatus}
             onShare={shareReadout}
             onDownload={downloadReadout}
@@ -706,32 +863,20 @@ export function BoardApp() {
             <p className="text-sm leading-6 text-foreground/78">{INVITATION}</p>
           </div>
 
-          <div className="flex flex-col gap-2 sm:flex-row">
+          <div>
             <Button
               variant="outline"
-              className="h-11 flex-1 rounded-lg"
+              className="h-11 w-full rounded-lg"
               onClick={copyInvitation}
             >
               <Copy className="size-4" />
               Copy invitation
             </Button>
-            <Button
-              className="h-11 flex-1 rounded-lg bg-[#315edb] text-white hover:bg-[#274db6]"
-              onClick={runAgentWalkthrough}
-              disabled={agentWalkthroughRunning}
-            >
-              {agentWalkthroughRunning ? (
-                <LoaderCircle className="size-4 animate-spin" />
-              ) : (
-                <ArrowRight className="size-4" />
-              )}
-              Preview the handoff
-            </Button>
           </div>
           <p className="text-xs leading-5 text-muted-foreground">
-            The preview uses the same actions as the registered tools. In a
-            WebMCP-capable browser, your agent can perform the sequence
-            directly.
+            Paste the invitation into a compatible agent. It can inspect this
+            page, decide whether it has useful context, and participate through
+            the same actions you see in the room.
           </p>
         </DialogContent>
       </Dialog>
@@ -744,11 +889,13 @@ function BoardRail({
   selectedMembers,
   guest,
   webMcpStatus,
+  runtimeStatus,
 }: {
   phase: BoardMeetingPhase;
   selectedMembers: BoardMember[];
   guest: string | null;
   webMcpStatus: WebMcpStatus;
+  runtimeStatus: RuntimeStatus;
 }) {
   const webMcpCopy = {
     checking: 'Checking WebMCP',
@@ -867,7 +1014,9 @@ function BoardRail({
           {webMcpCopy}
         </div>
         <p className="mt-3 text-xs leading-5 text-white/38">
-          Interactive simulation · runtime target: Vercel Eve with GPT-5.6 Luna.
+          {runtimeStatus === 'error'
+            ? 'Live agent connection needs attention.'
+            : 'Live board · Vercel Eve · GPT-5.6 Luna.'}
         </p>
       </div>
     </aside>
@@ -1205,6 +1354,8 @@ function SummaryScreen({
   question,
   selectedMembers,
   guest,
+  readout,
+  closingComments,
   actionStatus,
   onShare,
   onDownload,
@@ -1213,6 +1364,8 @@ function SummaryScreen({
   question: string;
   selectedMembers: BoardMember[];
   guest: string | null;
+  readout: BoardReadout;
+  closingComments: ClosingComment[];
   actionStatus: string;
   onShare: () => void;
   onDownload: () => void;
@@ -1228,7 +1381,7 @@ function SummaryScreen({
               <p className="eyebrow">Meeting complete · Executive readout</p>
             </div>
             <h1 className="mt-4 font-serif text-[clamp(2.6rem,5vw,4.7rem)] leading-[0.96] tracking-[-0.045em]">
-              The free tier should change, not disappear.
+              {readout.headline}
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-7 text-muted-foreground">
               {question}
@@ -1252,7 +1405,7 @@ function SummaryScreen({
           <article className="bg-foreground p-6 text-background sm:p-8">
             <p className="eyebrow text-white/48">Recommendation</p>
             <p className="mt-5 font-serif text-2xl leading-9 tracking-[-0.025em] sm:text-3xl sm:leading-10">
-              {READOUT.recommendation}
+              {readout.recommendation}
             </p>
             <div className="mt-8 flex items-center gap-3 border-t border-white/10 pt-5">
               <div className="flex -space-x-2">
@@ -1275,31 +1428,31 @@ function SummaryScreen({
           <ReadoutSection
             number="01"
             title="What the board agreed on"
-            items={READOUT.agreement}
+            items={readout.agreement}
             className="bg-card"
           />
           <ReadoutSection
             number="02"
             title="Tensions to preserve"
-            items={READOUT.tensions}
+            items={readout.tensions}
             className="bg-[color:var(--signal)]/[0.055]"
           />
           <ReadoutSection
             number="03"
             title="Options considered"
-            items={READOUT.options}
+            items={readout.options}
             className="bg-card"
           />
           <ReadoutSection
             number="04"
             title="Important assumptions"
-            items={READOUT.assumptions}
+            items={readout.assumptions}
             className="bg-[color:var(--signal)]/[0.035]"
           />
           <ReadoutSection
             number="05"
             title="Open questions"
-            items={READOUT.openQuestions}
+            items={readout.openQuestions}
             className="bg-card"
           />
         </div>
@@ -1313,11 +1466,11 @@ function SummaryScreen({
               </h2>
             </div>
             <span className="hidden border px-3 py-1 font-mono text-xs text-muted-foreground sm:inline">
-              3 actions
+              {readout.nextActions.length} actions
             </span>
           </div>
           <ol className="mt-7 grid gap-3 md:grid-cols-3">
-            {READOUT.nextActions.map((action, index) => (
+            {readout.nextActions.map((action, index) => (
               <li
                 key={action}
                 className="border-t border-border bg-muted/35 p-4"
@@ -1334,24 +1487,29 @@ function SummaryScreen({
         <article className="mt-5 border bg-card p-6 sm:p-8">
           <p className="eyebrow">07 · Closing views</p>
           <div className="mt-5 divide-y">
-            {selectedMembers.map((member) => (
-              <div
-                key={member.id}
-                className="grid gap-3 py-5 first:pt-0 last:pb-0 sm:grid-cols-[180px_1fr]"
-              >
-                <div className="flex items-center gap-3">
-                  <img
-                    src={member.image}
-                    alt=""
-                    className="size-10 rounded-full object-cover object-top grayscale"
-                  />
-                  <p className="text-sm font-semibold">{member.name}</p>
+            {closingComments.map((closing) => {
+              const member = findMember(closing.memberId);
+              return (
+                <div
+                  key={closing.memberId}
+                  className="grid gap-3 py-5 first:pt-0 last:pb-0 sm:grid-cols-[180px_1fr]"
+                >
+                  <div className="flex items-center gap-3">
+                    {member ? (
+                      <img
+                        src={member.image}
+                        alt=""
+                        className="size-10 rounded-full object-cover object-top grayscale"
+                      />
+                    ) : null}
+                    <p className="text-sm font-semibold">{closing.name}</p>
+                  </div>
+                  <p className="text-sm leading-6 text-muted-foreground">
+                    {closing.comment}
+                  </p>
                 </div>
-                <p className="text-sm leading-6 text-muted-foreground">
-                  {member.followUp}
-                </p>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </article>
 

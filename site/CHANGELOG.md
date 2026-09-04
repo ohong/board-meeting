@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-09-04
+
+- Replaced deterministic board statements, direct replies, synthesis, closing views, and the executive readout with live calls to the selected Eve persona or secretary.
+- Added a server-only Sites proxy with strict request limits, member allowlisting, structured outputs, a two-minute turn deadline, and a protected Eve service credential that never reaches the browser.
+- Added best-effort cancellation and terminal reset for each short-lived Eve session so abandoned browser requests do not leave durable agent work behind.
+- Kept independent openings parallel, made live turn and readout progress visible in the room, and removed the preview action that fabricated personal-agent context.
+- Updated the share, download, and WebMCP readout paths to use the actual meeting result.
+
 ## 2026-09-03
 
 - Built a complete interactive Boardroom proof of concept in the default Sites stack.

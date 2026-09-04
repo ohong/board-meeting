@@ -1,5 +1,5 @@
-import { BoardApp } from "@/components/BoardApp";
+import { redirect } from "next/navigation";
 
 export default function Home() {
-  return <BoardApp />;
+  redirect("https://board-meeting.ohong2.chatgpt.site/");
 }

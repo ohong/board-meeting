@@ -11,7 +11,9 @@ export type BoardMeetingSnapshot = {
 };
 
 export type BoardMeetingReadout = {
+  headline: string;
   recommendation: string;
+  divided: boolean;
   options: string[];
   agreement: string[];
   tensions: string[];
@@ -28,7 +30,7 @@ export type BoardMeetingToolAdapter = {
     member: string,
     text: string,
   ) => Promise<{ status: string; member: string; response: string }>;
-  requestSynthesis: () => { status: string; synthesis: string };
+  requestSynthesis: () => Promise<{ status: string; synthesis: string }>;
   getReadout: () =>
     | { ready: false; message: string }
     | { ready: true; readout: BoardMeetingReadout };

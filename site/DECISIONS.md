@@ -1,5 +1,18 @@
 # Decisions
 
+## 2026-09-04 — Put Eve behind a server-to-server Sites proxy
+
+Decision made independently within the user's request to make every board member live through Vercel Eve and GPT-5.6 Luna.
+
+Two runtime approaches were considered:
+
+1. Call OpenAI directly from the Sites Worker. This is the shortest path to generated text, but it bypasses the researched Eve persona agents and would not meet the requested runtime contract.
+2. Keep the Sites-native interface and have a server-only route call a separately deployed Eve service. This adds one network boundary, but preserves the existing Site, keeps credentials out of browser code, and makes each response come from the selected declared persona or secretary.
+
+The second approach was selected. The browser sends bounded meeting context only to its same-origin Site route. That route allowlists capabilities and member IDs, applies a best-effort per-client rate limit, authenticates to the Eve service with a server-only credential, and rejects dispatcher failures instead of displaying them as advice. It accepts the selected child's structured `action.result` only after verifying that Eve requested and completed exactly one expected persona or secretary delegation. This preserves the already validated child result instead of asking the parent model to reproduce it. Every request starts a fresh Eve session; the active page remains the only owner of meeting state. The proxy terminally resets completed sessions and attempts cancellation before reset on timeout, transport abort, or failure.
+
+Direct browser-to-Eve calls were also rejected because they would expose a reusable service credential and make an eventual public proof of concept an unmetered model endpoint. Sites access control remains the outer audience boundary; the proxy limits are defense in depth, not production-grade billing or identity isolation.
+
 ## 2026-09-03 — Use an isolated Sites-native proof of concept
 
 Decision made independently from the user's explicit request to use the default Sites stack.

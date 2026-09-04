@@ -1,5 +1,33 @@
 # Decisions
 
+## 2026-09-04 — Restrict boardroom agents to supplied context and declared delegation
+
+**Status:** accepted
+**Decision maker:** Codex, independently within the authorized public boardroom runtime hardening.
+
+Each of the 38 agent roots explicitly disables `bash`, `read_file`, `write_file`, `web_fetch`, `web_search`, `todo`, `ask_question`, and `load_skill`. The root retains its existing root-copy `agent` disable. Only Eve's task lifecycle helpers and the 37 declared persona/secretary delegates remain; specialists answer from their packaged instructions and the supplied meeting context.
+
+We compared duplicating `disableTool()` definitions in every slot with re-exporting one shared removal sentinel. Both satisfy Eve's filesystem discovery and the rule that declared children do not inherit root tools. Re-exports preserve those explicit per-agent slots while centralizing the meaning of the restriction in `agent/lib/disabled-tool.ts`. Eve 0.51 discovery and build accept this pattern. Source-contract tests cover all 38 roots, and compiled-manifest inspection confirms each contains exactly `task_cancel` and `task_update`, with no shell, file, or network tools. These helpers remain available according to Eve's session-specific orchestration rules.
+
+## 2026-09-04 - Call OpenAI directly from every Eve boardroom agent
+
+**Status:** accepted
+**Decision maker:** Oscar requested a new OpenAI key and Luna for every agent; Codex independently chose the channel and delegation implementation within that scope.
+
+The root dispatcher and all 37 declared subagents use `defineAgent({ model: openai("gpt-5.6-luna"), reasoning: "low" })`. The existing `@ai-sdk/openai` dependency resolves `OPENAI_API_KEY` at runtime. The secretary follows the same model policy, while persona descriptions and researched instructions remain intact.
+
+We compared a direct provider key with the previous AI Gateway model strings authenticated through Vercel OIDC. Gateway/OIDC reduces provider-secret management and integrates with Vercel billing, but would not use the newly requested OpenAI key. Direct provider objects honor the user's explicit credential path and avoid Gateway routing for model generation; they require `OPENAI_API_KEY` on the Eve deployment. OIDC remains an independent inbound channel authenticator for trusted Vercel runtime callers.
+
+The Sites server calls the standard Eve channel using HTTP Basic username `boardroom-sites` and `BOARDROOM_EVE_PASSWORD`. Basic verification reads the password on each request, rejects missing/empty/whitespace-only configuration, and refuses failed Basic attempts before any fallback. OIDC follows it, then Eve's development-only authenticator. The shared service credential must stay server-side; it does not provide end-user or per-session ownership isolation. The health endpoint remains public by Eve design.
+
+For boardroom orchestration, we compared answering directly in the root with dispatching to the existing researched persona packages. Direct answering would save one orchestration model call, but bypass the selected specialist's instructions. The root instead delegates each `boardroom.v1` operation to exactly the requested declared persona or the secretary and waits for its result. Root-copy delegation is disabled. The HTTP client takes the typed payload from Eve's correlated child lifecycle and requires exactly one expected delegation; the root emits only an inert completion marker. This avoids asking a second model step to copy already validated JSON, which produced an `OUTPUT_SCHEMA_NOT_FULFILLED` failure in the first production smoke test.
+
+Eve 0.51 production evidence showed that `subagent.completed` and `action.result` initially carry admission receipts, followed by an early `session.waiting` while the child still works. We compared treating that first parking event as completion with correlating the requested call ID to the exact working task ID and expected child. The latter preserves the actual asynchronous lifecycle: only an anchored task-completion notification containing valid JSON, followed by a later `session.waiting`, releases the answer. Inline tool/subagent result envelopes remain supported, and correlated framework progress updates do not release an answer. Unknown or mismatched tasks, failed/cancelled outcomes, duplicate lifecycles, malformed output, and EOF before final parking fail closed. A replay of the captured production NDJSON returned the child's 657-character answer; 42 executable parser cases cover these boundaries. This replay validates the parser against observed production events, but a fresh deployed request remains necessary to verify the complete current system.
+
+The installed Eve 0.51.0 documentation and package require Node 24 or newer. The project engine now declares that minimum. The independently packaged `site/` app and generated `.eve`/`.output` trees are excluded from the root TypeScript project. We compared duplicating the Site's aliases and dependencies into the root with enforcing the existing project boundary. Duplication would make the root build understand an application it never bundles; exclusion keeps each deployable validated by its own successful build. Final local verification covered all 221 tests, targeted lint for changed root files, scoped Site lint, root and Site typechecking, 37-subagent discovery with no diagnostics, and successful Next, Sites, and Eve builds.
+
+The Vercel source upload follows the same boundary: it includes root runtime source and the complete `agent/` tree, while excluding the independently deployed Site, local build products, tests, design references, and media-generation artifacts. This avoids coupling backend releases to large unrelated assets without changing either application's runtime behavior.
+
 ## 2026-09-04 — Use the fal queue HTTP API for local video generation
 
 **Status:** accepted

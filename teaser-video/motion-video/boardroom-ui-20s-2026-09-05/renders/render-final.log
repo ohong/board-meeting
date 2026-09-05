@@ -1,0 +1,4 @@
+./node_modules/.bin/remotion render src/index.ts BoardroomWebsite renders/boardroom-ui-20s-final-master.mp4 --props={"withAudio":false} --codec=h264 --muted --crf=18 --pixel-format=yuv420p --image-format=png --color-space=bt709 --concurrency=4 --log=error
+
+
+ffmpeg -hide_banner -loglevel error -y -i renders/boardroom-ui-20s-final-master.mp4 -i public/audio/sizzle-mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -t 20 -movflags +faststart renders/boardroom-ui-20s-final.mp4

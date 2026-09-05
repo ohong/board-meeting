@@ -1,0 +1,44 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'teaser-video/motion-video/boardroom-20s-2026-09-05/renders/boardroom-20s-final.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.102
+    comment         : Made with Remotion 4.0.520
+  Duration: 00:00:20.00, start: 0.000000, bitrate: 1033 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1920x1080, 839 kb/s, 30 fps, 30 tbr, 90k tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc61.19.100 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 184 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:1 -> #0:0 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    comment         : Made with Remotion 4.0.520
+    encoder         : Lavf62.12.102
+  Stream #0:0(und): Audio: pcm_s16le, 192000 Hz, stereo, s16, 6144 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.28.102 pcm_s16le
+      handler_name    : SoundHandler
+[Parsed_loudnorm_0 @ 0x7701408b40]
+{
+	"input_i" : "-16.00",
+	"input_tp" : "-1.53",
+	"input_lra" : "3.80",
+	"input_thresh" : "-26.62",
+	"output_i" : "-16.40",
+	"output_tp" : "-2.19",
+	"output_lra" : "2.20",
+	"output_thresh" : "-26.78",
+	"normalization_type" : "dynamic",
+	"target_offset" : "0.40"
+}
+[out#0/null @ 0x77014083c0] video:0KiB audio:15008KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:20.10 bitrate=N/A speed=14.6x elapsed=0:00:01.37

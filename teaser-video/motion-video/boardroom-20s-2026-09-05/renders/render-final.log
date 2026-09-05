@@ -1,0 +1,9 @@
+./node_modules/.bin/remotion render src/index.ts BoardroomSizzle renders/boardroom-20s-final-master.mp4 --props={"withAudio":false} --codec=h264 --crf=18 --pixel-format=yuv420p --image-format=png --color-space=bt709 --concurrency=4 --log=error
+
+
+ffmpeg -hide_banner -loglevel error -y -i renders/boardroom-20s-final-master.mp4 -i public/audio/sizzle-mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -t 20 -movflags +faststart renders/boardroom-20s-final.mp4
+
+Master cleanup: Remotion emitted an audio stream despite withAudio=false. Removed this redundant stream by lossless remux:
+ffmpeg -hide_banner -loglevel error -y -i renders/boardroom-20s-final-master.mp4 -map 0:v:0 -c:v copy -an -movflags +faststart renders/boardroom-20s-final-master-silent.mp4
+mv renders/boardroom-20s-final-master-silent.mp4 renders/boardroom-20s-final-master.mp4
+ffprobe confirms the master has one video stream and no audio stream. Future renders also pass Remotion --muted explicitly. The final delivery maps video from the master and audio from the PCM mix, so this cleanup does not alter the delivered audio.

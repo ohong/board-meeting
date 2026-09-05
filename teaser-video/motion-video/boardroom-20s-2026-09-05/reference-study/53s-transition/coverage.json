@@ -1,0 +1,451 @@
+{
+  "frames": [
+    {
+      "path": "frames/frame-001.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 35.0,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 35.0,
+      "timestamp": "00:35.000",
+      "timestamp_seconds": 35.0
+    },
+    {
+      "path": "frames/frame-002.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 35.166666666666664,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 35.166666666666664,
+      "timestamp": "00:35.167",
+      "timestamp_seconds": 35.166666666666664
+    },
+    {
+      "path": "frames/frame-003.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 35.333333333333336,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 35.333333333333336,
+      "timestamp": "00:35.333",
+      "timestamp_seconds": 35.333333333333336
+    },
+    {
+      "path": "frames/frame-004.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 35.5,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 35.5,
+      "timestamp": "00:35.500",
+      "timestamp_seconds": 35.5
+    },
+    {
+      "path": "frames/frame-005.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 35.666666666666664,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 35.666666666666664,
+      "timestamp": "00:35.667",
+      "timestamp_seconds": 35.666666666666664
+    },
+    {
+      "path": "frames/frame-006.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 35.833333333333336,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 35.833333333333336,
+      "timestamp": "00:35.833",
+      "timestamp_seconds": 35.833333333333336
+    },
+    {
+      "path": "frames/frame-007.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 36.0,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 36.0,
+      "timestamp": "00:36.000",
+      "timestamp_seconds": 36.0
+    },
+    {
+      "path": "frames/frame-008.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 36.166666666666664,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 36.166666666666664,
+      "timestamp": "00:36.167",
+      "timestamp_seconds": 36.166666666666664
+    },
+    {
+      "path": "frames/frame-009.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 36.333333333333336,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 36.333333333333336,
+      "timestamp": "00:36.333",
+      "timestamp_seconds": 36.333333333333336
+    },
+    {
+      "path": "frames/frame-010.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 36.5,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 36.5,
+      "timestamp": "00:36.500",
+      "timestamp_seconds": 36.5
+    },
+    {
+      "path": "frames/frame-011.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 36.666666666666664,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 36.666666666666664,
+      "timestamp": "00:36.667",
+      "timestamp_seconds": 36.666666666666664
+    },
+    {
+      "path": "frames/frame-012.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 36.833333333333336,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 36.833333333333336,
+      "timestamp": "00:36.833",
+      "timestamp_seconds": 36.833333333333336
+    },
+    {
+      "path": "frames/frame-013.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 37.0,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 37.0,
+      "timestamp": "00:37.000",
+      "timestamp_seconds": 37.0
+    },
+    {
+      "path": "frames/frame-014.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 37.166666666666664,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 37.166666666666664,
+      "timestamp": "00:37.167",
+      "timestamp_seconds": 37.166666666666664
+    },
+    {
+      "path": "frames/frame-015.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 37.333333333333336,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 37.333333333333336,
+      "timestamp": "00:37.333",
+      "timestamp_seconds": 37.333333333333336
+    },
+    {
+      "path": "frames/frame-016.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 37.5,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 37.5,
+      "timestamp": "00:37.500",
+      "timestamp_seconds": 37.5
+    },
+    {
+      "path": "frames/frame-017.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 37.666666666666664,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 37.666666666666664,
+      "timestamp": "00:37.667",
+      "timestamp_seconds": 37.666666666666664
+    },
+    {
+      "path": "frames/frame-018.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 37.833333333333336,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 37.833333333333336,
+      "timestamp": "00:37.833",
+      "timestamp_seconds": 37.833333333333336
+    },
+    {
+      "path": "frames/frame-019.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 38.0,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 38.0,
+      "timestamp": "00:38.000",
+      "timestamp_seconds": 38.0
+    },
+    {
+      "path": "frames/frame-020.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 38.166666666666664,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 38.166666666666664,
+      "timestamp": "00:38.167",
+      "timestamp_seconds": 38.166666666666664
+    },
+    {
+      "path": "frames/frame-021.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 38.333333333333336,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 38.333333333333336,
+      "timestamp": "00:38.333",
+      "timestamp_seconds": 38.333333333333336
+    },
+    {
+      "path": "frames/frame-022.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 38.5,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 38.5,
+      "timestamp": "00:38.500",
+      "timestamp_seconds": 38.5
+    },
+    {
+      "path": "frames/frame-023.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 38.666666666666664,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 38.666666666666664,
+      "timestamp": "00:38.667",
+      "timestamp_seconds": 38.666666666666664
+    },
+    {
+      "path": "frames/frame-024.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 38.833333333333336,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 38.833333333333336,
+      "timestamp": "00:38.833",
+      "timestamp_seconds": 38.833333333333336
+    },
+    {
+      "path": "frames/frame-025.png",
+      "reasons": [
+        "dense"
+      ],
+      "requests": [
+        {
+          "reason": "dense",
+          "requested_timestamp_seconds": 39.0,
+          "selection": "requested_time"
+        }
+      ],
+      "seek_timestamp_seconds": 39.0,
+      "timestamp": "00:39.000",
+      "timestamp_seconds": 39.0
+    }
+  ],
+  "generated_at": "2026-09-05T15:47:13.622398+00:00",
+  "limitations": [
+    "Frames are discrete timestamp samples, not full-speed motion playback.",
+    "The contact sheet does not represent audio; listen to the source or extracted WAV.",
+    "Frames record requested positions separately from seek timestamps; non-endpoint seeks may quantize to nearby source frames.",
+    "The endpoint seek timestamp comes from ffprobe's last reported decodable frame PTS."
+  ],
+  "media_summary": {
+    "audio_codec": "aac",
+    "audio_duration_seconds": 52.736,
+    "audio_present": true,
+    "average_fps": 25.0,
+    "container_duration_seconds": 52.736,
+    "duration_seconds": 52.72,
+    "height": 1080,
+    "video_codec": "h264",
+    "video_duration_seconds": 52.72,
+    "width": 1920
+  },
+  "outputs": {
+    "audio": null,
+    "contact_sheet": "/Users/ohong/.codex/worktrees/2ad8/board-meeting/teaser-video/motion-video/boardroom-20s-2026-09-05/reference-study/53s-transition/contact-sheet.jpg",
+    "inventory": "/Users/ohong/.codex/worktrees/2ad8/board-meeting/teaser-video/motion-video/boardroom-20s-2026-09-05/reference-study/53s-transition/inventory.json"
+  },
+  "sampling": {
+    "dense_range_seconds": [
+      35.0,
+      39.0
+    ],
+    "dense_sample_fps": 6.0,
+    "endpoint": {
+      "endpoint_seek_preroll_seconds": 3.9062499723740984e-07,
+      "endpoint_seek_time_seconds": 52.679999609375,
+      "gap_from_video_duration_seconds": 0.03999999999999915,
+      "last_decodable_frame_pts_seconds": 52.68,
+      "last_decodable_frame_time_seconds": 52.68,
+      "method": "ffprobe tail show_frames",
+      "stream_start_time_seconds": 0.0,
+      "stream_time_base_seconds": 7.8125e-07,
+      "video_duration_seconds": 52.72
+    },
+    "explicit_times_seconds": [],
+    "overview_samples_requested": 0,
+    "unique_frames_extracted": 25
+  },
+  "schema_version": 1,
+  "source": "/Users/ohong/dev/board-meeting/teaser-video/reference-videos/reference-53s.mp4"
+}

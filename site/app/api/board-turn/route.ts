@@ -212,7 +212,7 @@ async function retireSession(
           ...(body ? { 'content-type': 'application/json' } : {}),
         },
         body,
-        redirect: 'error',
+        redirect: 'manual',
         signal: controller.signal,
       },
     );
@@ -324,7 +324,7 @@ export async function POST(request: Request) {
       body: JSON.stringify({
         message: JSON.stringify({ protocol: 'boardroom.v1', ...input }),
       }),
-      redirect: 'error',
+      redirect: 'manual',
       signal: controller.signal,
     });
     if (!sessionResponse.ok) {
@@ -340,7 +340,7 @@ export async function POST(request: Request) {
       `${configuration.url}/eve/v1/session/${encodeURIComponent(sessionId)}/stream`,
       {
         headers: { authorization: configuration.authorization },
-        redirect: 'error',
+        redirect: 'manual',
         signal: controller.signal,
       },
     );

@@ -1,0 +1,106 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "p02-chair-natural-speech",
+  "config": {
+    "shot_id": "p02-chair-natural-speech",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/doug-side-natural.png"
+    ],
+    "video_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/chair-side-performance.mp4"
+    ],
+    "duration": 10,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "A black-and-white live-action boardroom performance. Image 1 determines the people, room and EXACT camera framing. Doug Leone at right is the speaker; Brian Armstrong remains silent and blurred at left. Video 1 provides the actor's brisk conversational delivery, eyeline, restrained authority and speech-linked gestures, NOT his appearance. Use only Doug Leone's face from Image 1, older bald man with thin rectangular glasses. Reenact this as an actor speaking spontaneously to colleagues: confident, mildly impatient, dry and matter-of-fact. A natural older American male voice, slightly rough and resonant, with connected words, uneven stresses, soft breaths and relaxed consonants. Quicken the conversational cadence, about 220 words per minute. Avoid a word-by-word read or long pauses after punctuation. Start at 0.15s, finish by 9.3s. Say exactly: \"So urgently, in fact, it probably should have been addressed weeks ago. But that is spilt milk under the bridge. So why doesn't somebody tell me what they think is going on here?\" Run the first two clauses together, dismiss the mixed metaphor lightly, stress 'somebody' and make the last question slightly challenging. Natural coarticulation and synced lips. Gesture once as a consequence of the thought, then hands settle. Serious attentive face, no smile. Preserve the still's facial anatomy, shaded eye sockets, subtle wrinkles and skin texture. Single static camera shot, no cuts or viewpoint changes. Room tone and clear spoken dialogue only, no score or narration or subtitles."
+  },
+  "config_sha256": "4d490f53743b8e2fdec1b71cd3675cb48bac13235d10d162c42bb777bb33b79c",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/doug-side-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/doug-side-natural.png",
+      "content_type": "image/png",
+      "bytes": 1620768,
+      "sha256": "19a19cf856437230bca57862ec02bbbb742e515e641f227dd5653186ed95afb4",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa9391c/S8HtDjC7zp1QMX5Q3mNAS_doug-side-natural.png"
+    },
+    {
+      "kind": "video",
+      "role": "motion_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/chair-side-performance.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/chair-side-performance.mp4",
+      "content_type": "video/mp4",
+      "bytes": 160376,
+      "sha256": "de2ca8de255fedd5371e055fdade2665953512ca09df7095fd1105f98e00b515",
+      "duration_seconds": 2,
+      "url": "https://v3b.fal.media/files/b/0aa93933/kbsSX_CXDnj5v4wEChD_e_chair-side-performance.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 16456.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 12360.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 104.720953125,
+    "reserved_cents": 126,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 126,
+  "created_at": "2026-09-05T15:54:03.641Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "A black-and-white live-action boardroom performance. Image 1 determines the people, room and EXACT camera framing. Doug Leone at right is the speaker; Brian Armstrong remains silent and blurred at left. Video 1 provides the actor's brisk conversational delivery, eyeline, restrained authority and speech-linked gestures, NOT his appearance. Use only Doug Leone's face from Image 1, older bald man with thin rectangular glasses. Reenact this as an actor speaking spontaneously to colleagues: confident, mildly impatient, dry and matter-of-fact. A natural older American male voice, slightly rough and resonant, with connected words, uneven stresses, soft breaths and relaxed consonants. Quicken the conversational cadence, about 220 words per minute. Avoid a word-by-word read or long pauses after punctuation. Start at 0.15s, finish by 9.3s. Say exactly: \"So urgently, in fact, it probably should have been addressed weeks ago. But that is spilt milk under the bridge. So why doesn't somebody tell me what they think is going on here?\" Run the first two clauses together, dismiss the mixed metaphor lightly, stress 'somebody' and make the last question slightly challenging. Natural coarticulation and synced lips. Gesture once as a consequence of the thought, then hands settle. Serious attentive face, no smile. Preserve the still's facial anatomy, shaded eye sockets, subtle wrinkles and skin texture. Single static camera shot, no cuts or viewpoint changes. Room tone and clear spoken dialogue only, no score or narration or subtitles.",
+    "duration": 10,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa9391c/S8HtDjC7zp1QMX5Q3mNAS_doug-side-natural.png"
+    ],
+    "reference_video_urls": [
+      "https://v3b.fal.media/files/b/0aa93933/kbsSX_CXDnj5v4wEChD_e_chair-side-performance.mp4"
+    ]
+  },
+  "submit_started_at": "2026-09-05T15:54:06.356Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07246-ef3a-76a3-9d2e-a05effb71b9c",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07246-ef3a-76a3-9d2e-a05effb71b9c",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07246-ef3a-76a3-9d2e-a05effb71b9c/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07246-ef3a-76a3-9d2e-a05effb71b9c/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07246-ef3a-76a3-9d2e-a05effb71b9c",
+  "submitted_at": "2026-09-05T15:54:06.547Z",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa9393a/83AAmG0eOFMET3nV2Z3mR_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "83AAmG0eOFMET3nV2Z3mR_minimax-h3.mp4",
+        "file_size": 6723882
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is the older bald man in the right foreground in <Picture 1>, featuring shaded eye sockets, subtle wrinkles, distinct skin texture, thin rectangular glasses, a crisp white shirt, a dark tie, and a dark suit jacket, who also adopts the brisk conversational delivery, eyeline, and speech-linked gestures from <Video 1>.\n<Subject 2> is the blurred younger bald man in the left background in <Picture 1>, wearing glasses, a light button-up shirt, and a dark tie.\n<Picture 1> is the exact composition anchor and first frame for the target video, establishing the black-and-white boardroom environment, dramatic cinematic lighting, static camera framing, and the precise spatial layout of <Subject 1> and <Subject 2>.\n\nsummary:\n[keyframe completion + reference generation] The target video begins from <Picture 1> as its exact framing and composition anchor. In a single, static black-and-white shot, Doug Leone (<Subject 1>) sits in the right foreground of a boardroom, while Brian Armstrong (<Subject 2>) remains blurred and silent in the left background. Adopting the brisk conversational delivery and gestures from <Video 1>, <Subject 1> confidently and impatiently delivers a rapid, continuous monologue about an urgent issue. He makes a single emphatic hand gesture and maintains a serious, attentive expression without smiling. The audio consists only of his spoken dialogue and natural room tone, ending with his hands settling as he finishes his challenging question.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the target video completely retains his intrinsic older bald appearance, facial anatomy, skin texture, thin glasses, dark suit, and tie from <Picture 1>, while flawlessly incorporating the requested brisk conversational delivery and speech-linked hand gestures from <Video 1>.\n<Subject 2> (appears in [Shot 1]): fully_preserved - his blurred background presence, bald head, glasses, light shirt, and dark tie are kept completely intact and motionless as defined by <Picture 1>.\n<Picture 1> ([Shot 1] composition anchor): fully_preserved - the target video exactly maintains the static black-and-white boardroom framing, lighting contrast, subject placement, and exact spatial layout established by the image.\n\ndetailed_description:\nThe target video is in a black-and-white live-action boardroom style.\n\n[Shot 1] The shot begins anchored entirely by the exact composition of <Picture 1>. The camera is a completely static shot, maintaining a precise mid-shot framing throughout. In the sharp right foreground sits Doug Leone <Subject 1>, an older man defined by his bald head, shaded eye sockets, subtle deep wrinkles, and distinct skin texture. He wears thin rectangular glasses, a crisp white collared shirt, a dark tie, and a dark suit jacket, exuding a restrained authority. Over his right shoulder, sitting deeper in the left background, is Brian Armstrong <Subject 2>, intentionally blurred by the shallow depth of field. <Subject 2> is a younger bald man wearing glasses, a light button-up shirt, and a dark tie, functioning as a silent, motionless observer. The scene is lit with dramatic, soft cinematic lighting that highlights <Subject 1>'s facial anatomy and reflects sharply off his glasses and the metallic desk lamp base visible on the far right edge.\n\nThe audio opens with a quiet, natural room tone. Almost immediately, Doug Leone (S1) begins a brisk conversational delivery using a natural older American male voice that is slightly rough and resonant. His voice features connected words, uneven stresses, soft breaths, and relaxed consonants, spoken at a quickened cadence of roughly 220 words per minute. Displaying a confident, mildly impatient, and dry matter-of-fact demeanor, Doug Leone (S1) says, <d>[English] So urgently, in fact, it probably should have been addressed weeks ago. But that is spilt milk under the bridge.</d> He runs these first two clauses together smoothly without a long pause after the punctuation. As he lightly dismisses the mixed metaphor, he performs a single, decisive speech-linked gesture, bringing his hands up briefly as a physical consequence of the thought. His facial expression remains intensely serious and attentive, devoid of any smile, while his eyeline stays firmly fixed on an off-screen colleague.\n\nWithout breaking his authoritative gaze, Doug Leone (S1) continues with a slightly challenging edge, asking, <d>[English] So why doesn't somebody tell me what they think is going on here?</d> He places a prominent vocal stress on the word 'somebody', executing the line with perfectly natural coarticulation and synchronized lips. <Subject 2> remains completely silent and out of focus in the background, subtly reacting only with his still presence.\n\nImmediately after the final spoken word, the vocal performance ends and Doug Leone's (S1) lips meet in a relaxed closed position. In a continuous post-speech physical progression, the active conversational energy subsides as his hands deliberately lower and settle back down out of the frame. His jaw ceases all speaking motion, and his sharp, attentive gaze locks into a firm, motionless hold. The steady, quiet room tone continues seamlessly underneath this settling action, remaining the only audible sound through the final frames of the video.\n\noverall_soundscape:\nThe soundscape consists entirely of a quiet, natural boardroom tone and the clear, dry, spontaneous spoken dialogue of the main subject, characterized by soft breaths and a quickened conversational cadence, completely devoid of any additional sound effects or Foley.\n\nnon_diegetic_music:\nN/A",
+      "seed": 1750995812,
+      "timings": {
+        "inference": 14.535604088014225
+      }
+    },
+    "requestId": "01a07246-ef3a-76a3-9d2e-a05effb71b9c"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/p02-chair-natural-speech.mp4",
+  "output_sha256": "7fe86ce0d49c1fa245c4de826e08a6004aa21b715f078817a180bcd8bf9ce0e5",
+  "output_bytes": 6723882,
+  "generation_outcome": "succeeded",
+  "downloaded_at": "2026-09-05T15:55:56.287Z"
+}

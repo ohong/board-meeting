@@ -1,0 +1,135 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s10-interrupt",
+  "config": {
+    "shot_id": "s10-interrupt",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/interrupt-natural.png"
+    ],
+    "video_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s10-interrupt-motion.mp4"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav"
+    ],
+    "duration": 6,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Audio 1 supplies the chairman's voice timbre. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone leans forward to interrupt the reporting executive at screen LEFT, his raised right hand falls in a small dismissive gesture. Start already speaking with brisk, casually impatient cadence. Say exactly: \"Marc, it's a little early for all that. Just speak to me in plain English.\" Stress 'plain English', run the first sentence together. Finish by 4.7 seconds. Brian Armstrong remains silent and blurred behind him. Do not change the foreground bald head."
+  },
+  "config_sha256": "0620fa031ffa93b8ce3ecee3003b28863b041748ef1d12050ba19deb55c7fb0a",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/interrupt-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/interrupt-natural.png",
+      "content_type": "image/png",
+      "bytes": 1603022,
+      "sha256": "f2257e83ddfd5f7616b47cf945eb664cb860de49ec200f6e3aa628ab22314571",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa939e1/MgCm0Ae1zc80kGGZ2JFa7_interrupt-natural.png"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "content_type": "audio/wav",
+      "bytes": 1005558,
+      "sha256": "62a7d70a84da41586403708546d50aad1c356ec26c6b4df379b9d711c4da22c1",
+      "duration_seconds": 5.7,
+      "url": "https://v3b.fal.media/files/b/0aa939f8/FYzU4lVJTOvDfRfQl5ypt_doug-pilot-voice.wav"
+    },
+    {
+      "kind": "video",
+      "role": "motion_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s10-interrupt-motion.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s10-interrupt-motion.mp4",
+      "content_type": "video/mp4",
+      "bytes": 88823,
+      "sha256": "28f62610c933a95b4f1856e4f11eae36d27296bd9d096a610c1aa491c96c2de3",
+      "duration_seconds": 2.366667,
+      "url": "https://v3b.fal.media/files/b/0aa939f8/ebXzIbXiCMc6YyzD9F1Gk_s10-interrupt-motion.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 19647.8123825,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 15551.8123825,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 79.103624765,
+    "reserved_cents": 98,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 98,
+  "created_at": "2026-09-05T16:26:49.934Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Audio 1 supplies the chairman's voice timbre. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone leans forward to interrupt the reporting executive at screen LEFT, his raised right hand falls in a small dismissive gesture. Start already speaking with brisk, casually impatient cadence. Say exactly: \"Marc, it's a little early for all that. Just speak to me in plain English.\" Stress 'plain English', run the first sentence together. Finish by 4.7 seconds. Brian Armstrong remains silent and blurred behind him. Do not change the foreground bald head.",
+    "duration": 6,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa939e1/MgCm0Ae1zc80kGGZ2JFa7_interrupt-natural.png"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa939f8/FYzU4lVJTOvDfRfQl5ypt_doug-pilot-voice.wav"
+    ],
+    "reference_video_urls": [
+      "https://v3b.fal.media/files/b/0aa939f8/ebXzIbXiCMc6YyzD9F1Gk_s10-interrupt-motion.mp4"
+    ]
+  },
+  "submit_started_at": "2026-09-05T16:26:52.439Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07264-ef40-7392-a569-ea0ed00c0994",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-ef40-7392-a569-ea0ed00c0994",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-ef40-7392-a569-ea0ed00c0994/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-ef40-7392-a569-ea0ed00c0994/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07264-ef40-7392-a569-ea0ed00c0994",
+  "submitted_at": "2026-09-05T16:26:52.641Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a07264-ef40-7392-a569-ea0ed00c0994",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-ef40-7392-a569-ea0ed00c0994",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-ef40-7392-a569-ea0ed00c0994/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-ef40-7392-a569-ea0ed00c0994/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 73.17400002479553
+    }
+  },
+  "last_checked_at": "2026-09-05T16:33:06.594Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa939e7/Kl-j-o-eWclJ34vjfbgTO_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "Kl-j-o-eWclJ34vjfbgTO_minimax-h3.mp4",
+        "file_size": 3992227
+      },
+      "expanded_prompt": "subject_definitions:\n<Picture 1> is the first frame and composition anchor for [Shot 1], defining the exact boardroom layout, camera angle, lighting structure, and scale.\n<Subject 1> is the foreground chairman in <Picture 1>, a bald man with a lined, asymmetric face, wearing glasses, a black suit, a white shirt, and a red tie. The source video <Video 1> provides his restrained gestures, eyelines, and speech blocking.\n<Subject 2> is the blurred background executive in <Picture 1>, a bald man with glasses, wearing a light shirt and dark tie.\n<Audio 1> is the voice timbre reference for <Subject 1>'s voice, containing a man's spoken delivery.\n\nsummary:\n[keyframe completion + reference generation + audio reference] <Picture 1> anchors the exact composition of a photoreal black-and-white boardroom scene. <Subject 1> sits in the foreground, speaking with a brisk cadence and the voice timbre of <Audio 1>. Guided by the restrained performance blocking from <Video 1>, he leans forward and makes a dismissive gesture with his right hand to interrupt an off-screen executive. Behind him, <Subject 2> remains silent and blurred in the background.\n\nretention_analysis:\n<Picture 1> ([Shot 1] first frame and composition): fully_preserved - the target video exactly matches the precise framing, scale, room setting, and camera angle of the image, adapted into the requested photoreal black-and-white style.\n<Subject 1> (appears in [Shot 1]): fully_preserved - the foreground man retains his exact bald head, glasses, facial features, black suit, white shirt, and tie design from <Picture 1>, while accurately performing the restrained hand gestures and speech blocking referenced from <Video 1>.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the background man retains his bald appearance, glasses, light shirt, and dark tie, remaining completely blurred behind <Subject 1>.\n<Audio 1>: reference - the target audio references the voice timbre and vocal character of <Audio 1> for <Subject 1>'s newly generated spoken dialogue, without copying the source's original words.\n\ndetailed_description:\nThe target video is in a photoreal live-action black-and-white style, characterized by coherent dim room lighting that casts nuanced, cinematic shadows over the faces, bodies, and textured surfaces of the boardroom. The overall visual treatment emphasizes high-contrast monochromatic tones, bringing out the fine grain of the setting and the sharp details of the foreground subjects.\n\n[Shot 1] The shot begins from <Picture 1>, establishing an exact fixed composition of a tense boardroom environment. The camera remains locked in a static shot with no cuts or zooms, holding the precise framing and scale throughout the duration. <Subject 1>, the foreground chairman, dominates the right side of the frame in sharp, striking focus. He possesses a bald head, wire-rimmed glasses, a lined asymmetric face with shaded eyes, and is dressed formally in a dark black suit, a crisp white shirt, and a textured dark tie. Behind him in the midground, <Subject 2> remains completely silent and heavily blurred by the shallow depth of field, though his bald head, glasses, light-colored shirt, and dark tie are still discernible. At the extreme left edge of the frame, the out-of-focus shoulder and side profile of a reporting executive occupy the foreground space. The scene is immersed in a faint diegetic room tone, accompanied by the subtle rustling of cloth and paper. <Subject 1> (S1) immediately leans forward, shifting his body weight to interrupt the reporting executive off-screen left, speaking with a brisk, casually impatient cadence and a voice matching the timbre of the audio reference. Looking directly toward the executive rather than staring at the camera, <Subject 1> (S1) runs the first thought together and says, <d>[English] Marc, it's a little early for all that.</d> As he delivers this continuous sentence, his previously raised right hand falls downward in a small, restrained dismissive gesture, landing softly near the table edge. Maintaining his nuanced, tired facial muscles and authentic thoughtful hesitation, <Subject 1> (S1) stresses his next instruction with clear frustration, <d>[English] Just speak to me in plain English.</d> Throughout the brisk delivery, his lips synchronize accurately with the relaxed consonants and irregular stresses, conveying natural connected speech without any robotic declamation. Following the conclusion of the spoken dialogue, an observable physical transition occurs. <Subject 1>'s lips close tightly into a firm, expectant line, his jaw sets, and he shifts his posture slightly back from his aggressive forward lean. His right hand makes a minor readjustment on the table, completing the post-speech action, while his shaded eyes maintain an unbroken, demanding gaze on the left-side executive. <Subject 2> remains a perfectly still, blurred observer in the background, adding to the heavy atmosphere. The quiet room tone and faint ambient boardroom acoustics remain audible, echoing the tense silence that follows the interruption until the video's conclusion.\n\noverall_soundscape:\nFaint diegetic boardroom tone accompanied by subtle cloth and paper rustling, over which the foreground chairman delivers brisk, natural connected speech.\n\nnon_diegetic_music:\nN/A",
+      "seed": 2103946201,
+      "timings": {
+        "inference": 8.787931793980533
+      }
+    },
+    "requestId": "01a07264-ef40-7392-a569-ea0ed00c0994"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/s10-interrupt.mp4",
+  "output_sha256": "372b2c42fa20ed61e12d5e9e4b92d9c506c0168289a2b801a8767b426a43df16",
+  "output_bytes": 3992227,
+  "downloaded_at": "2026-09-05T16:33:33.180Z"
+}

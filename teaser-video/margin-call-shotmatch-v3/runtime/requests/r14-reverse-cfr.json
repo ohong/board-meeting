@@ -1,0 +1,123 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "r14-reverse-cfr",
+  "config": {
+    "shot_id": "r14-reverse-cfr",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/reverse-natural.png"
+    ],
+    "video_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/r14-reverse-cfr.mp4"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav"
+    ],
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Audio 1 supplies the chairman's voice timbre. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone at RIGHT continues a sentence in a brisk conversational flow, looking to screen LEFT in profile. Say exactly: \"who seems to have stumbled across this mess.\" Begin immediately at 0.1s, finish by 2.8s, then remain quietly attentive without smiling. Brian Armstrong and the anonymous woman behind stay silent and soft-focused. Preserve the table, glass, hands, wide camera angle, serious expression, dim natural skin lighting and blurred foreground head. Very small natural gesture and eyes shifting toward the analyst."
+  },
+  "config_sha256": "06c8444efc16e81ba90252df3e4c5fe345d927f12ce1de36f95b5c1484fe7f6c",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/reverse-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/reverse-natural.png",
+      "content_type": "image/png",
+      "bytes": 1583910,
+      "sha256": "6dc02d84177c6330f758024c75115238f9eb05e170fa9a3b711a912884bed546",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa93a87/cxDa7fnsN8lJ8TY_KwKsK_reverse-natural.png"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "content_type": "audio/wav",
+      "bytes": 1005558,
+      "sha256": "62a7d70a84da41586403708546d50aad1c356ec26c6b4df379b9d711c4da22c1",
+      "duration_seconds": 5.7,
+      "url": "https://v3b.fal.media/files/b/0aa93a70/kyC9dlPXDPthyh4lFDUEs_doug-pilot-voice.wav"
+    },
+    {
+      "kind": "video",
+      "role": "motion_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/r14-reverse-cfr.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/r14-reverse-cfr.mp4",
+      "content_type": "video/mp4",
+      "bytes": 53129,
+      "sha256": "013ad4c75bc014d7252840217377bf79fe3992341af132c419909c099222c821",
+      "duration_seconds": 2.166667,
+      "url": "https://v3b.fal.media/files/b/0aa93a87/BYQqGSWJdlQ58ui0LtQxO_r14-reverse-cfr.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 18155.8123825,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 14059.8123825,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 68.119624765,
+    "reserved_cents": 85,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 85,
+  "created_at": "2026-09-05T16:50:45.626Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Audio 1 supplies the chairman's voice timbre. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone at RIGHT continues a sentence in a brisk conversational flow, looking to screen LEFT in profile. Say exactly: \"who seems to have stumbled across this mess.\" Begin immediately at 0.1s, finish by 2.8s, then remain quietly attentive without smiling. Brian Armstrong and the anonymous woman behind stay silent and soft-focused. Preserve the table, glass, hands, wide camera angle, serious expression, dim natural skin lighting and blurred foreground head. Very small natural gesture and eyes shifting toward the analyst.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa93a87/cxDa7fnsN8lJ8TY_KwKsK_reverse-natural.png"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa93a70/kyC9dlPXDPthyh4lFDUEs_doug-pilot-voice.wav"
+    ],
+    "reference_video_urls": [
+      "https://v3b.fal.media/files/b/0aa93a87/BYQqGSWJdlQ58ui0LtQxO_r14-reverse-cfr.mp4"
+    ]
+  },
+  "submit_started_at": "2026-09-05T16:50:48.271Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a0727a-d8dd-7340-a3be-1168c2361dfa",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a0727a-d8dd-7340-a3be-1168c2361dfa",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a0727a-d8dd-7340-a3be-1168c2361dfa/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a0727a-d8dd-7340-a3be-1168c2361dfa/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a0727a-d8dd-7340-a3be-1168c2361dfa",
+  "submitted_at": "2026-09-05T16:50:48.699Z",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa93a76/uQtQUIlBq1afqdMC0B9iI_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "uQtQUIlBq1afqdMC0B9iI_minimax-h3.mp4",
+        "file_size": 2977252
+      },
+      "expanded_prompt": "subject_definitions:\n<Picture 1> is the keyframe of [Shot 1], showing a black-and-white photorealistic boardroom scene with attendees at a table.\n<Subject 1> is the black-and-white boardroom environment, including the dark table, notebook, pen, water glasses, and background lamp in <Picture 1>.\n<Subject 2> is the chairman (Doug Leone), a bald older man with glasses, wearing a dark suit, white shirt, and dark tie, whose visual identity is defined by <Picture 1>.\n<Subject 3> is the analyst (Brian Armstrong), a bald man with glasses, wearing a light shirt and dark tie, in <Picture 1>.\n<Subject 4> is the anonymous woman with dark hair tied back and a dark shirt in <Picture 1>.\n<Subject 5> is the heavily blurred foreground figure with short hair visible from the back in <Picture 1>.\n<Video 1> is the performance and pacing reference for the subjects' blocking, eyelines, speech cadence, and restrained gestures.\n<Audio 1> is the voice timbre reference for <Subject 2>'s voice.\n\nsummary:\n[keyframe completion + reference generation + audio reference] The target video begins from <Picture 1> as a static keyframe. In a black-and-white boardroom, <Subject 2> delivers a continuous line of dialogue, guided by the voice timbre of <Audio 1> and the pacing and restrained gestures from <Video 1>. The analyst <Subject 3>, the woman <Subject 4>, and the foreground figure <Subject 5> listen attentively in the fixed-composition shot.\n\nretention_analysis:\n<Picture 1> ([Shot 1] keyframe): fully_preserved - the exact black-and-white composition, identities, lighting, and framing are faithfully anchored by the image.\n<Subject 1> (appears in [Shot 1]): fully_preserved - the boardroom setting, table, props, and lighting are completely maintained.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the chairman's identity, bald head, glasses, dark suit, and tie are perfectly maintained, while his actions follow the requested performance.\n<Subject 3> (appears in [Shot 1]): fully_preserved - the analyst's appearance, clothing, and background positioning are kept exact.\n<Subject 4> (appears in [Shot 1]): fully_preserved - the woman's appearance and out-of-focus background presence are retained.\n<Subject 5> (appears in [Shot 1]): fully_preserved - the foreground blurry head remains in the exact same position and focus level.\n<Video 1> (performance and blocking): attribute_transfer - the eyelines, speech cadence, and restrained gestures are transferred to <Subject 2> without preserving the original actors' faces or colors.\n<Audio 1>: reference - the voice timbre and natural speaking style guide <Subject 2>'s dialogue, but the exact lexical content is user-authored and not copied.\n\ndetailed_description:\nThe target video is in a photorealistic live-action black-and-white style, characterized by coherent dim room lighting that casts natural shadows across faces and bodies.\n\n[Shot 1] The shot begins from <Picture 1>, establishing a static, wide-angle view of a serious boardroom environment, defined as <Subject 1>. The fixed composition frames a dark conference table in the lower half, featuring a notebook, pen, and glasses of water that reflect the subtle overhead light. On the far right sits the chairman, <Subject 2>, a bald older man wearing glasses, a well-tailored dark suit, a crisp white shirt, and a dark tie. In the midground to his left sits the analyst, <Subject 3>, a bald man with glasses, a light-colored button-up shirt, and a dark tie. Further left, slightly out of focus, is an anonymous woman, <Subject 4>, in a dark shirt with her dark hair pulled back. The extreme left foreground is occupied by <Subject 5>, the heavily blurred back of a figure's head and shoulders. Faint room tone and the subtle, organic rustle of cloth and paper establish the quiet, tense atmosphere. <Audio 1> supplies the mature, thoughtful voice timbre of the chairman. <Subject 2> (S1) immediately begins speaking in a brisk, natural conversational flow, looking toward screen left in profile. As his speech cadence syncs with the restrained, authentic gestures drawn from <Video 1>, the chairman, <Subject 2> (S1) says, <d>[English] who seems to have stumbled across this mess.</d> Throughout his delivery, <Subject 3>, <Subject 4>, and <Subject 5> remain completely silent, holding their softly focused, attentive postures. The dim natural skin lighting highlights nuanced, tired facial muscles, shaded eyes, and realistic head proportions on <Subject 2>. After the brief sentence finishes, <Subject 2> (S1) closes his lips securely, maintaining a quietly attentive, serious expression without smiling. His eyes shift slightly away from their previous focal point toward the analyst, accompanied by a very small, natural follow-through gesture of his hand settling carefully near the edge of the table, carrying the physical duration smoothly through the end of the continuous shot.\n\noverall_soundscape:\nFaint room tone, subtle cloth and paper sounds, and clear natural diegetic dialogue, with no music or narrator.\n\nnon_diegetic_music:\nN/A",
+      "seed": 1007634102,
+      "timings": {
+        "inference": 6.847152536000067
+      }
+    },
+    "requestId": "01a0727a-d8dd-7340-a3be-1168c2361dfa"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/r14-reverse-cfr.mp4",
+  "output_sha256": "fd555f034e35d1924791a1ec5ce48d1bb03f0c58fdcfe3cc867c40335214938a",
+  "output_bytes": 2977252,
+  "generation_outcome": "succeeded",
+  "downloaded_at": "2026-09-05T16:53:25.378Z"
+}

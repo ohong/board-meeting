@@ -1,0 +1,118 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s16-pair-wide",
+  "config": {
+    "shot_id": "s16-pair-wide",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/pair-wide-natural.png"
+    ],
+    "video_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s16-pair-wide-motion.mp4"
+    ],
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. SILENT REACTION SHOT. No one speaks. Marc Andreessen on RIGHT finishes lowering his gesturing hand to the table, settles back, then looks down at his report, with no smile. Daniel Ek on LEFT stays focused on the chairman offscreen LEFT. Small natural gaze changes and breathing, relaxed fingers resting on table; preserve exact original wide composition, spacing, papers, glassware and real physical head scale."
+  },
+  "config_sha256": "f8d515a5f70fa869a4ebc2416b4f8463721e0459f7df4ba18b1aea099adf60c7",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/pair-wide-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/pair-wide-natural.png",
+      "content_type": "image/png",
+      "bytes": 1617341,
+      "sha256": "669b18444165969ac9d26cd55b1e16d46cd80cf4dfa2813976052726e59046f4",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa93a30/wcqjAdCHDBoZNxDoMnIHL_pair-wide-natural.png"
+    },
+    {
+      "kind": "video",
+      "role": "motion_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s16-pair-wide-motion.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s16-pair-wide-motion.mp4",
+      "content_type": "video/mp4",
+      "bytes": 140693,
+      "sha256": "dd9a85fd66bed841300a8f32bfbfe1901e7ae8fbfb22f3f689f65f91e0dda0e3",
+      "duration_seconds": 2.7,
+      "url": "https://v3b.fal.media/files/b/0aa93a31/SaSv7y_J5hL9ekRpqAdHx_s16-pair-wide-motion.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 21678.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 17582.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 75.164953125,
+    "reserved_cents": 93,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 93,
+  "created_at": "2026-09-05T16:36:17.062Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. SILENT REACTION SHOT. No one speaks. Marc Andreessen on RIGHT finishes lowering his gesturing hand to the table, settles back, then looks down at his report, with no smile. Daniel Ek on LEFT stays focused on the chairman offscreen LEFT. Small natural gaze changes and breathing, relaxed fingers resting on table; preserve exact original wide composition, spacing, papers, glassware and real physical head scale.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa93a30/wcqjAdCHDBoZNxDoMnIHL_pair-wide-natural.png"
+    ],
+    "reference_video_urls": [
+      "https://v3b.fal.media/files/b/0aa93a31/SaSv7y_J5hL9ekRpqAdHx_s16-pair-wide-motion.mp4"
+    ]
+  },
+  "submit_started_at": "2026-09-05T16:36:19.721Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a0726d-9737-7dc1-a36b-68a55105c59b",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-9737-7dc1-a36b-68a55105c59b",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-9737-7dc1-a36b-68a55105c59b/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-9737-7dc1-a36b-68a55105c59b/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a0726d-9737-7dc1-a36b-68a55105c59b",
+  "submitted_at": "2026-09-05T16:36:19.924Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a0726d-9737-7dc1-a36b-68a55105c59b",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-9737-7dc1-a36b-68a55105c59b",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-9737-7dc1-a36b-68a55105c59b/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-9737-7dc1-a36b-68a55105c59b/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 73.23200011253357
+    }
+  },
+  "last_checked_at": "2026-09-05T16:40:13.632Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa93a20/uVTuLdfKHiedOaYf4T_VF_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "uVTuLdfKHiedOaYf4T_VF_minimax-h3.mp4",
+        "file_size": 3899992
+      },
+      "expanded_prompt": "subject_definitions:\n<Picture 1> is the first frame composition anchor of [Shot 1], showing a photorealistic black-and-white boardroom scene with two men seated at a table.\n<Subject 1> is Daniel Ek, the bald man wearing black-rimmed glasses, a dark suit jacket, a white shirt, and a dark tie seated on the left in <Picture 1>, whose performance blocking is derived from the woman on the left in <Video 1>.\n<Subject 2> is Marc Andreessen, the bald man wearing a dark suit jacket, a white shirt, and a patterned tie seated on the right in <Picture 1>, whose performance blocking is derived from the man on the right in <Video 1>.\n\nsummary:\n[keyframe completion + reference generation] The target video is a single continuous black-and-white shot anchoring exactly on <Picture 1>. <Subject 1> (Daniel Ek) sits quietly on the left side of the boardroom table, focused intently off-screen to the left, while <Subject 2> (Marc Andreessen) sits on the right. Following the silent performance blocking from <Video 1>, <Subject 2> finishes lowering his gesturing hand to the table, settles back into his leather chair, and shifts his tired gaze downward to look at his report.\n\nretention_analysis:\n<Picture 1> ([Shot 1] first frame): fully_preserved - the exact wide composition, black-and-white photorealistic style, physical head scale, character spacing, polished table, and glassware are perfectly preserved as the target video's opening state.\n<Subject 1> (appears in [Shot 1]): fully_preserved - the bald man with black-rimmed glasses, a dark suit, and a dark tie perfectly retains his intrinsic visual identity and spatial position while performing the quiet, observant reaction blocking guided by the source video.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the bald man in the dark suit and patterned tie perfectly retains his intrinsic visual identity and spatial position, accurately executing the hand-lowering, backward settling, and downward gaze shift blocking guided by the source video.\n\ndetailed_description:\nThe target video is in a photorealistic live-action black-and-white style, featuring coherent dim room lighting that casts natural, cinematic shadows across the faces, bodies, and the surrounding environment. \n\n[Shot 1] The shot begins directly from <Picture 1>, establishing a perfectly static, locked-off camera that preserves the exact original wide composition, authentic physical head scale, and character spacing within the quiet boardroom. On the left side of the frame sits <Subject 1> (Daniel Ek), a bald man wearing black-rimmed glasses, a dark suit jacket, a crisp white collared shirt, and a solid dark tie. To his right sits <Subject 2> (Marc Andreessen), another bald man dressed in a dark suit jacket, a white collared shirt, and a subtly patterned tie. The two men are positioned behind a long, dark, and highly polished conference table. The table's surface is detailed with authentic spatial relationships, holding two half-filled clear water glasses, a spiral notepad with a pair of reading glasses resting on it, a sleek pen, and multiple printed paper reports spaced neatly before them. The leather texture of their high-backed chairs provides a deep, solid background element.\n\nFollowing the performance blocking provided by <Video 1>, the entire duration unfolds as a tense, silent reaction shot where absolutely no one speaks. <Subject 1> anchors the left side of the composition, his body oriented slightly toward the center but his shaded eyes staying intently focused on an unseen chairman located off-screen to the left. He maintains a quiet, observant physical presence, his relaxed fingers resting motionlessly on the polished table surface. His performance is restrained, characterized only by small, natural gaze changes, the subtle rhythm of his quiet breathing with relaxed but silent lips, and the steady, unmoving posture of his head and neck.\n\nSimultaneously, <Subject 2> drives the primary movement on the right side of the frame. He smoothly finishes lowering his right hand from a previously held gesturing position, bringing it down carefully until his fingers make soft physical contact with the table next to his printed report. As his hand comes to a rest, <Subject 2> settles his body weight backward, sinking slightly deeper into the leather backrest of his chair. His facial muscles reflect a nuanced, tired tension, keeping his expression completely devoid of a smile. The dim room lighting accentuates his shaded eyes and the authentic asymmetry of his face. After settling his posture, <Subject 2> slowly shifts his eyeline downward, breaking his forward gaze to look directly at the papers resting on the table in front of him. The locked-off camera ensures no cuts, pans, or zooms disrupt the perfectly fixed composition. The natural ambient light continues to respond accurately to <Subject 2>'s subtle backward shift and downward gaze, highlighting the folds of his dark suit and the subtle texture of the patterned tie. The scene captures a profound sense of thoughtful hesitation and heavy silence, with both men completely avoiding looking at the camera. The video concludes with the two executives holding their respective quiet poses, with <Subject 1> watching the off-screen speaker and <Subject 2> staring down at his report in somber reflection.\n\noverall_soundscape:\nThe overall soundscape consists entirely of faint diegetic room tone, the subtle rustle of clothing as the men settle, and very quiet hand-to-table contact sounds, with absolutely no spoken dialogue, subtitles, or narrator.\n\nnon_diegetic_music:\nN/A",
+      "seed": 1103636131,
+      "timings": {
+        "inference": 7.425841996999225
+      }
+    },
+    "requestId": "01a0726d-9737-7dc1-a36b-68a55105c59b"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/s16-pair-wide.mp4",
+  "output_sha256": "abaad3480f850e587977c4c74e936020766556d439a2f0c989b02640272470a2",
+  "output_bytes": 3899992,
+  "downloaded_at": "2026-09-05T16:40:14.531Z"
+}

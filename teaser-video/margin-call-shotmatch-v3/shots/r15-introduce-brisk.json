@@ -1,0 +1,14 @@
+{
+  "shot_id": "r15-introduce-brisk",
+  "model": "minimax/h3-max/reference-to-video",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/pair-later-natural.png"
+  ],
+  "video_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s15-introduce-motion.mp4"
+  ],
+  "duration": 5,
+  "resolution": "768P",
+  "prompt_expansion_mode": "quality",
+  "prompt": "Image 1 supplies Marc Andreessen at right and Daniel Ek at left, the exact face angles, room, clothes, framing and dim natural lighting. Video 1 is a reference for the quick conversational reply and one brief indicating gesture. Retain Image 1 identities, not the original actors. Marc replies briskly and casually in ONE continuous connected breath: \"Certainly, that would be Sam Altman right here.\" No pause after 'certainly', no pause before 'right here', no elongated syllables. Natural American male voice with a resonant matter-of-fact tone. Begin at 0.1s, all nine words complete by 2.6s, then stay quiet. Lips move naturally in precise sync; speak like a real busy executive, not an announcer. His open hand briefly indicates the analyst offscreen LEFT and lowers by the end of the sentence. Daniel silently follows his eyeline. Serious subdued faces, no smiles. Exact same single camera shot, no cut or zoom. Black-and-white movie realism, natural room lighting and quiet ambience. Only that one spoken line, no music, captions or narrator."
+}

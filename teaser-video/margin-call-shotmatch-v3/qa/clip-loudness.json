@@ -1,0 +1,87 @@
+[
+  {
+    "shot": "p02-chair-natural-speech",
+    "lufs": "-17.17",
+    "true_peak": "-2.07"
+  },
+  {
+    "shot": "r14-reverse-cfr",
+    "lufs": "-17.73",
+    "true_peak": "-1.65"
+  },
+  {
+    "shot": "r15-introduce-brisk",
+    "lufs": "-18.33",
+    "true_peak": "-3.08"
+  },
+  {
+    "shot": "s01-arrival",
+    "lufs": "-54.97",
+    "true_peak": "-35.57"
+  },
+  {
+    "shot": "s02-walk",
+    "lufs": "-18.23",
+    "true_peak": "-5.36"
+  },
+  {
+    "shot": "s03-welcome",
+    "lufs": "-14.73",
+    "true_peak": "-0.58"
+  },
+  {
+    "shot": "s04-pair-listening",
+    "lufs": "-19.38",
+    "true_peak": "-3.68"
+  },
+  {
+    "shot": "s07-question",
+    "lufs": "-15.39",
+    "true_peak": "-0.52"
+  },
+  {
+    "shot": "s08-report",
+    "lufs": "-18.72",
+    "true_peak": "-3.28"
+  },
+  {
+    "shot": "s09-group",
+    "lufs": "-17.54",
+    "true_peak": "-3.45"
+  },
+  {
+    "shot": "s10-interrupt",
+    "lufs": "-15.90",
+    "true_peak": "-1.30"
+  },
+  {
+    "shot": "s12-sheet",
+    "lufs": "-16.89",
+    "true_peak": "-1.68"
+  },
+  {
+    "shot": "s15-introduce",
+    "lufs": "-18.03",
+    "true_peak": "-3.58"
+  },
+  {
+    "shot": "s16-pair-wide",
+    "lufs": "-57.92",
+    "true_peak": "-38.48"
+  },
+  {
+    "shot": "s18-closing",
+    "lufs": "-15.18",
+    "true_peak": "-0.40"
+  },
+  {
+    "shot": "r11-acknowledge",
+    "lufs": "-19.57",
+    "true_peak": "-5.24"
+  },
+  {
+    "shot": "r02-walk-image-only",
+    "lufs": "-18.53",
+    "true_peak": "-4.37"
+  }
+]

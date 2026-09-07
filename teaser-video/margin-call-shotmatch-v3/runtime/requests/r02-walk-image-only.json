@@ -1,0 +1,106 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "r02-walk-image-only",
+  "config": {
+    "shot_id": "r02-walk-image-only",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/walk-natural.png"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav"
+    ],
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Animate this exact black-and-white movie frame as a single natural lateral tracking shot in a boardroom. The older bald executive with thin rectangular glasses is Doug Leone; he walks toward screen RIGHT behind the seated bald executive Marc Andreessen in foreground. The camera pans right at Doug's walking speed. Marc leans down toward his table and passes out of the LEFT edge due to parallax, keeping his bald head and same face. Do not add any other person entering the frame; only the two existing men, their chairs and the wall. Doug takes two or three purposeful steps, gently moving his shoulders and arms, turns his head briefly toward the people seated offscreen. At 1.1 seconds he says in the natural low, quick older American voice of Audio 1, \"Please sit down.\" All speech ends by 2.5 seconds, with precise natural lips. Doug continues walking toward the right. Exact image identities and proportions, physically coherent soft dim room lighting, natural wrinkles, no portrait gaze, no smile, no face changes. No cuts, music, subtitles, logos or narrator. Quiet footsteps and chair rustle."
+  },
+  "config_sha256": "17580d8885bffc8425c695d40213db9631d370c59a377c040a974a2192a8a9a7",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/walk-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/walk-natural.png",
+      "content_type": "image/png",
+      "bytes": 1599919,
+      "sha256": "c65f59088a887104e9853202c6abae0174e288e15c37b5d5ced656e0b7d86414",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa93abb/d4fQC7LtVNzma3PlZ4hZR_walk-natural.png"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "content_type": "audio/wav",
+      "bytes": 1005558,
+      "sha256": "62a7d70a84da41586403708546d50aad1c356ec26c6b4df379b9d711c4da22c1",
+      "duration_seconds": 5.7,
+      "url": "https://v3b.fal.media/files/b/0aa93aa4/3nWLrU0Q2AJwjVWS8xSEq_doug-pilot-voice.wav"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 1992.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 0,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 40,
+    "reserved_cents": 54,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 54,
+  "created_at": "2026-09-05T16:59:20.343Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Animate this exact black-and-white movie frame as a single natural lateral tracking shot in a boardroom. The older bald executive with thin rectangular glasses is Doug Leone; he walks toward screen RIGHT behind the seated bald executive Marc Andreessen in foreground. The camera pans right at Doug's walking speed. Marc leans down toward his table and passes out of the LEFT edge due to parallax, keeping his bald head and same face. Do not add any other person entering the frame; only the two existing men, their chairs and the wall. Doug takes two or three purposeful steps, gently moving his shoulders and arms, turns his head briefly toward the people seated offscreen. At 1.1 seconds he says in the natural low, quick older American voice of Audio 1, \"Please sit down.\" All speech ends by 2.5 seconds, with precise natural lips. Doug continues walking toward the right. Exact image identities and proportions, physically coherent soft dim room lighting, natural wrinkles, no portrait gaze, no smile, no face changes. No cuts, music, subtitles, logos or narrator. Quiet footsteps and chair rustle.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa93abb/d4fQC7LtVNzma3PlZ4hZR_walk-natural.png"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa93aa4/3nWLrU0Q2AJwjVWS8xSEq_doug-pilot-voice.wav"
+    ]
+  },
+  "submit_started_at": "2026-09-05T16:59:22.273Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07282-afbc-7031-9612-6d7e88db65c6",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07282-afbc-7031-9612-6d7e88db65c6",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07282-afbc-7031-9612-6d7e88db65c6/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07282-afbc-7031-9612-6d7e88db65c6/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07282-afbc-7031-9612-6d7e88db65c6",
+  "submitted_at": "2026-09-05T16:59:22.456Z",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa93aaa/O0JpHO9EQs6_UWZ411Ksf_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "O0JpHO9EQs6_UWZ411Ksf_minimax-h3.mp4",
+        "file_size": 3227150
+      },
+      "expanded_prompt": "subject_definitions:\n<Picture 1> is the first frame of [Shot 1], showing a black-and-white view of two bald executives in a boardroom.\n<Subject 1> is the older bald executive in the midground of <Picture 1>, wearing thin rectangular glasses, a dark suit, a white shirt, and a dark tie.\n<Subject 2> is the seated bald executive in the foreground of <Picture 1>, wearing a dark suit and a light collared shirt.\n<Audio 1> is the voice timbre reference for <Subject 1>'s voice, featuring a low, quick older American male delivery.\n\nsummary:\n[keyframe completion + audio reference] The target video begins with <Picture 1>. <Subject 1> walks toward the right behind <Subject 2>, who leans down and moves out of the left frame due to a lateral tracking camera. <Subject 1> speaks using the voice timbre of <Audio 1>, asking unseen people to sit down, and continues his purposeful walk through the black-and-white boardroom.\n\nretention_analysis:\n<Picture 1> ([Shot 1] first frame): fully_preserved - the exact black-and-white composition, lighting, and relative placement of the two executives are used as the opening state.\n<Subject 1> (appears in [Shot 1]): fully_preserved - his bald head, thin rectangular glasses, dark suit, white shirt, and dark tie are exactly maintained as he walks and speaks.\n<Subject 2> (appears in [Shot 1]): fully_preserved - his bald head, dark suit, and light shirt are kept intact as he leans down and exits the left edge of the frame.\n<Audio 1>: reference - the older American male voice timbre and low, quick delivery style are referenced for <Subject 1>'s generated dialogue, without copying the source words.\n\ndetailed_description:\nThe target video is in a realistic black-and-white photographic style with soft, dim boardroom lighting, highlighting subtle facial wrinkles and the varied textures of the dark fabrics.\n[Shot 1] The shot begins directly from <Picture 1>, establishing a lateral tracking camera setup in a corporate boardroom. <Subject 1>, the older bald executive wearing thin rectangular glasses, a crisp white collared shirt, a dark tie, and a well-fitted dark suit, stands prominently in the midground, facing slightly toward the right. In the out-of-focus right foreground, <Subject 2>, the seated bald executive dressed in a dark suit and a light-colored collared shirt, occupies the lower portion of the frame. The background features a softly blurred dark wall adorned with indistinct framed artwork. Quiet, realistic room ambience, including the subtle rustle of a chair and the faint sound of leather shoes shifting on the floor, is audible. As the camera smoothly tracks to the right, perfectly matching <Subject 1>'s walking speed, he takes two or three purposeful, rhythmic steps toward the right side of the frame. The movement causes his shoulders and arms to swing gently and naturally, showcasing the fluid folding of his dark suit jacket. Simultaneously, driven by the strong parallax effect of the tracking camera, <Subject 2> leans downward toward his unseen table in the foreground. He steadily passes out of the left edge of the screen, maintaining his exact bald head structure and serious facial features as he exits the frame. <Subject 1> briefly turns his head away from his forward path, looking toward the unseen people seated off-screen to his right. The older bald executive <Subject 1> (S1), speaking in the low, quick, and commanding older American male voice profile of <Audio 1>, says, <d>[English] Please sit down.</d> As the final word ends, his lips close firmly into a serious, unsmiling expression, avoiding any direct portrait gaze with the camera lens. His head turns back to his original path. <Subject 1> continues his purposeful walk toward the right, with his physical proportions, facial wrinkles, and precise identity remaining entirely stable and perfectly preserved. The quiet, steady sound of his footsteps continues to echo lightly in the dim boardroom environment, carrying the scene's momentum as the camera maintains its lateral track until the video concludes.\n\noverall_soundscape:\nQuiet boardroom atmosphere with the subtle rustle of a chair, soft leather footsteps, and a single line of clear, low-pitched dialogue.\n\nnon_diegetic_music:\nN/A",
+      "seed": 1603251981,
+      "timings": {
+        "inference": 3.733447131991852
+      }
+    },
+    "requestId": "01a07282-afbc-7031-9612-6d7e88db65c6"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/r02-walk-image-only.mp4",
+  "output_sha256": "23f54f6728263144fae0a04755f32fa9a36a7f0506d02fa66da96ec34bede47f",
+  "output_bytes": 3227150,
+  "generation_outcome": "succeeded",
+  "downloaded_at": "2026-09-05T17:03:15.219Z"
+}

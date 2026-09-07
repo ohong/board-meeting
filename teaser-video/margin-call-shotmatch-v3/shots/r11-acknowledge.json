@@ -1,0 +1,14 @@
+{
+  "shot_id": "r11-acknowledge",
+  "model": "minimax/h3-max/reference-to-video",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/report-natural.png"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/marc-native-voice.wav"
+  ],
+  "duration": 5,
+  "resolution": "768P",
+  "prompt_expansion_mode": "quality",
+  "prompt": "Photoreal black-and-white movie shot with exactly Image 1's oblique row composition, identities, dark suits, dim room lighting and natural face proportions. Marc Andreessen at foreground RIGHT briefly looks up toward the chairman at screen LEFT and softly says one quick word: \"Okay.\" His native voice matches Audio 1, relaxed conversational American male, not narration. Start at 0.15s and finish the entire word by 0.6s. He then shuts his mouth and listens silently for the remaining four seconds, lowering his gaze briefly to his report and glancing up again. Daniel Ek directly beside him also listens with lips closed. No other person speaks. Modest natural blinks, breathing, subtle eyelines, hands resting on papers. No additional dialogue or narration whatsoever. Static single camera frame, no cuts or zooming. Real uneven skin, no shiny wax, no smile, no exaggerated nodding or gestures. Quiet room ambience only after the one short acknowledgement."
+}

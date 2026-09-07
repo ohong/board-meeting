@@ -1,0 +1,106 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s01-arrival",
+  "config": {
+    "shot_id": "s01-arrival",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/entrance-recast.png"
+    ],
+    "video_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s01-arrival-motion.mp4"
+    ],
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. No dialogue in this shot. Doug Leone at the center has just entered the crowded boardroom and walks several steps toward screen RIGHT behind the seated executives. Follow the video blocking: Dana White at far left turns and sits, Daniel Ek seen from behind settles into his chair, foreground executives briefly pass across and partially occlude Doug as he moves. Match Video 1's purposeful motion, crowded office depth and natural camera pan, retain Image 1 cast and outfits. The soft foreground is moving people, not an oversized stationary head. No smiling or posing. Soft footsteps, chair movement and cloth rustle only."
+  },
+  "config_sha256": "9ecb52eab9c09bf4f514e6a16948b097ee093c8ae1db458baec29a6d43cd5869",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/entrance-recast.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/entrance-recast.png",
+      "content_type": "image/png",
+      "bytes": 1680485,
+      "sha256": "b8c78c2d4528a2e20d2a9bb941f2f5e9fa64304a287f3212e598f6032ac739b1",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa93a47/vANXHy-IZImoi2ejI9kV3_entrance-recast.png"
+    },
+    {
+      "kind": "video",
+      "role": "motion_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s01-arrival-motion.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s01-arrival-motion.mp4",
+      "content_type": "video/mp4",
+      "bytes": 241072,
+      "sha256": "438e320517fd514f77042f7ef70aaa2a6838eb5e5310db3d61d41bae728fab39",
+      "duration_seconds": 3.8,
+      "url": "https://v3b.fal.media/files/b/0aa93a30/V7ZRfTSb5xpN5p2LFPbA8_s01-arrival-motion.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 29884.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 25788.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 91.576953125,
+    "reserved_cents": 111,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 111,
+  "created_at": "2026-09-05T16:40:05.636Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. No dialogue in this shot. Doug Leone at the center has just entered the crowded boardroom and walks several steps toward screen RIGHT behind the seated executives. Follow the video blocking: Dana White at far left turns and sits, Daniel Ek seen from behind settles into his chair, foreground executives briefly pass across and partially occlude Doug as he moves. Match Video 1's purposeful motion, crowded office depth and natural camera pan, retain Image 1 cast and outfits. The soft foreground is moving people, not an oversized stationary head. No smiling or posing. Soft footsteps, chair movement and cloth rustle only.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa93a47/vANXHy-IZImoi2ejI9kV3_entrance-recast.png"
+    ],
+    "reference_video_urls": [
+      "https://v3b.fal.media/files/b/0aa93a30/V7ZRfTSb5xpN5p2LFPbA8_s01-arrival-motion.mp4"
+    ]
+  },
+  "submit_started_at": "2026-09-05T16:40:08.612Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07271-153c-7360-84ec-8181a94d258d",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07271-153c-7360-84ec-8181a94d258d",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07271-153c-7360-84ec-8181a94d258d/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07271-153c-7360-84ec-8181a94d258d/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07271-153c-7360-84ec-8181a94d258d",
+  "submitted_at": "2026-09-05T16:40:08.834Z",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa93a35/Z7NlOtQGM54zP9RcscMSs_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "Z7NlOtQGM54zP9RcscMSs_minimax-h3.mp4",
+        "file_size": 3458009
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is Doug Leone, the older bald man in the center of <Picture 1> wearing a dark suit, tie, and glasses.\n<Subject 2> is Dana White, the bald man with a beard on the far left of <Picture 1> wearing a dark suit and an open white shirt.\n<Subject 3> is Daniel Ek, the bald man with a beard in the foreground left of <Picture 1>, seen from behind wearing a dark suit.\n<Picture 1> is the first frame and composition reference for [Shot 1], defining the black-and-white boardroom environment, cast identities, and camera scale.\n<Video 1> is the camera motion, blocking, and action staging reference for [Shot 1].\n\nsummary:\n[keyframe completion + reference generation] The target video is a single continuous black-and-white shot anchored by <Picture 1>. <Subject 1> enters the boardroom and walks toward the right, following the blocking from <Video 1>. Meanwhile, <Subject 2> turns and sits on the left, and <Subject 3> settles into his chair in the foreground. Moving foreground executives briefly pass across the frame, partially occluding <Subject 1>, matching the natural camera pan and crowded depth of <Video 1>.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the target preserves his bald head, glasses, dark suit, tie, tired facial features, and central placement from <Picture 1>.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the target preserves his bald head, beard, dark suit, open white shirt, and far-left placement from <Picture 1>.\n<Subject 3> (appears in [Shot 1]): fully_preserved - the target preserves his bald head, beard, dark suit, and foreground viewpoint from behind from <Picture 1>.\n<Picture 1> ([Shot 1] first frame): fully_preserved - the target preserves the exact cast identities, black-and-white medium, dim lighting, room architecture, and scale.\n<Video 1> ([Shot 1] camera motion and blocking): attribute_transfer - the camera pan, walking motion, and sitting actions from <Video 1> are applied to the cast and camera of the target video.\n\ndetailed_description:\nThe target video is in a photoreal live-action black-and-white style with coherent dim room lighting on faces and bodies.\n[Shot 1] The shot begins from <Picture 1>, establishing a crowded boardroom with an exact fixed composition. <Subject 1>, the older bald man wearing a dark suit, tie, and glasses, has just entered the boardroom at the center. Displaying nuanced tired facial muscles, face asymmetry, and shaded eyes, he walks several steps toward screen right behind the seated executives. At the same time, following the blocking from <Video 1>, <Subject 2>—the bald man with a beard in a dark suit and open white shirt at the far left—turns and sits down. In the soft foreground, <Subject 3>, the bald man with a beard seen from behind, settles into his chair. As <Subject 1> moves, soft moving foreground executives briefly pass across the screen and partially occlude him. The camera performs a natural pan matching the purposeful motion and crowded office depth of <Video 1>, keeping the composition continuous without any cuts or zooms. The characters exhibit accurate small gestures and restrained movements without smiling, posing, or staring at the camera. The scene is accompanied only by faint room tone, soft footsteps, chair movement, and cloth rustle. The shot concludes with <Subject 1> continuing his walk across the room.\n\noverall_soundscape:\nClear natural diegetic room tone, soft footsteps, chair movements, and cloth rustling, with no dialogue, music, or narrator present.\n\nnon_diegetic_music:\nN/A",
+      "seed": 2015024305,
+      "timings": {
+        "inference": 9.536929232999682
+      }
+    },
+    "requestId": "01a07271-153c-7360-84ec-8181a94d258d"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/s01-arrival.mp4",
+  "output_sha256": "4e96c36d7fdb4dc3f7b0a493f58fa1c31204e4c0714c4ee05d3bcabea940fde9",
+  "output_bytes": 3458009,
+  "generation_outcome": "succeeded",
+  "downloaded_at": "2026-09-05T16:47:07.111Z"
+}

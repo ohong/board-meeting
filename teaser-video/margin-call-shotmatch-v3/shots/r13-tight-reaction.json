@@ -1,0 +1,11 @@
+{
+  "shot_id": "r13-tight-reaction",
+  "model": "minimax/h3-max/reference-to-video",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/group-tight-natural.png"
+  ],
+  "duration": 5,
+  "resolution": "768P",
+  "prompt_expansion_mode": "quality",
+  "prompt": "Animate Image 1 as an understated SILENT reaction shot in a realistic black-and-white movie. EXACT existing identities, body shapes, head positions, tabletop geometry, camera framing and room lighting stay fixed. These people listen to a speaker OUTSIDE the frame. ALL visible mouths remain gently CLOSED throughout. No one on screen speaks, nods repeatedly, smiles or gestures to make a point. Only natural tiny eye movements, occasional blinks, breathing and small finger shifts. No camera movement, no zoom, no cut, no newly appearing people. Soft room hum only; no dialogue, voiceover, narration, music or captions. Sam Altman in sharp focus at CENTER holds his report and looks attentively to offscreen LEFT, a little anxious; he makes a small glance down at the paper and returns to the same left eyeline, no direct camera look. Dana White at left holds his chin, shifts only his eyes. Tobi Lutke stays cropped and blurred at extreme left. The anonymous man at right keeps knuckles at his mouth. Preserve the original tight analyst-centered composition. Skin and fabric are physically real with coherent dim light and natural facial asymmetry."
+}

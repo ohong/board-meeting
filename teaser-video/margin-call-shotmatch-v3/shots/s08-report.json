@@ -1,0 +1,14 @@
+{
+  "shot_id": "s08-report",
+  "model": "minimax/h3-max/reference-to-video",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/report-natural.png"
+  ],
+  "video_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s08-report-motion.mp4"
+  ],
+  "duration": 8,
+  "resolution": "768P",
+  "prompt_expansion_mode": "quality",
+  "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Marc Andreessen foreground RIGHT is the only speaker, a natural resonant middle-aged American male voice, slightly breathy and matter-of-fact, brisk rather than stiff. Daniel Ek beside him remains silent reading. Marc glances down then slightly toward the chairman offscreen LEFT as he reports. Say exactly: \"Mr. Leone, as I mentioned earlier, if you compare the figure at the top of page\u2014\" Stop abruptly as if interrupted, at about 5 seconds. After a half-second pause, say a short restrained \"Okay.\" Then after another half-second pause say a puzzled, questioning \"Sir?\" End quietly by 7.5 seconds. Natural linked syllables, no grand emphasis; lips stop during silence. Paper remains in hands and on table. Preserve oblique row perspective."
+}

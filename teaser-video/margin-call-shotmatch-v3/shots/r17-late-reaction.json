@@ -1,0 +1,11 @@
+{
+  "shot_id": "r17-late-reaction",
+  "model": "minimax/h3-max/reference-to-video",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/group-late-natural.png"
+  ],
+  "duration": 5,
+  "resolution": "768P",
+  "prompt_expansion_mode": "quality",
+  "prompt": "Animate Image 1 as an understated SILENT reaction shot in a realistic black-and-white movie. EXACT existing identities, body shapes, head positions, tabletop geometry, camera framing and room lighting stay fixed. These people listen to a speaker OUTSIDE the frame. ALL visible mouths remain gently CLOSED throughout. No one on screen speaks, nods repeatedly, smiles or gestures to make a point. Only natural tiny eye movements, occasional blinks, breathing and small finger shifts. No camera movement, no zoom, no cut, no newly appearing people. Soft room hum only; no dialogue, voiceover, narration, music or captions. Dana White in the center-left sits upright, BOTH HANDS resting on the table for the entire shot, quietly attentive. Never lift a hand to his chin. Tobi Lutke blurred foreground left looks DOWN at papers. Sam Altman center-right leans toward the table, worried focused eyes toward offscreen LEFT, then briefly shifts his weight. The anonymous far-right young man stays leaning on his knuckles. Natural stillness, different independent eye movements and no synchronized action. Preserve the tighter camera frame and real face texture."
+}

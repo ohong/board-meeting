@@ -1,0 +1,137 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "r02-walk-cast",
+  "config": {
+    "shot_id": "r02-walk-cast",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/walk-natural.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg"
+    ],
+    "video_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s02-walk-motion.mp4"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav"
+    ],
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Reenact the lateral walking and foreground occlusion of Video 1 using the exact cast of Image 1. Image 2 reinforces Marc Andreessen's BALD identity when he moves through the foreground. Doug Leone is the older BALD chairman with thin rectangular glasses, dark suit and white shirt, walking toward screen RIGHT behind seated executives. Marc Andreessen is the large BALD executive in the foreground: he must remain the same bald, heavyset man when the camera pan carries him from right to left. Never restore the original actor's face or add brown hair to Marc. All near-camera male executives are bald. Preserve Doug's same older face, glasses, head proportions, dim natural lighting and three-quarter profile. No new identifiable people appear. Camera tracks Doug gently sideways while a blurred bald foreground head briefly occludes him. Doug says naturally at 1.0s, in a quick quiet older American voice matching Audio 1, \"Please sit down.\" Finish at 2.2s, then continue moving purposefully. No other speech. Filmic black-and-white realism, no beauty fill, no waxy faces, small natural head movement. A single continuous moving shot with real depth, not a static portrait. No music, text, subtitles or narrator."
+  },
+  "config_sha256": "9f12ff8de65be2a1bcff5cdcc5b8ae5f8d4fe91caa04e89195996e3feea8f858",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/walk-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/walk-natural.png",
+      "content_type": "image/png",
+      "bytes": 1599919,
+      "sha256": "c65f59088a887104e9853202c6abae0174e288e15c37b5d5ced656e0b7d86414",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa93a93/IXZaqxMY-tZeTiiD3YH28_walk-natural.png"
+    },
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "content_type": "image/jpeg",
+      "bytes": 482690,
+      "sha256": "4e4adfdc325c757624e37d82831a45450e558a25e7ad766c656692c90c9424da",
+      "width": 1920,
+      "height": 2400,
+      "url": "https://v3b.fal.media/files/b/0aa93a93/PMlL3IRprtcS3qwYW_q4B_marc.jpeg"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "content_type": "audio/wav",
+      "bytes": 1005558,
+      "sha256": "62a7d70a84da41586403708546d50aad1c356ec26c6b4df379b9d711c4da22c1",
+      "duration_seconds": 5.7,
+      "url": "https://v3b.fal.media/files/b/0aa93a93/m9umT8cXgD64Kfd1DxMpS_doug-pilot-voice.wav"
+    },
+    {
+      "kind": "video",
+      "role": "motion_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s02-walk-motion.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s02-walk-motion.mp4",
+      "content_type": "video/mp4",
+      "bytes": 187627,
+      "sha256": "e967d8af1cdd177c01c3cae6dc1160ce6f3e801929a60c19bc1124c7735ed54f",
+      "duration_seconds": 3.033333,
+      "url": "https://v3b.fal.media/files/b/0aa93a7c/LMB_WUkPYjXl6CG5kpCSA_s02-walk-motion.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 29121.1407425,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 25025.1407425,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 90.050281485,
+    "reserved_cents": 110,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 110,
+  "created_at": "2026-09-05T16:52:45.809Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Reenact the lateral walking and foreground occlusion of Video 1 using the exact cast of Image 1. Image 2 reinforces Marc Andreessen's BALD identity when he moves through the foreground. Doug Leone is the older BALD chairman with thin rectangular glasses, dark suit and white shirt, walking toward screen RIGHT behind seated executives. Marc Andreessen is the large BALD executive in the foreground: he must remain the same bald, heavyset man when the camera pan carries him from right to left. Never restore the original actor's face or add brown hair to Marc. All near-camera male executives are bald. Preserve Doug's same older face, glasses, head proportions, dim natural lighting and three-quarter profile. No new identifiable people appear. Camera tracks Doug gently sideways while a blurred bald foreground head briefly occludes him. Doug says naturally at 1.0s, in a quick quiet older American voice matching Audio 1, \"Please sit down.\" Finish at 2.2s, then continue moving purposefully. No other speech. Filmic black-and-white realism, no beauty fill, no waxy faces, small natural head movement. A single continuous moving shot with real depth, not a static portrait. No music, text, subtitles or narrator.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa93a93/IXZaqxMY-tZeTiiD3YH28_walk-natural.png",
+      "https://v3b.fal.media/files/b/0aa93a93/PMlL3IRprtcS3qwYW_q4B_marc.jpeg"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa93a93/m9umT8cXgD64Kfd1DxMpS_doug-pilot-voice.wav"
+    ],
+    "reference_video_urls": [
+      "https://v3b.fal.media/files/b/0aa93a7c/LMB_WUkPYjXl6CG5kpCSA_s02-walk-motion.mp4"
+    ]
+  },
+  "submit_started_at": "2026-09-05T16:52:49.157Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a0727c-b081-7dd0-bd91-f5a4ac9162aa",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a0727c-b081-7dd0-bd91-f5a4ac9162aa",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a0727c-b081-7dd0-bd91-f5a4ac9162aa/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a0727c-b081-7dd0-bd91-f5a4ac9162aa/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a0727c-b081-7dd0-bd91-f5a4ac9162aa",
+  "submitted_at": "2026-09-05T16:52:49.438Z",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa93a9c/hGvGhc3v1Cr3mx_fe5QXg_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "hGvGhc3v1Cr3mx_fe5QXg_minimax-h3.mp4",
+        "file_size": 3176071
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is Doug Leone, the older bald man in <Picture 1>, wearing thin rectangular glasses, a dark suit jacket, a white collared shirt, and a dark tie.\n<Subject 2> is Marc Andreessen, the large, heavyset bald man visible in the foreground of <Picture 1> and detailed in <Picture 2>, wearing a black sweater over a white collared shirt.\n<Video 1> is the camera motion, pacing, and foreground occlusion reference for the target video.\n<Audio 1> is the voice timbre reference for <Subject 1>'s dialogue, sharing an older American vocal quality.\n\nsummary:\n[reference generation + audio reference] The target video features <Subject 1> walking laterally across a room, tracked by the camera using the motion and depth structure from <Video 1>. During the walk, he is briefly occluded in the foreground by <Subject 2>. <Subject 1> speaks a brief line of dialogue guided by the voice timbre of <Audio 1>.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - Doug Leone's older bald face, thin rectangular glasses, dark suit, white shirt, and head proportions are preserved as he performs the target lateral walk.\n<Subject 2> (appears in [Shot 1]): fully_preserved - Marc Andreessen's large bald head and heavyset features are preserved while he serves as the foreground occlusion element.\n<Video 1> (camera motion and occlusion structure): attribute_transfer - The lateral tracking camera motion, walking pacing, and spatial occlusion structure from <Video 1> are applied to <Subject 1> and <Subject 2>.\n<Audio 1>: reference - <Audio 1> guides the older American voice timbre and quick, quiet delivery of <Subject 1>'s spoken dialogue, but its original lexical content is not reused.\n\ndetailed_description:\nThe target video is in a filmic black-and-white realism style, characterized by dim natural lighting, deep shadows, and a raw, unpolished photographic texture with no beauty fill or waxy skin tones.\n[Shot 1] The continuous tracking shot opens by establishing a deep, layered corporate environment in crisp monochrome. In the midground, <Subject 1>, an older bald chairman wearing thin rectangular glasses, a tailored dark suit jacket, a crisp white collared shirt, and a dark tie, is captured in a three-quarter profile. He is walking purposefully toward screen right, his posture upright and authoritative. He passes behind the dark, out-of-focus silhouettes of several seated bald executives, establishing a strong sense of three-dimensional depth. The camera tracks gently sideways to the right, matching his walking pace. In the immediate foreground, very close to the lens, <Subject 2>—a large, heavyset bald executive wearing a dark black sweater over a white collared shirt—anchors the right side of the frame. Because <Subject 2> is so close to the camera, his bald head and heavy shoulders are softly blurred by the shallow depth of field. As the camera tracks to the right to follow the chairman, this horizontal motion carries the massive foreground form of <Subject 2> from screen right to screen left. During this dynamic parallax shift, <Subject 2>'s large blurred head briefly but completely occludes <Subject 1>. The shot's audio environment begins with quiet, natural office ambience, capturing the subtle rustle of clothing and the steady, muted thud of leather shoes on the floor. As <Subject 1> emerges from behind the heavy foreground occlusion, he maintains his forward momentum, exhibiting small, natural head movements that catch the dim overhead light on his glasses and bald scalp. Establishing his vocal presence with a quick, quiet, older American voice that references the timbre of <Audio 1>, <Subject 1> (S1) speaks naturally without breaking his stride, <d>[English] Please sit down.</d> The ambient office acoustics subtly support his brief, understated command. Instantly after the final word is spoken, <Subject 1> firmly closes his lips, settling his jaw into a serious, composed expression, while his eyes remain fixed on an unseen destination off-screen to the right. He does not slow down; instead, his shoulders shift slightly as he continues his determined lateral walk past the remaining seated figures. The camera steadily glides alongside him, preserving the rich contrast and spatial depth. The quiet room tone and the rhythmic sound of his retreating footsteps linger as the sole remaining audio through the final frames of the shot.\n\noverall_soundscape:\nThe target video features a quiet, naturalistic office ambience with the subtle sounds of footsteps and clothing movement, punctuated only by a brief line of spoken dialogue matching the voice timbre of <Audio 1>.\n\nnon_diegetic_music:\nN/A",
+      "seed": 1903896160,
+      "timings": {
+        "inference": 9.877377833996434
+      }
+    },
+    "requestId": "01a0727c-b081-7dd0-bd91-f5a4ac9162aa"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/r02-walk-cast.mp4",
+  "output_sha256": "0969961e1b505fc36929166b52f1c41a6df7f6ce9c3228631114c25c9624c503",
+  "output_bytes": 3176071,
+  "generation_outcome": "succeeded",
+  "downloaded_at": "2026-09-05T16:56:21.661Z"
+}

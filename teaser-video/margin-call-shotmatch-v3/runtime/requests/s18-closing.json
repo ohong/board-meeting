@@ -1,0 +1,135 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s18-closing",
+  "config": {
+    "shot_id": "s18-closing",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/closing-natural.png"
+    ],
+    "video_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s18-closing-motion.mp4"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav"
+    ],
+    "duration": 15,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Audio 1 supplies the chairman's voice timbre. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone sits at the head of the table and talks to the young analyst off camera. Warmly challenging, casually authoritative, quick and fluid. A brief acknowledgement then a continuous thought. Say exactly: \"Oh, Mr. Altman, you're here. Good morning. Maybe you could tell me what you think is going on here. And please, speak as you might to a young child or a golden retriever. It wasn't brains that got me here. I can assure you of that.\" Begin at 0.1s, complete by 14.5s. Run clauses together with varied stress, small natural breaths, a dry almost-smile only on 'golden retriever', then slight head tilt and quick confident final sentence. Two small loose palm-up gestures timed to the meaning, with relaxed resting hands between them."
+  },
+  "config_sha256": "be8f8c5f6cf82a9073b5e9528deee51a22480d3cb69bd9d2d4bda8d09222996d",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/closing-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/closing-natural.png",
+      "content_type": "image/png",
+      "bytes": 1657459,
+      "sha256": "f6e8b450b52a6f319789baabc5e8035949020ec47a8fd7177b49f82ae90ebfa7",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa939f8/orBfUfLEe9bJ3HDCV6erk_closing-natural.png"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "content_type": "audio/wav",
+      "bytes": 1005558,
+      "sha256": "62a7d70a84da41586403708546d50aad1c356ec26c6b4df379b9d711c4da22c1",
+      "duration_seconds": 5.7,
+      "url": "https://v3b.fal.media/files/b/0aa939e1/99eaQCjL6Gi6d_akiuqIB_doug-pilot-voice.wav"
+    },
+    {
+      "kind": "video",
+      "role": "motion_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s18-closing-motion.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s18-closing-motion.mp4",
+      "content_type": "video/mp4",
+      "bytes": 104942,
+      "sha256": "adfbd2f60cdb90577ec94d30b57a1ab1032748f4da9e73de5d0c524310b28ae1",
+      "duration_seconds": 3,
+      "url": "https://v3b.fal.media/files/b/0aa939f9/cWnFVAbwuVjbJk2L6c7Oh_s18-closing-motion.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 24372.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 20276.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 160.552953125,
+    "reserved_cents": 187,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 187,
+  "created_at": "2026-09-05T16:26:56.291Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Audio 1 supplies the chairman's voice timbre. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone sits at the head of the table and talks to the young analyst off camera. Warmly challenging, casually authoritative, quick and fluid. A brief acknowledgement then a continuous thought. Say exactly: \"Oh, Mr. Altman, you're here. Good morning. Maybe you could tell me what you think is going on here. And please, speak as you might to a young child or a golden retriever. It wasn't brains that got me here. I can assure you of that.\" Begin at 0.1s, complete by 14.5s. Run clauses together with varied stress, small natural breaths, a dry almost-smile only on 'golden retriever', then slight head tilt and quick confident final sentence. Two small loose palm-up gestures timed to the meaning, with relaxed resting hands between them.",
+    "duration": 15,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa939f8/orBfUfLEe9bJ3HDCV6erk_closing-natural.png"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa939e1/99eaQCjL6Gi6d_akiuqIB_doug-pilot-voice.wav"
+    ],
+    "reference_video_urls": [
+      "https://v3b.fal.media/files/b/0aa939f9/cWnFVAbwuVjbJk2L6c7Oh_s18-closing-motion.mp4"
+    ]
+  },
+  "submit_started_at": "2026-09-05T16:26:58.822Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07265-082e-7c70-8913-0c8696622b34",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07265-082e-7c70-8913-0c8696622b34",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07265-082e-7c70-8913-0c8696622b34/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07265-082e-7c70-8913-0c8696622b34/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07265-082e-7c70-8913-0c8696622b34",
+  "submitted_at": "2026-09-05T16:26:59.031Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a07265-082e-7c70-8913-0c8696622b34",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07265-082e-7c70-8913-0c8696622b34",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07265-082e-7c70-8913-0c8696622b34/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07265-082e-7c70-8913-0c8696622b34/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 128.63700008392334
+    }
+  },
+  "last_checked_at": "2026-09-05T16:33:07.637Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa939eb/hlvAZyaXO38Q8R0IYNAjD_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "hlvAZyaXO38Q8R0IYNAjD_minimax-h3.mp4",
+        "file_size": 9695392
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is Doug Leone, the older bald man with a slightly asymmetric face, glasses, a dark suit, a crisp white shirt, and a dark tie in <Picture 1>, who also adopts the performance blocking, eyelines, speech cadence, and restrained gestures from <Video 1>.\n<Picture 1> is the first frame and exact composition anchor of [Shot 1], establishing the photoreal black-and-white boardroom scene, camera framing, face angles, room scale, and lighting.\n<Audio 1> is the voice timbre reference for <Subject 1>'s voice, providing the chairman's vocal texture and tone.\n\nsummary:\n[keyframe completion + reference generation + audio reference] The target video is a single continuous black-and-white shot where <Subject 1>, sitting in a dimly lit boardroom established by <Picture 1>, speaks directly to an off-camera young analyst. Drawing performance blocking and speech cadence from <Video 1> alongside voice timbre from <Audio 1>, <Subject 1> delivers a casually authoritative monologue with accurate lip sync and restrained gestures.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the target video completely preserves his exact identity, bald head, glasses, nuanced facial features, dark suit, white shirt, and dark tie from <Picture 1>, while accurately incorporating the performance blocking, eyelines, speech cadence, and restrained gestures from <Video 1>.\n<Picture 1> ([Shot 1] first frame): fully_preserved - the target video preserves the exact static camera composition, face angles, room scale, and dimly lit boardroom environment established in the image, rendered in a photoreal black-and-white style.\n<Audio 1>: reference - <Audio 1> provides the voice timbre and vocal texture for <Subject 1>'s spoken dialogue, but its original lexical content is not reused.\n\ndetailed_description:\nThe target video is in a photoreal live-action black-and-white style, characterized by coherent dim room lighting that casts subtle shadows on the face and body.\n[Shot 1] The shot begins from <Picture 1>, establishing a static fixed composition inside a quiet boardroom. <Subject 1>, an older bald man with a slightly asymmetric face, glasses, a dark suit, a crisp white shirt, and a dark tie, sits commandingly at the head of a large table in a dark leather chair. His face displays nuanced, tired muscles and shaded eyes, preserving his exact identity and head proportions from the image. He looks slightly off-camera toward an unseen young analyst, matching the restrained eyelines and performance blocking from <Video 1>. The room is filled with faint diegetic room tone and the subtle rustle of cloth. At 0.1 seconds, <Subject 1> (S1), speaking with a casually authoritative, warmly challenging tone, the speech cadence of <Video 1>, and the voice timbre of <Audio 1>, begins his continuous thought. Speaking at a brisk conversational pace with relaxed consonants, his lips moving accurately to the speech without ever staring at the camera, he says, <d>[English] Oh, Mr. Altman, you're here.</d> Taking a small, natural breath, his face remains thoughtful as <Subject 1> (S1) continues, <d>[English] Good morning.</d> Without breaking his authoritative gaze, <Subject 1> (S1) runs his clauses together with varied stress, stating, <d>[English] Maybe you could tell me what you think is going on here.</d> During this question, he executes a small, loose, palm-up gesture timed to the meaning. His hand then lowers to a relaxed resting position on the table as <Subject 1> (S1) instructs, <d>[English] And please, speak as you might to a young child or a golden retriever.</d> Precisely on the words \"golden retriever,\" a dry, almost-smile subtly alters his expression. Following a thoughtful hesitation and a slight head tilt, <Subject 1> (S1) performs a second small, loose palm-up gesture with a quick, confident delivery, concluding, <d>[English] It wasn't brains that got me here. I can assure you of that.</d> As the final word ends before the 14.5-second mark, his voice stops, his lips close into a relaxed position, and his lifted hand slowly descends to rest completely on the table, completing the physical motion. He maintains his shaded, steady gaze at the off-camera analyst. The faint room tone and a slight sound of paper settling remain audible through the final frame.\n\noverall_soundscape:\nThe overall soundscape features clear, natural diegetic dialogue accompanied by faint room tone and subtle cloth and paper sounds. There is no music or narrator, establishing an intimate and quiet boardroom atmosphere.\n\nnon_diegetic_music:\nN/A",
+      "seed": 12646757,
+      "timings": {
+        "inference": 29.696737090998795
+      }
+    },
+    "requestId": "01a07265-082e-7c70-8913-0c8696622b34"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/s18-closing.mp4",
+  "output_sha256": "dab3c551a7eb6f18dc09db94f629f769a3d358f2a9c3c5a625d0894a4642daca",
+  "output_bytes": 9695392,
+  "downloaded_at": "2026-09-05T16:33:50.882Z"
+}

@@ -1,0 +1,99 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "r17-late-reaction",
+  "config": {
+    "shot_id": "r17-late-reaction",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/group-late-natural.png"
+    ],
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Animate Image 1 as an understated SILENT reaction shot in a realistic black-and-white movie. EXACT existing identities, body shapes, head positions, tabletop geometry, camera framing and room lighting stay fixed. These people listen to a speaker OUTSIDE the frame. ALL visible mouths remain gently CLOSED throughout. No one on screen speaks, nods repeatedly, smiles or gestures to make a point. Only natural tiny eye movements, occasional blinks, breathing and small finger shifts. No camera movement, no zoom, no cut, no newly appearing people. Soft room hum only; no dialogue, voiceover, narration, music or captions. Dana White in the center-left sits upright, BOTH HANDS resting on the table for the entire shot, quietly attentive. Never lift a hand to his chin. Tobi Lutke blurred foreground left looks DOWN at papers. Sam Altman center-right leans toward the table, worried focused eyes toward offscreen LEFT, then briefly shifts his weight. The anonymous far-right young man stays leaning on his knuckles. Natural stillness, different independent eye movements and no synchronized action. Preserve the tighter camera frame and real face texture."
+  },
+  "config_sha256": "b816704d9fbf510bb6a96b776722fd8f6a13ac041b5bf910b365c37696795e3d",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/group-late-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/group-late-natural.png",
+      "content_type": "image/png",
+      "bytes": 1864345,
+      "sha256": "44749c5aad2735b17970dfd49cd4d8a398508f120ad2986e42b72a1504e49441",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa93b33/x62UkkvV04D-GV6CnsoiF_group-late-natural.png"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 1536.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 0,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 40,
+    "reserved_cents": 54,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 54,
+  "created_at": "2026-09-05T17:23:17.810Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Animate Image 1 as an understated SILENT reaction shot in a realistic black-and-white movie. EXACT existing identities, body shapes, head positions, tabletop geometry, camera framing and room lighting stay fixed. These people listen to a speaker OUTSIDE the frame. ALL visible mouths remain gently CLOSED throughout. No one on screen speaks, nods repeatedly, smiles or gestures to make a point. Only natural tiny eye movements, occasional blinks, breathing and small finger shifts. No camera movement, no zoom, no cut, no newly appearing people. Soft room hum only; no dialogue, voiceover, narration, music or captions. Dana White in the center-left sits upright, BOTH HANDS resting on the table for the entire shot, quietly attentive. Never lift a hand to his chin. Tobi Lutke blurred foreground left looks DOWN at papers. Sam Altman center-right leans toward the table, worried focused eyes toward offscreen LEFT, then briefly shifts his weight. The anonymous far-right young man stays leaning on his knuckles. Natural stillness, different independent eye movements and no synchronized action. Preserve the tighter camera frame and real face texture.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa93b33/x62UkkvV04D-GV6CnsoiF_group-late-natural.png"
+    ]
+  },
+  "submit_started_at": "2026-09-05T17:23:32.200Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07298-cf9e-7d13-9ddd-68635436ff8e",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07298-cf9e-7d13-9ddd-68635436ff8e",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07298-cf9e-7d13-9ddd-68635436ff8e/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07298-cf9e-7d13-9ddd-68635436ff8e/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07298-cf9e-7d13-9ddd-68635436ff8e",
+  "submitted_at": "2026-09-05T17:23:32.411Z",
+  "last_status": {
+    "status": "IN_PROGRESS",
+    "request_id": "01a07298-cf9e-7d13-9ddd-68635436ff8e",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07298-cf9e-7d13-9ddd-68635436ff8e",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07298-cf9e-7d13-9ddd-68635436ff8e/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07298-cf9e-7d13-9ddd-68635436ff8e/cancel",
+    "logs": [],
+    "metrics": {}
+  },
+  "last_checked_at": "2026-09-05T17:24:47.588Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa93b3e/LEuE4u3kFRMtYZbjT4tgJ_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "LEuE4u3kFRMtYZbjT4tgJ_minimax-h3.mp4",
+        "file_size": 3856969
+      },
+      "expanded_prompt": "subject_definitions:\n<Picture 1> is the first frame of [Shot 1], showing four men sitting quietly at a conference table.\n<Subject 1> is Tobi Lutke, the bald man wearing glasses, a dark suit, and a patterned tie in the blurred foreground left in <Picture 1>.\n<Subject 2> is Dana White, the bald, heavy-set man wearing a dark suit and patterned tie sitting center-left in <Picture 1>.\n<Subject 3> is Sam Altman, the dark-haired man wearing a dark suit and solid tie sitting center-right in <Picture 1>.\n<Subject 4> is the anonymous young dark-haired man resting his chin on his knuckles in the far right in <Picture 1>.\n\nsummary:\n[keyframe completion] The target video animates <Picture 1> into a subtle, silent reaction shot in a realistic black-and-white movie style. <Subject 1>, <Subject 2>, <Subject 3>, and <Subject 4> sit quietly at the conference table, listening to an off-screen speaker with closed mouths and only natural micro-movements like breathing and eye shifts.\n\nretention_analysis:\n<Picture 1> ([Shot 1] first frame): partially_preserved - the exact composition, identities, tabletop geometry, camera framing, and lighting are preserved, but the color palette is changed to black-and-white as requested.\n<Subject 1> (appears in [Shot 1]): partially_preserved - exact identity, blurred foreground placement, and pose are preserved, but rendered in black-and-white.\n<Subject 2> (appears in [Shot 1]): partially_preserved - exact identity, upright posture, and both hands resting on the table are preserved, but rendered in black-and-white.\n<Subject 3> (appears in [Shot 1]): partially_preserved - exact identity and leaning posture are preserved, but rendered in black-and-white.\n<Subject 4> (appears in [Shot 1]): partially_preserved - exact identity and leaning-on-knuckles pose are preserved, but rendered in black-and-white.\n\ndetailed_description:\nThe target video is in a realistic black-and-white movie style, rendering the scene in grayscale tones with cinematic contrast and authentic skin textures.\n\n[Shot 1] The shot begins from <Picture 1>, preserving the exact tighter camera framing, tabletop geometry, and subtle directional room lighting. In the blurred extreme foreground on the left, <Subject 1> is visible in profile, wearing a dark suit, patterned tie, and glasses. He looks steadily down at the papers on the table, holding a quiet, stationary posture driven only by the rhythmic rise and fall of gentle breathing. Beside him in the center-left, the sharply focused <Subject 2> sits upright in his dark suit and patterned tie. He remains quietly attentive, looking forward with his mouth firmly but gently closed. Both of his hands rest flat and still on the polished wooden table in front of him; he holds this hand placement for the entire duration, never lifting a hand to his chin. His face displays natural, tiny eye movements and occasional blinks as he listens closely to a speaker located outside the frame to the left.\n\nFurther right in the midground, <Subject 3>, dressed in a dark suit with a solid tie, leans intently toward the table. His worried, focused eyes remain fixed toward the off-screen speaker. As the seconds pass, <Subject 3> briefly and naturally shifts his body weight, creating a slight movement in his shoulders without breaking his concentrated gaze or opening his closed mouth. In the background on the far right, <Subject 4> stays leaning forward with his chin resting on his knuckles, his dark suit blending into the shadow. He maintains his resting pose with absolute natural stillness.\n\nThroughout this continuous, unbroken static shot, the camera is completely locked off, featuring no pans, tilts, zooms, or cuts. No newly appearing people enter the frame, and no one on screen speaks, nods repeatedly, smiles, or uses grand gestures to make a point. The cinematic tension is carried entirely by independent, unsynchronized micro-actions—subtle eye darts, chest breathing, and small finger shifts against the wood surface. The men remain silent and still, anchoring the intense listening atmosphere as a continuous soft room hum surrounds them until the video concludes.\n\noverall_soundscape:\nA continuous, soft room hum creates a quiet, understated atmosphere without any dialogue, voiceover, narration, music, or captions.\n\nnon_diegetic_music:\nN/A",
+      "seed": 1554796448,
+      "timings": {
+        "inference": 3.6791498719830997
+      }
+    },
+    "requestId": "01a07298-cf9e-7d13-9ddd-68635436ff8e"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/r17-late-reaction.mp4",
+  "output_sha256": "7b80b5b05a9003d8acc54a94d6001c0e03e2a5e8afc25dcfe6adf8302cb1b4d8",
+  "output_bytes": 3856969,
+  "downloaded_at": "2026-09-05T17:25:31.989Z"
+}

@@ -1,0 +1,14 @@
+{
+  "shot_id": "p01-dana-reaction",
+  "model": "minimax/h3-max/reference-to-video",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/dana-natural.png"
+  ],
+  "video_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/dana-reaction-motion.mp4"
+  ],
+  "duration": 5,
+  "resolution": "768P",
+  "prompt_expansion_mode": "quality",
+  "prompt": "Reenact the silent listening performance and EXACT camera framing from Video 1, but the actor is Dana White in Image 1. Use Image 1's face, physique, suit, chair and room, never the face in Video 1. He is listening to someone beside the camera, not posing. Follow Video 1's restrained, slightly weary reaction, asymmetrical eye movement, tiny finger adjustment against chin and natural blinking timing. His brow barely tightens then releases as he considers what is being said. He remains seated with his left hand supporting his chin. Natural weight and skin contact, human eyes with small saccades, ordinary realtime movement. Lock the camera, no smile, no nod loop, no beauty lighting. Keep the subtle office shadows and real skin texture from Image 1. Monochrome black and white film photography with gentle tonal contrast and fine grain. No speaking or music; low room tone only. No text or cuts."
+}

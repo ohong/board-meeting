@@ -1,0 +1,118 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s08-report",
+  "config": {
+    "shot_id": "s08-report",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/report-natural.png"
+    ],
+    "video_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s08-report-motion.mp4"
+    ],
+    "duration": 8,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Marc Andreessen foreground RIGHT is the only speaker, a natural resonant middle-aged American male voice, slightly breathy and matter-of-fact, brisk rather than stiff. Daniel Ek beside him remains silent reading. Marc glances down then slightly toward the chairman offscreen LEFT as he reports. Say exactly: \"Mr. Leone, as I mentioned earlier, if you compare the figure at the top of page—\" Stop abruptly as if interrupted, at about 5 seconds. After a half-second pause, say a short restrained \"Okay.\" Then after another half-second pause say a puzzled, questioning \"Sir?\" End quietly by 7.5 seconds. Natural linked syllables, no grand emphasis; lips stop during silence. Paper remains in hands and on table. Preserve oblique row perspective."
+  },
+  "config_sha256": "6025f57e29e5468ee1de93be156c19ec077666e983a542a863356fa05a4d12ed",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/report-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/report-natural.png",
+      "content_type": "image/png",
+      "bytes": 1505733,
+      "sha256": "e968cc4b77916f63f6bc98ca68ac4939657ec7ff4276096c5595f5ebd502eff1",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa93a30/Qf3orBJ2ZZFkCQnwWtlYc_report-natural.png"
+    },
+    {
+      "kind": "video",
+      "role": "motion_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s08-report-motion.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s08-report-motion.mp4",
+      "content_type": "video/mp4",
+      "bytes": 156841,
+      "sha256": "ffb94c85bade260f1be2b72e7ae353e6930ced42f8be81ab25b7e90fe50e5379",
+      "duration_seconds": 2.7,
+      "url": "https://v3b.fal.media/files/b/0aa93a30/tp5z4O-bvUrko9IB31DME_s08-report-motion.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 21678.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 17582.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 99.164953125,
+    "reserved_cents": 120,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 120,
+  "created_at": "2026-09-05T16:36:10.527Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Marc Andreessen foreground RIGHT is the only speaker, a natural resonant middle-aged American male voice, slightly breathy and matter-of-fact, brisk rather than stiff. Daniel Ek beside him remains silent reading. Marc glances down then slightly toward the chairman offscreen LEFT as he reports. Say exactly: \"Mr. Leone, as I mentioned earlier, if you compare the figure at the top of page—\" Stop abruptly as if interrupted, at about 5 seconds. After a half-second pause, say a short restrained \"Okay.\" Then after another half-second pause say a puzzled, questioning \"Sir?\" End quietly by 7.5 seconds. Natural linked syllables, no grand emphasis; lips stop during silence. Paper remains in hands and on table. Preserve oblique row perspective.",
+    "duration": 8,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa93a30/Qf3orBJ2ZZFkCQnwWtlYc_report-natural.png"
+    ],
+    "reference_video_urls": [
+      "https://v3b.fal.media/files/b/0aa93a30/tp5z4O-bvUrko9IB31DME_s08-report-motion.mp4"
+    ]
+  },
+  "submit_started_at": "2026-09-05T16:36:14.368Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a0726d-8290-7bd2-896d-d1244f65885d",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-8290-7bd2-896d-d1244f65885d",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-8290-7bd2-896d-d1244f65885d/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-8290-7bd2-896d-d1244f65885d/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a0726d-8290-7bd2-896d-d1244f65885d",
+  "submitted_at": "2026-09-05T16:36:14.637Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a0726d-8290-7bd2-896d-d1244f65885d",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-8290-7bd2-896d-d1244f65885d",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-8290-7bd2-896d-d1244f65885d/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-8290-7bd2-896d-d1244f65885d/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 149.72499990463257
+    }
+  },
+  "last_checked_at": "2026-09-05T16:40:10.064Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa93a26/8Ou0UXuUb8JrbyUK0la6V_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "8Ou0UXuUb8JrbyUK0la6V_minimax-h3.mp4",
+        "file_size": 5455798
+      },
+      "expanded_prompt": "subject_definitions:\n<Picture 1> is the first frame of [Shot 1], establishing the exact cast identities, camera angle, room, and scale.\n<Subject 1> is the middle-aged bald man in the foreground right of <Picture 1>, featuring asymmetrical facial contours, and wearing a dark suit, a crisp white collared shirt, and a light blue patterned tie.\n<Subject 2> is the bald man with black framed glasses and a neatly trimmed beard sitting to the left of <Subject 1> in <Picture 1>, wearing a dark suit, white shirt, and dark tie.\n<Subject 3> is the woman with dark hair pulled back sitting to the left of <Subject 2> in <Picture 1>, wearing a dark top and small earrings.\n<Subject 4> is the older man with thinning gray hair sitting to the left of <Subject 3> in <Picture 1>, wearing a dark suit, light shirt, and blue patterned tie.\n<Video 1> is the reference for performance blocking, eyelines, and restrained gestures for <Subject 1>.\n<Audio 1> is the speech cadence reference for <Subject 1>'s voice, guiding his delivery and pacing.\n\nsummary:\n[keyframe completion + reference generation + audio reference] The target video is a single continuous black-and-white shot beginning from <Picture 1>. In a boardroom setting, <Subject 1> sits in the foreground right delivering a report, with his performance and speech cadence guided by <Video 1> and <Audio 1>. Beside him, <Subject 2>, <Subject 3>, and <Subject 4> sit quietly in an oblique row. <Subject 1> speaks, abruptly stops when interrupted, and then adds two short questioning remarks.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - his exact asymmetrical face, bald head, dark suit, and patterned tie are maintained throughout the shot while he performs the requested speech and gestures.\n<Subject 2> (appears in [Shot 1]): fully_preserved - his face, glasses, beard, and dark suit are maintained while he remains silent reading.\n<Subject 3> (appears in [Shot 1]): fully_preserved - her dark hair, face, and dark top are maintained in the background.\n<Subject 4> (appears in [Shot 1]): fully_preserved - his gray hair, face, and suit are maintained in the far background.\n<Picture 1> ([Shot 1] first frame): fully_preserved - the target video starts with the exact composition, cast placement, room, scale, and oblique row perspective of the image, rendered in photoreal black-and-white.\n<Video 1> (performance blocking): attribute_transfer - the source performance blocking, eyelines, and restrained gestures are applied to <Subject 1>.\n<Audio 1>: reference - the audio provides the speech cadence reference for <Subject 1>'s dialogue delivery, without being directly reused as the target audio.\n\ndetailed_description:\nThe target video is in a photoreal live-action black-and-white style.\n\n[Shot 1] begins with <Picture 1> as its first frame, establishing a fixed, static composition that preserves an oblique row perspective of a dimly lit boardroom. Coherent dim room lighting falls naturally on the figures' faces and bodies, highlighting the asymmetrical facial contours and head proportions of the cast. In the foreground right, <Subject 1> (S1), a middle-aged bald man wearing a dark suit, crisp white shirt, and light blue patterned tie, sits at the table with a paper in his hands. Beside him, <Subject 2>, a bald man with black framed glasses and a neatly trimmed beard in a dark suit, remains silent and reads his own documents. Further down the row, <Subject 3>, a woman with dark hair pulled back in a dark top, and <Subject 4>, an older man with thinning gray hair in a suit and tie, sit quietly as blurred background figures.\n\nThe scene contains no music, subtitles, or narrator, featuring only clear natural diegetic dialogue, faint room tone, and subtle cloth and paper rustling. <Subject 1> (S1) speaks with a natural, resonant, middle-aged American male voice that is slightly breathy and matter-of-fact, maintaining a brisk conversational pace with natural connected speech, relaxed consonants, irregular stresses, and small breaths. Embodying the performance blocking and speech cadence from <Video 1> and <Audio 1>, <Subject 1> (S1) glances down at his document and then slightly toward the chairman off-screen left, ensuring he never stares at the camera. He maintains nuanced, tired facial muscles and shaded eyes, executing accurate speech-linked lip movements and restrained gestures. The paper remains steadily in his hands and on the table as he begins his report.\n\n<Subject 1> (S1) says, <d>[English] Mr. Leone, as I mentioned earlier, if you compare the figure at the top of page—</d> He stops abruptly mid-sentence, cutting his speech at the five-second mark as if suddenly interrupted. His lips stop moving during the silence, and he holds a quiet, listening posture without grand emphasis during a tense half-second pause. Then, with a short, restrained delivery, <Subject 1> (S1) continues, <d>[English] Okay.</d>\n\nAnother brief half-second pause follows, during which he slightly shifts his head while keeping his gaze directed off-screen left. Reacting to the unseen chairman, <Subject 1> (S1) speaks again, offering a puzzled, questioning tone, <d>[English] Sir?</d> After his final word, his lips meet in a relaxed closed position. His jaw ceases speaking motion, and his questioning expression transitions into a quiet, alert stillness. He slightly lowers his hands against the table, settling his weight as the faint room tone continues and the video concludes quietly by the seven-and-a-half-second mark.\n\noverall_soundscape:\nThe soundscape features clear, natural diegetic dialogue from the main speaker, supported by faint room tone and subtle cloth and paper rustling, with no background music or narrator.\n\nnon_diegetic_music:\nN/A",
+      "seed": 1306217819,
+      "timings": {
+        "inference": 11.948836156981997
+      }
+    },
+    "requestId": "01a0726d-8290-7bd2-896d-d1244f65885d"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/s08-report.mp4",
+  "output_sha256": "236a2cf0ec19c9c19b538d6817364c112aca333c0a415acf05814cf19114b948",
+  "output_bytes": 5455798,
+  "downloaded_at": "2026-09-05T16:40:11.402Z"
+}

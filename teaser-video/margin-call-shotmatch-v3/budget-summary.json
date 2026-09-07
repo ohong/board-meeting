@@ -1,0 +1,172 @@
+{
+  "budget_cap_usd": 30,
+  "reserved_usd": 22.64,
+  "estimated_usd_including_failed": 18.41,
+  "estimated_usd_successful_only": 17.73,
+  "final_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/margin-call-reenactment-v3-final.mp4",
+  "sha256": "a4fc47a446073a7117024abcb0523c0413d85d28eb04dac0cee5b09ec5b8f037",
+  "fal_invoice_verified": false,
+  "requests": [
+    {
+      "shot_id": "p01-dana-reaction",
+      "request_id": "01a07246-df22-7023-9fd7-d977e2c65e9c",
+      "state": "downloaded",
+      "reserved_usd": 1.11,
+      "estimated_usd": 0.91576953125
+    },
+    {
+      "shot_id": "p02-chair-natural-speech",
+      "request_id": "01a07246-ef3a-76a3-9d2e-a05effb71b9c",
+      "state": "downloaded",
+      "reserved_usd": 1.26,
+      "estimated_usd": 1.04720953125
+    },
+    {
+      "shot_id": "r02-walk-cast",
+      "request_id": "01a0727c-b081-7dd0-bd91-f5a4ac9162aa",
+      "state": "downloaded",
+      "reserved_usd": 1.1,
+      "estimated_usd": 0.9005028148499999
+    },
+    {
+      "shot_id": "r02-walk-image-only",
+      "request_id": "01a07282-afbc-7031-9612-6d7e88db65c6",
+      "state": "downloaded",
+      "reserved_usd": 0.54,
+      "estimated_usd": 0.4
+    },
+    {
+      "shot_id": "r09-group-silent",
+      "request_id": "01a07277-786d-7be3-b80f-16d82ad1c68a",
+      "state": "downloaded",
+      "reserved_usd": 0.83,
+      "estimated_usd": 0.66212953125
+    },
+    {
+      "shot_id": "r11-acknowledge",
+      "request_id": "01a07286-393b-7101-baca-c2a9c5962f83",
+      "state": "downloaded",
+      "reserved_usd": 0.54,
+      "estimated_usd": 0.4
+    },
+    {
+      "shot_id": "r13-tight-reaction",
+      "request_id": "01a07298-964e-7393-bf3d-50c70db020cf",
+      "state": "downloaded",
+      "reserved_usd": 0.54,
+      "estimated_usd": 0.4
+    },
+    {
+      "shot_id": "r14-reverse-cfr",
+      "request_id": "01a0727a-d8dd-7340-a3be-1168c2361dfa",
+      "state": "downloaded",
+      "reserved_usd": 0.85,
+      "estimated_usd": 0.68119624765
+    },
+    {
+      "shot_id": "r15-introduce-brisk",
+      "request_id": "01a07277-856e-7322-b735-f30df4062733",
+      "state": "downloaded",
+      "reserved_usd": 0.84,
+      "estimated_usd": 0.6720762476500001
+    },
+    {
+      "shot_id": "r17-late-reaction",
+      "request_id": "01a07298-cf9e-7d13-9ddd-68635436ff8e",
+      "state": "downloaded",
+      "reserved_usd": 0.54,
+      "estimated_usd": 0.4
+    },
+    {
+      "shot_id": "s01-arrival",
+      "request_id": "01a07271-153c-7360-84ec-8181a94d258d",
+      "state": "downloaded",
+      "reserved_usd": 1.11,
+      "estimated_usd": 0.91576953125
+    },
+    {
+      "shot_id": "s02-walk",
+      "request_id": "01a0726d-65f9-7d03-ad62-92f6d3cbb213",
+      "state": "downloaded",
+      "reserved_usd": 1.0,
+      "estimated_usd": 0.81050281485
+    },
+    {
+      "shot_id": "s03-welcome",
+      "request_id": "01a07264-c6f6-7f92-8826-3838da4e2ee7",
+      "state": "downloaded",
+      "reserved_usd": 1.44,
+      "estimated_usd": 1.2109295312500001
+    },
+    {
+      "shot_id": "s04-pair-listening",
+      "request_id": "01a0726d-722a-7163-90cb-c362399d1490",
+      "state": "downloaded",
+      "reserved_usd": 0.93,
+      "estimated_usd": 0.75164953125
+    },
+    {
+      "shot_id": "s07-question",
+      "request_id": "01a07264-e257-7403-84d7-3cf26de03c82",
+      "state": "downloaded",
+      "reserved_usd": 0.9,
+      "estimated_usd": 0.72595624765
+    },
+    {
+      "shot_id": "s08-report",
+      "request_id": "01a0726d-8290-7bd2-896d-d1244f65885d",
+      "state": "downloaded",
+      "reserved_usd": 1.2,
+      "estimated_usd": 0.99164953125
+    },
+    {
+      "shot_id": "s09-group",
+      "request_id": "01a07265-2699-7d10-9233-cf4aaefb3ba2",
+      "state": "downloaded",
+      "reserved_usd": 0.83,
+      "estimated_usd": 0.66212953125
+    },
+    {
+      "shot_id": "s10-interrupt",
+      "request_id": "01a07264-ef40-7392-a569-ea0ed00c0994",
+      "state": "downloaded",
+      "reserved_usd": 0.98,
+      "estimated_usd": 0.79103624765
+    },
+    {
+      "shot_id": "s12-sheet",
+      "request_id": "01a07264-fb47-7c02-8951-f901b8fbde77",
+      "state": "downloaded",
+      "reserved_usd": 1.61,
+      "estimated_usd": 1.36552953125
+    },
+    {
+      "shot_id": "s14-reverse",
+      "request_id": "01a07275-4c3c-7302-842d-593fe4ae1fbc",
+      "state": "generation_failed",
+      "reserved_usd": 0.85,
+      "estimated_usd": 0.67622281485
+    },
+    {
+      "shot_id": "s15-introduce",
+      "request_id": "01a0726d-8b85-7971-a046-fd1b62332e68",
+      "state": "downloaded",
+      "reserved_usd": 0.84,
+      "estimated_usd": 0.6720762476500001
+    },
+    {
+      "shot_id": "s16-pair-wide",
+      "request_id": "01a0726d-9737-7dc1-a36b-68a55105c59b",
+      "state": "downloaded",
+      "reserved_usd": 0.93,
+      "estimated_usd": 0.75164953125
+    },
+    {
+      "shot_id": "s18-closing",
+      "request_id": "01a07265-082e-7c70-8913-0c8696622b34",
+      "state": "downloaded",
+      "reserved_usd": 1.87,
+      "estimated_usd": 1.60552953125
+    }
+  ]
+}

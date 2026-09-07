@@ -1,0 +1,106 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "p01-dana-reaction",
+  "config": {
+    "shot_id": "p01-dana-reaction",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/dana-natural.png"
+    ],
+    "video_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/dana-reaction-motion.mp4"
+    ],
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Reenact the silent listening performance and EXACT camera framing from Video 1, but the actor is Dana White in Image 1. Use Image 1's face, physique, suit, chair and room, never the face in Video 1. He is listening to someone beside the camera, not posing. Follow Video 1's restrained, slightly weary reaction, asymmetrical eye movement, tiny finger adjustment against chin and natural blinking timing. His brow barely tightens then releases as he considers what is being said. He remains seated with his left hand supporting his chin. Natural weight and skin contact, human eyes with small saccades, ordinary realtime movement. Lock the camera, no smile, no nod loop, no beauty lighting. Keep the subtle office shadows and real skin texture from Image 1. Monochrome black and white film photography with gentle tonal contrast and fine grain. No speaking or music; low room tone only. No text or cuts."
+  },
+  "config_sha256": "c3944a2aa16c000b2e77ae549e9971a30bfab4d077aadb2fc4ac5155f8c9f9ca",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/dana-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/dana-natural.png",
+      "content_type": "image/png",
+      "bytes": 1336570,
+      "sha256": "2c40cfdd5c9b57882e076ba9af7f0c464cf549e3ef4a8b2b07977fca301752d1",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa93933/khTqB4q4bYjFdZ-sBweJl_dana-natural.png"
+    },
+    {
+      "kind": "video",
+      "role": "motion_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/dana-reaction-motion.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/dana-reaction-motion.mp4",
+      "content_type": "video/mp4",
+      "bytes": 132688,
+      "sha256": "51a9bd6c2aa63f2f689b5a55162321951e05e3a1c32ac0db0bb05c6abb771e57",
+      "duration_seconds": 3.8,
+      "url": "https://v3b.fal.media/files/b/0aa9391c/iFZWP2BkJ-_S-LcasRwRO_dana-reaction-motion.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 29884.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 25788.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 91.576953125,
+    "reserved_cents": 111,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 111,
+  "created_at": "2026-09-05T15:54:00.278Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Reenact the silent listening performance and EXACT camera framing from Video 1, but the actor is Dana White in Image 1. Use Image 1's face, physique, suit, chair and room, never the face in Video 1. He is listening to someone beside the camera, not posing. Follow Video 1's restrained, slightly weary reaction, asymmetrical eye movement, tiny finger adjustment against chin and natural blinking timing. His brow barely tightens then releases as he considers what is being said. He remains seated with his left hand supporting his chin. Natural weight and skin contact, human eyes with small saccades, ordinary realtime movement. Lock the camera, no smile, no nod loop, no beauty lighting. Keep the subtle office shadows and real skin texture from Image 1. Monochrome black and white film photography with gentle tonal contrast and fine grain. No speaking or music; low room tone only. No text or cuts.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa93933/khTqB4q4bYjFdZ-sBweJl_dana-natural.png"
+    ],
+    "reference_video_urls": [
+      "https://v3b.fal.media/files/b/0aa9391c/iFZWP2BkJ-_S-LcasRwRO_dana-reaction-motion.mp4"
+    ]
+  },
+  "submit_started_at": "2026-09-05T15:54:02.041Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07246-df22-7023-9fd7-d977e2c65e9c",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07246-df22-7023-9fd7-d977e2c65e9c",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07246-df22-7023-9fd7-d977e2c65e9c/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07246-df22-7023-9fd7-d977e2c65e9c/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07246-df22-7023-9fd7-d977e2c65e9c",
+  "submitted_at": "2026-09-05T15:54:02.434Z",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa93924/KaFRdMQYQm9PZ9GxHi0ZZ_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "KaFRdMQYQm9PZ9GxHi0ZZ_minimax-h3.mp4",
+        "file_size": 3945905
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is Dana White in <Picture 1>, providing the identity, bald head, facial structure, solid physique, dark suit, light blue striped shirt, dark patterned tie, black leather-strap watch on his left wrist, dark leather chair, and the subtle office shadows of the dark room environment. The intended target renders him in monochrome black and white film photography. <Video 1> is cited as the source evidence for his silent listening performance, restrained weary reaction, and asymmetrical eye movement.\n<Video 1> is the exact camera framing and static shot structure reference for the target video.\n\nsummary:\n[reference generation] The target video features <Subject 1> seated in a dark office, recreating the silent listening performance and exact camera framing of <Video 1>. <Subject 1> rests his chin on his left hand, displaying a restrained, slightly weary reaction with subtle eye movements and tiny finger adjustments, all rendered in a monochrome black and white film photography style.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the target video uses the referenced face, bald head, physique, dark suit, light blue striped shirt, dark patterned tie, watch, leather chair, and office shadows from <Picture 1>, adapting the rendering to the requested monochrome black and white film style while performing the requested listening action.\n<Video 1> (camera framing): fully_preserved - the exact static camera framing, locked viewpoint, and medium close-up subject scale from the reference video are preserved.\n\ndetailed_description:\nThe target video is in a monochrome black and white film photography style with gentle tonal contrast, fine grain, and highly detailed real skin texture.\n\n[Shot 1] The video consists of a single, continuous static shot, locked in the exact medium close-up camera framing derived from <Video 1>. The composition places <Subject 1> slightly off-center to the left, facing forward but directing his attention just beside the camera lens. He is seated in a dark leather office chair within a dimly lit, shadowy room. <Subject 1> retains his identity, featuring his bald head, facial structure, and solid physique, dressed in a dark suit, a light blue striped shirt, and a dark patterned tie. His left hand is raised, supporting his chin with natural weight and visible skin contact, while a black leather-strap watch rests securely on his left wrist. The subtle office shadows sculpt his face, highlighting the fine wrinkles, pores, and realistic skin texture under the gentle monochrome lighting, deliberately avoiding any flat beauty lighting.\n\nAs the sequence begins, <Subject 1> maintains a perfectly still body posture, executing a silent, restrained, and slightly weary listening performance. He does not speak, smile, or perform any repetitive nodding loops. His eyes, fixed on the unseen speaker beside the camera, exhibit lifelike human behavior with small, asymmetrical saccades, darting minutely as he absorbs the information. The lighting catches subtle reflections in his eyes, emphasizing his intense but tired focus.\n\nProgressing through the middle of the shot, his brow barely tightens, drawing together in a micro-expression of careful consideration, before subtly releasing and relaxing back into its default heavy state. The physical contact between his left hand and his face looks grounded and heavy. His left index finger makes a tiny, precise adjustment against his jawline and chin, shifting slightly before settling back into its supporting role. The fabric of his dark suit and the crisp collar of his striped shirt remain sharply defined in the black and white medium, contrasting with the soft, out-of-focus dark office background.\n\nThroughout the entire duration, the camera remains rigidly locked off, never panning, tilting, or zooming. The action consists entirely of ordinary, realtime human movement, completely grounded in realism. <Subject 1> blinks naturally, the timing of his eyelids closing and opening perfectly matching the rhythm of someone deep in thought. The gentle tonal contrast of the black and white film captures every nuance of this quiet reaction, ending the shot with <Subject 1> remaining seated in the exact same weary, attentive posture as the invisible conversation continues off-screen.\n\noverall_soundscape:\nA quiet, muted atmosphere consisting only of low, natural room tone, with no speaking, dialogue, or sound effects.\n\nnon_diegetic_music:\nN/A",
+      "seed": 2067400004,
+      "timings": {
+        "inference": 9.584612065984402
+      }
+    },
+    "requestId": "01a07246-df22-7023-9fd7-d977e2c65e9c"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/p01-dana-reaction.mp4",
+  "output_sha256": "dbf34a647b3a38df6e1ff136129adfba9d4e380a7b39fbe135bb41b98ac687fe",
+  "output_bytes": 3945905,
+  "generation_outcome": "succeeded",
+  "downloaded_at": "2026-09-05T15:55:54.900Z"
+}

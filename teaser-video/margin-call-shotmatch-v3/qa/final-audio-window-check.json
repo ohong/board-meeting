@@ -1,0 +1,14 @@
+{
+  "final_decode_errors": "",
+  "sir_window": [
+    40.916666667,
+    41.416666667
+  ],
+  "sir_rms_dbfs": -18.91,
+  "sir_peak_dbfs": -3.98,
+  "sir_non_silent": true,
+  "dialogue_word_source_trim": [
+    7.3,
+    7.8
+  ]
+}

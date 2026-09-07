@@ -1,0 +1,203 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s14-reverse",
+  "config": {
+    "shot_id": "s14-reverse",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/reverse-natural.png"
+    ],
+    "video_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s14-reverse-motion.mp4"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav"
+    ],
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Audio 1 supplies the chairman's voice timbre. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone at RIGHT continues a sentence in a brisk conversational flow, looking to screen LEFT in profile. Say exactly: \"who seems to have stumbled across this mess.\" Begin immediately at 0.1s, finish by 2.8s, then remain quietly attentive without smiling. Brian Armstrong and the anonymous woman behind stay silent and soft-focused. Preserve the table, glass, hands, wide camera angle, serious expression, dim natural skin lighting and blurred foreground head. Very small natural gesture and eyes shifting toward the analyst."
+  },
+  "config_sha256": "13c996a59534834a97c40716fd14430958979b76ebb8235849528f59fee75303",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/reverse-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/reverse-natural.png",
+      "content_type": "image/png",
+      "bytes": 1583910,
+      "sha256": "6dc02d84177c6330f758024c75115238f9eb05e170fa9a3b711a912884bed546",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa93a4c/cAdJKqZe214QmgaB_OV5o_reverse-natural.png"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "content_type": "audio/wav",
+      "bytes": 1005558,
+      "sha256": "62a7d70a84da41586403708546d50aad1c356ec26c6b4df379b9d711c4da22c1",
+      "duration_seconds": 5.7,
+      "url": "https://v3b.fal.media/files/b/0aa93a63/MjAdWjmtaA6v4LSTS1nea_doug-pilot-voice.wav"
+    },
+    {
+      "kind": "video",
+      "role": "motion_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s14-reverse-motion.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s14-reverse-motion.mp4",
+      "content_type": "video/mp4",
+      "bytes": 51005,
+      "sha256": "647b6cc8e33d230cb4a9edbd1547cd0decf3a93a05e9d78d4d615b7ebfa89b56",
+      "duration_seconds": 2.133333,
+      "url": "https://v3b.fal.media/files/b/0aa93a4c/S3UiIiNsZXlJGf9BbuAeq_s14-reverse-motion.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 17907.1407425,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 13811.1407425,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 67.622281485,
+    "reserved_cents": 85,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 85,
+  "created_at": "2026-09-05T16:44:40.849Z",
+  "state": "generation_failed",
+  "input": {
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Audio 1 supplies the chairman's voice timbre. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone at RIGHT continues a sentence in a brisk conversational flow, looking to screen LEFT in profile. Say exactly: \"who seems to have stumbled across this mess.\" Begin immediately at 0.1s, finish by 2.8s, then remain quietly attentive without smiling. Brian Armstrong and the anonymous woman behind stay silent and soft-focused. Preserve the table, glass, hands, wide camera angle, serious expression, dim natural skin lighting and blurred foreground head. Very small natural gesture and eyes shifting toward the analyst.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa93a4c/cAdJKqZe214QmgaB_OV5o_reverse-natural.png"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa93a63/MjAdWjmtaA6v4LSTS1nea_doug-pilot-voice.wav"
+    ],
+    "reference_video_urls": [
+      "https://v3b.fal.media/files/b/0aa93a4c/S3UiIiNsZXlJGf9BbuAeq_s14-reverse-motion.mp4"
+    ]
+  },
+  "submit_started_at": "2026-09-05T16:44:44.652Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07275-4c3c-7302-842d-593fe4ae1fbc",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07275-4c3c-7302-842d-593fe4ae1fbc",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07275-4c3c-7302-842d-593fe4ae1fbc/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07275-4c3c-7302-842d-593fe4ae1fbc/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07275-4c3c-7302-842d-593fe4ae1fbc",
+  "submitted_at": "2026-09-05T16:44:45.015Z",
+  "last_error": {
+    "operation": "result",
+    "at": "2026-09-05T16:49:32.268Z",
+    "http_status": 422,
+    "error_name": "ValidationError",
+    "body": {
+      "detail": [
+        {
+          "loc": [
+            "body",
+            "reference_video_urls",
+            0
+          ],
+          "msg": "Video frame rate is not within the allowed range. Minimum is 23.898999999999997 fps, maximum is 60.1925 fps. Found 18.0 fps.",
+          "type": "video_frame_rate_error",
+          "url": "https://docs.fal.ai/errors#video_frame_rate_error",
+          "ctx": {
+            "min_fps": 23.898999999999997,
+            "max_fps": 60.1925,
+            "fps": 18
+          },
+          "input": {
+            "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Audio 1 supplies the chairman's voice timbre. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone at RIGHT continues a sentence in a brisk conversational flow, looking to screen LEFT in profile. Say exactly: \"who seems to have stumbled across this mess.\" Begin immediately at 0.1s, finish by 2.8s, then remain quietly attentive without smiling. Brian Armstrong and the anonymous woman behind stay silent and soft-focused. Preserve the table, glass, hands, wide camera angle, serious expression, dim natural skin lighting and blurred foreground head. Very small natural gesture and eyes shifting toward the analyst.",
+            "duration": 5,
+            "resolution": "768P",
+            "seed": 1928951301,
+            "prompt_expansion_mode": "quality",
+            "use_reference_prompt_expansion": false,
+            "require_reference_prompt_expansion": false,
+            "use_reference_upscale": false,
+            "prompt_expansion_version": 2,
+            "enable_safety_checker": true,
+            "sync_mode": false,
+            "aspect_ratio": "16:9",
+            "reference_image_urls": [
+              "https://v3b.fal.media/files/b/0aa93a4c/cAdJKqZe214QmgaB_OV5o_reverse-natural.png"
+            ],
+            "reference_video_urls": [
+              "https://v3b.fal.media/files/b/0aa93a4c/S3UiIiNsZXlJGf9BbuAeq_s14-reverse-motion.mp4"
+            ],
+            "reference_audio_urls": [
+              "https://v3b.fal.media/files/b/0aa93a63/MjAdWjmtaA6v4LSTS1nea_doug-pilot-voice.wav"
+            ]
+          }
+        }
+      ]
+    },
+    "message": "result failed (HTTP 422): video_frame_rate_error: body.reference_video_urls.0: Video frame rate is not within the allowed range. Minimum is 23.898999999999997 fps, maximum is 60.1925 fps. Found 18.0 fps."
+  },
+  "errors": [
+    {
+      "operation": "result",
+      "at": "2026-09-05T16:49:32.268Z",
+      "http_status": 422,
+      "error_name": "ValidationError",
+      "body": {
+        "detail": [
+          {
+            "loc": [
+              "body",
+              "reference_video_urls",
+              0
+            ],
+            "msg": "Video frame rate is not within the allowed range. Minimum is 23.898999999999997 fps, maximum is 60.1925 fps. Found 18.0 fps.",
+            "type": "video_frame_rate_error",
+            "url": "https://docs.fal.ai/errors#video_frame_rate_error",
+            "ctx": {
+              "min_fps": 23.898999999999997,
+              "max_fps": 60.1925,
+              "fps": 18
+            },
+            "input": {
+              "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Audio 1 supplies the chairman's voice timbre. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone at RIGHT continues a sentence in a brisk conversational flow, looking to screen LEFT in profile. Say exactly: \"who seems to have stumbled across this mess.\" Begin immediately at 0.1s, finish by 2.8s, then remain quietly attentive without smiling. Brian Armstrong and the anonymous woman behind stay silent and soft-focused. Preserve the table, glass, hands, wide camera angle, serious expression, dim natural skin lighting and blurred foreground head. Very small natural gesture and eyes shifting toward the analyst.",
+              "duration": 5,
+              "resolution": "768P",
+              "seed": 1928951301,
+              "prompt_expansion_mode": "quality",
+              "use_reference_prompt_expansion": false,
+              "require_reference_prompt_expansion": false,
+              "use_reference_upscale": false,
+              "prompt_expansion_version": 2,
+              "enable_safety_checker": true,
+              "sync_mode": false,
+              "aspect_ratio": "16:9",
+              "reference_image_urls": [
+                "https://v3b.fal.media/files/b/0aa93a4c/cAdJKqZe214QmgaB_OV5o_reverse-natural.png"
+              ],
+              "reference_video_urls": [
+                "https://v3b.fal.media/files/b/0aa93a4c/S3UiIiNsZXlJGf9BbuAeq_s14-reverse-motion.mp4"
+              ],
+              "reference_audio_urls": [
+                "https://v3b.fal.media/files/b/0aa93a63/MjAdWjmtaA6v4LSTS1nea_doug-pilot-voice.wav"
+              ]
+            }
+          }
+        ]
+      },
+      "message": "result failed (HTTP 422): video_frame_rate_error: body.reference_video_urls.0: Video frame rate is not within the allowed range. Minimum is 23.898999999999997 fps, maximum is 60.1925 fps. Found 18.0 fps."
+    }
+  ],
+  "generation_outcome": "failed"
+}

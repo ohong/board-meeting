@@ -1,0 +1,14 @@
+{
+  "shot_id": "p02-chair-natural-speech",
+  "model": "minimax/h3-max/reference-to-video",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/doug-side-natural.png"
+  ],
+  "video_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/chair-side-performance.mp4"
+  ],
+  "duration": 10,
+  "resolution": "768P",
+  "prompt_expansion_mode": "quality",
+  "prompt": "A black-and-white live-action boardroom performance. Image 1 determines the people, room and EXACT camera framing. Doug Leone at right is the speaker; Brian Armstrong remains silent and blurred at left. Video 1 provides the actor's brisk conversational delivery, eyeline, restrained authority and speech-linked gestures, NOT his appearance. Use only Doug Leone's face from Image 1, older bald man with thin rectangular glasses. Reenact this as an actor speaking spontaneously to colleagues: confident, mildly impatient, dry and matter-of-fact. A natural older American male voice, slightly rough and resonant, with connected words, uneven stresses, soft breaths and relaxed consonants. Quicken the conversational cadence, about 220 words per minute. Avoid a word-by-word read or long pauses after punctuation. Start at 0.15s, finish by 9.3s. Say exactly: \"So urgently, in fact, it probably should have been addressed weeks ago. But that is spilt milk under the bridge. So why doesn't somebody tell me what they think is going on here?\" Run the first two clauses together, dismiss the mixed metaphor lightly, stress 'somebody' and make the last question slightly challenging. Natural coarticulation and synced lips. Gesture once as a consequence of the thought, then hands settle. Serious attentive face, no smile. Preserve the still's facial anatomy, shaded eye sockets, subtle wrinkles and skin texture. Single static camera shot, no cuts or viewpoint changes. Room tone and clear spoken dialogue only, no score or narration or subtitles."
+}

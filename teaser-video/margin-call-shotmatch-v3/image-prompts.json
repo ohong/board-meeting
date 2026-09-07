@@ -1,0 +1,162 @@
+[
+  {
+    "id": "dana-natural",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/reference/analysis/canonical-07-dana-close-reaction.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg"
+    ],
+    "prompt": "Use case: identity-preserve. Create one physically believable black-and-white live-action film frame at 16:9. Image 1 is the exact composition, lens perspective, body pose, room lighting, and film texture target. Image 2 gives Dana White's identity ONLY, not its frontal pose, expression, studio light, or retouching. Reenact Image 1 with Dana White in the seated executive's place: his natural stocky body and neck fit the dark suit and striped dress shirt; his left elbow is supported and left knuckles rest under the left side of his chin, gently compressing the real skin there. His face is slightly turned and tilted toward the chairman offscreen just right of the lens, never gazing into the lens; eyes attentive, lips relaxed and serious, no smile. Keep the same modest head size relative to torso as Image 1; do not enlarge head to match the portrait framing. Reconstruct his whole head, neck, hands and body together in the perspective and illumination of the room. Real shallow eye sockets, natural eyelids, asymmetric brows, slight under-eye fatigue, fine wrinkles and imperfect skin. Match low-key overhead and side office illumination across forehead, face, hand and shirt: subtle darker eye sockets, cheek shadow, soft highlights, no frontal beauty fill, no portrait catchlights. Keep the exact hand pose, chair, empty adjacent chair, room, and original framing. Retain soft cinematic focus and fine film grain throughout; skin must not be sharper or brighter than shirt and hand. Remove all captions and watermarks. No pasted face, no waxy doll skin, no glamour photography, no smooth plastic head, no huge head. The final image should look like a candid movie still captured midway through a quiet tense reaction, not someone posing for a headshot."
+  },
+  {
+    "id": "doug-side-natural",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/reference/analysis/canonical-06-side-chairman-seated.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg"
+    ],
+    "prompt": "Use case: identity-preserve. Recreate Image 1 as a coherent black-and-white 16:9 film frame with the same exact camera setup and lighting, replacing the foreground executive with Doug Leone from Image 2 and the out-of-focus man behind him with Brian Armstrong from Image 3. Identity references only: do not copy their portrait lighting, frontal face angles, smiles or head scale. Doug has thin rectangular glasses and the recognizable face structure in Image 2, but looks serious, stern and tired, with relaxed natural asymmetry and lips slightly parted mid-sentence. Match Image 1's THREE-QUARTER face angle facing screen left and its dramatic side lighting, shadows beneath eyes and realistic neck posture, framed large on the RIGHT, cropped just like the original. Keep original dark suit, light shirt, dark tie and real fabric folds. Brian is a deeply blurred seated figure at back left, in a light shirt and tie, naturally integrated into the existing room. Match the exact visible head and shoulder proportions in Image 1, not a frontal pasted portrait. Single photographic exposure: physically consistent skin, hands, clothing, shadows, lens softness and fine film grain. Dim executive office at night, not a portrait studio. Remove all subtitles, logos and watermarks. No smiles, no symmetrical beauty lighting, no overbright smooth head, no collage. Prioritize natural skin, original pose, eyeline and shot framing."
+  },
+  {
+    "id": "standing-natural",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/target-standing.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg"
+    ],
+    "prompt": "Create a photorealistic 16:9 black-and-white live-action movie frame. Image 1 is the exact camera, perspective, composition, pose, body proportions and office lighting target. Following images supply identity only, never portrait lighting, frontal angles, smiles or enlarged head scale. Rebuild each person's head, neck, hands and body coherently as one photographic exposure. Match the original face angle and gaze precisely; nobody faces the lens unless Image 1 does. Natural uneven skin, soft shaded eye sockets, asymmetric features, fine wrinkles, appropriate physical weight, real fabric folds, low-key office side lighting, modest contrast and gentle film softness; no beauty fill or waxy face. Keep the source's depth of field and room geometry. Remove all text, captions, logos and watermarks. Replace the standing executive with Doug Leone from Image 2, thin rectangular glasses and bald older head. Keep the close chest-up framing with top of head near the top edge and his face turned toward screen LEFT in three-quarter view. Dark suit, white shirt, dark tie. He is serious, composed and mid-thought, not smiling. The frame has plain wall only behind him. Match exactly the original stance, neck angle and head size, including crop."
+  },
+  {
+    "id": "question-natural",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/target-question.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg"
+    ],
+    "prompt": "Create a photorealistic 16:9 black-and-white live-action movie frame. Image 1 is the exact camera, perspective, composition, pose, body proportions and office lighting target. Following images supply identity only, never portrait lighting, frontal angles, smiles or enlarged head scale. Rebuild each person's head, neck, hands and body coherently as one photographic exposure. Match the original face angle and gaze precisely; nobody faces the lens unless Image 1 does. Natural uneven skin, soft shaded eye sockets, asymmetric features, fine wrinkles, appropriate physical weight, real fabric folds, low-key office side lighting, modest contrast and gentle film softness; no beauty fill or waxy face. Keep the source's depth of field and room geometry. Remove all text, captions, logos and watermarks. Replace the seated chairman with Doug Leone from Image 2, older bald head and thin rectangular glasses. He sits slightly left of center with his torso and head turned a little toward screen LEFT, serious and attentive, lips parted naturally. Preserve the LARGE soft out-of-focus colleague's shoulder/head across the BOTTOM RIGHT foreground, the wall and black chair. Do not replace this angle with a flat frontal shot. Preserve exact original crop and relative head size. Dark suit, white shirt, dark tie."
+  },
+  {
+    "id": "interrupt-natural",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/target-interrupt.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg"
+    ],
+    "prompt": "Create a photorealistic 16:9 black-and-white live-action movie frame. Image 1 is the exact camera, perspective, composition, pose, body proportions and office lighting target. Following images supply identity only, never portrait lighting, frontal angles, smiles or enlarged head scale. Rebuild each person's head, neck, hands and body coherently as one photographic exposure. Match the original face angle and gaze precisely; nobody faces the lens unless Image 1 does. Natural uneven skin, soft shaded eye sockets, asymmetric features, fine wrinkles, appropriate physical weight, real fabric folds, low-key office side lighting, modest contrast and gentle film softness; no beauty fill or waxy face. Keep the source's depth of field and room geometry. Remove all text, captions, logos and watermarks. Replace the chairman at right with Doug Leone from Image 2, thin rectangular glasses; replace the seated blurred man in the back center with Brian Armstrong from Image 3. Keep Doug leaning forward, torso low, face turned toward screen LEFT with a stern questioning expression. His right hand is naturally raised beside his temple mid-gesture, palm facing the other speaker. Preserve the large blurred bald head at foreground LEFT and the original natural hand size. Brian stays blurred with light shirt and tie. No smiling."
+  },
+  {
+    "id": "sheet-natural",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/target-with-sheet.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg"
+    ],
+    "prompt": "Create a photorealistic 16:9 black-and-white live-action movie frame. Image 1 is the exact camera, perspective, composition, pose, body proportions and office lighting target. Following images supply identity only, never portrait lighting, frontal angles, smiles or enlarged head scale. Rebuild each person's head, neck, hands and body coherently as one photographic exposure. Match the original face angle and gaze precisely; nobody faces the lens unless Image 1 does. Natural uneven skin, soft shaded eye sockets, asymmetric features, fine wrinkles, appropriate physical weight, real fabric folds, low-key office side lighting, modest contrast and gentle film softness; no beauty fill or waxy face. Keep the source's depth of field and room geometry. Remove all text, captions, logos and watermarks. Replace the speaking chairman at right with Doug Leone from Image 2; thin rectangular glasses, older bald face. He looks toward screen LEFT in a distinct three-quarter profile. His right hand lightly holds a single loose printed report sheet at bottom left; other hand lifted at right. Replace the blurred seated background man with Brian Armstrong from Image 3 in light shirt/tie. Keep the exact framing, hand placements and report-sheet angle. His expression is impatiently curious, not smiling."
+  },
+  {
+    "id": "closing-natural",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/target-closing.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg"
+    ],
+    "prompt": "Create a photorealistic 16:9 black-and-white live-action movie frame. Image 1 is the exact camera, perspective, composition, pose, body proportions and office lighting target. Following images supply identity only, never portrait lighting, frontal angles, smiles or enlarged head scale. Rebuild each person's head, neck, hands and body coherently as one photographic exposure. Match the original face angle and gaze precisely; nobody faces the lens unless Image 1 does. Natural uneven skin, soft shaded eye sockets, asymmetric features, fine wrinkles, appropriate physical weight, real fabric folds, low-key office side lighting, modest contrast and gentle film softness; no beauty fill or waxy face. Keep the source's depth of field and room geometry. Remove all text, captions, logos and watermarks. Replace the seated chairman with Doug Leone from Image 2, bald older head and thin rectangular glasses. Match the original slightly tilted head, off-camera eyeline and relaxed seated weight, left of center in the broad black chair. He is speaking frankly, not smiling; his right hand makes a small loose open-palm gesture toward lower left. Preserve the entire background credenza, lamp, glassware and negative space exactly. Keep human facial asymmetry and mild fatigue; dry authority, not a portrait pose."
+  },
+  {
+    "id": "group-natural",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/target-group.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg"
+    ],
+    "prompt": "Create a photorealistic 16:9 black-and-white live-action movie frame. Image 1 is the exact camera, perspective, composition, pose, body proportions and office lighting target. Following images supply identity only, never portrait lighting, frontal angles, smiles or enlarged head scale. Rebuild each person's head, neck, hands and body coherently as one photographic exposure. Match the original face angle and gaze precisely; nobody faces the lens unless Image 1 does. Natural uneven skin, soft shaded eye sockets, asymmetric features, fine wrinkles, appropriate physical weight, real fabric folds, low-key office side lighting, modest contrast and gentle film softness; no beauty fill or waxy face. Keep the source's depth of field and room geometry. Remove all text, captions, logos and watermarks. Recast the first three executives in the original row, left-to-right: Tobi Lutke from Image 2 at the cropped foreground left, Dana White from Image 3 center with LEFT knuckles lightly touching chin, Sam Altman from Image 4 next at right looking DOWN at the report papers in his hands. Retain one anonymous soft-focus younger executive at the far right background, in the original position. Tobi is alert and slightly blurred. Dana is heavy-set with natural stocky neck/body, tired serious eyes looking toward the chairman at screen left, no glasses. Sam's head must tilt down with the original neck angle and he holds the page on the table, not stare at camera. Match exact perspective, spacing, chair sizes, hands and head proportions. All wear the original tailored dark suits, light shirts and ties."
+  },
+  {
+    "id": "pair-early-natural",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/target-pair-early.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg"
+    ],
+    "prompt": "Create a photorealistic 16:9 monochrome black-and-white live-action movie frame. Image 1 defines EXACT camera, composition, perspective, blocking, relative head sizes and room lighting. Other images supply identities only, never passport pose, smiles or portrait lighting. Rebuild head, neck and body as one coherent exposure. Keep the original head turns, gaze, gesture, fatigue, ordinary skin texture and asymmetry. Faces lit by the same dim room light as their bodies; no waxy faces or beauty fill. Preserve framing, spacing, soft depth of field and office geometry. No captions, logos, watermarks or readable text. Replace the right executive with Marc Andreessen, Image 2, and the left woman with Daniel Ek, Image 3, in the same dark business suits, white shirts and ties. Daniel looks DOWN at the table; Marc looks toward the chairman OFFSCREEN LEFT, serious and listening. Match exact original body postures. No additional foreground head."
+  },
+  {
+    "id": "report-natural",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/target-report.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg"
+    ],
+    "prompt": "Create a photorealistic 16:9 monochrome black-and-white live-action movie frame. Image 1 defines EXACT camera, composition, perspective, blocking, relative head sizes and room lighting. Other images supply identities only, never passport pose, smiles or portrait lighting. Rebuild head, neck and body as one coherent exposure. Keep the original head turns, gaze, gesture, fatigue, ordinary skin texture and asymmetry. Faces lit by the same dim room light as their bodies; no waxy faces or beauty fill. Preserve framing, spacing, soft depth of field and office geometry. No captions, logos, watermarks or readable text. Replace the executive at foreground right with Marc Andreessen from Image 2, and the person alongside him to left with Daniel Ek from Image 3. Marc is mid-report, looking down toward his papers then slightly toward screen LEFT, naturally parted lips. Daniel looks down reading. Dark suits, white shirts, ties. Keep the large soft shoulder at extreme right and original three-quarter camera."
+  },
+  {
+    "id": "pair-later-natural",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/target-pair-later.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg"
+    ],
+    "prompt": "Create a photorealistic 16:9 monochrome black-and-white live-action movie frame. Image 1 defines EXACT camera, composition, perspective, blocking, relative head sizes and room lighting. Other images supply identities only, never passport pose, smiles or portrait lighting. Rebuild head, neck and body as one coherent exposure. Keep the original head turns, gaze, gesture, fatigue, ordinary skin texture and asymmetry. Faces lit by the same dim room light as their bodies; no waxy faces or beauty fill. Preserve framing, spacing, soft depth of field and office geometry. No captions, logos, watermarks or readable text. Replace the executive at right with Marc Andreessen from Image 2, and the woman at left with Daniel Ek from Image 3. Marc looks OFFSCREEN LEFT with his head naturally turned and one hand gesturing toward someone to left. Daniel listens with head turned left. Preserve exact tight framing and original hand position and arm reach. Dark suits, white shirts and ties."
+  },
+  {
+    "id": "pair-wide-natural",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/target-pair-wide.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg"
+    ],
+    "prompt": "Create a photorealistic 16:9 monochrome black-and-white live-action movie frame. Image 1 defines EXACT camera, composition, perspective, blocking, relative head sizes and room lighting. Other images supply identities only, never passport pose, smiles or portrait lighting. Rebuild head, neck and body as one coherent exposure. Keep the original head turns, gaze, gesture, fatigue, ordinary skin texture and asymmetry. Faces lit by the same dim room light as their bodies; no waxy faces or beauty fill. Preserve framing, spacing, soft depth of field and office geometry. No captions, logos, watermarks or readable text. Replace the executive at right with Marc Andreessen from Image 2 and the woman at left with Daniel Ek from Image 3. Keep the exact original wider two-person seated framing, hands on tabletop, glass and papers positions. Marc settles back after introducing a colleague, looking toward left. Daniel remains alert and watches left. Dark suits, white shirts and ties."
+  },
+  {
+    "id": "entrance-natural",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/target-entrance.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg"
+    ],
+    "prompt": "Create a photorealistic 16:9 monochrome black-and-white live-action movie frame. Image 1 defines EXACT camera, composition, perspective, blocking, relative head sizes and room lighting. Other images supply identities only, never passport pose, smiles or portrait lighting. Rebuild head, neck and body as one coherent exposure. Keep the original head turns, gaze, gesture, fatigue, ordinary skin texture and asymmetry. Faces lit by the same dim room light as their bodies; no waxy faces or beauty fill. Preserve framing, spacing, soft depth of field and office geometry. No captions, logos, watermarks or readable text. Replace ONLY the standing gray-haired chairman entering the room with Doug Leone from Image 2, older bald man with thin rectangular glasses, tailored dark suit, white shirt and dark tie. Keep him in profile and the exact same small scale and position as the standing chairman in Image 1, naturally walking toward the end chair. The other people remain anonymous background executives, out of focus with faces turned away. This is a wide room establishing frame, not a portrait. Keep all original furniture, doorway, lamp, dark paneling and foreground occlusions."
+  },
+  {
+    "id": "walk-natural",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/target-walk.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg"
+    ],
+    "prompt": "Create a photorealistic 16:9 monochrome black-and-white live-action movie frame. Image 1 defines EXACT camera, composition, perspective, blocking, relative head sizes and room lighting. Other images supply identities only, never passport pose, smiles or portrait lighting. Rebuild head, neck and body as one coherent exposure. Keep the original head turns, gaze, gesture, fatigue, ordinary skin texture and asymmetry. Faces lit by the same dim room light as their bodies; no waxy faces or beauty fill. Preserve framing, spacing, soft depth of field and office geometry. No captions, logos, watermarks or readable text. Replace the standing moving chairman with Doug Leone from Image 2, older bald man with thin rectangular glasses, and the large seated executive at foreground right with Marc Andreessen from Image 3. Preserve precisely the moving chairman's side profile/three-quarter orientation, dark suit and white shirt, the shoulder-level framing, and the foreground executive's lowered head and original crop. Do not turn either face to the camera. Keep room lighting naturally dim and original scale, composition and background."
+  },
+  {
+    "id": "reverse-natural",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/source-cut-48-8.jpg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg"
+    ],
+    "prompt": "Generate a photorealistic 16:9 black and white movie frame. Image 1 is the exact composition, head angle, scale, pose, room geometry and lighting target. Recast the seated executive at right with Doug Leone, reference Image 2, thin rectangular glasses and older bald head. Keep the original pronounced profile facing screen LEFT, serious mildly impatient face, no smile. Replace the blurred young man seated behind him with Brian Armstrong from Image 3, light shirt and dark tie. Keep the anonymous woman behind left and huge blurred foreground head in exactly their source positions. Match the original slim natural head size, dark suit, white shirt, tie, seated posture and chair arms. Rebuild faces and necks in the same dim side lighting as bodies, shaded eye sockets, physical skin texture, asymmetric wrinkles and tired eyes. Do not import frontal portrait lighting or expressions. Table and glass positions unchanged. No captions or logos."
+  },
+  {
+    "id": "entrance-recast",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/entrance-natural.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg"
+    ],
+    "prompt": "Edit this exact movie frame, preserving the central older bald chairman Doug Leone, his face, glasses, stance, all furniture, camera, room and framing. Replace the standing gray-haired man cropped at far LEFT with Dana White from Image 2, dark suit and white shirt. Preserve his original partial side profile and crop; stocky body with realistic neck and correct natural head scale. Replace the blonde woman seen from behind at lower LEFT with Daniel Ek from Image 3, bald head and dark suit, same seated position and body orientation, head down with back of head mainly visible. Keep all other figures and positions unchanged. Monochrome black-and-white, coherent dim movie lighting and soft focus, skin shaded naturally. No portrait lighting, waxy faces, big heads, text or logos."
+  },
+  {
+    "id": "group-tight-natural",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/target-group-tight.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg"
+    ],
+    "prompt": "Create a photorealistic black-and-white 16:9 film frame. Image 1 is the EXACT framing, original body blocking, head scale, hand pose, perspective and dim light target. Recast ONLY the original first three people, preserving their positions: Tobi Lutke from Image 2 at EXTREME LEFT with most of his head cropped out and softly blurred; Dana White from Image 3 at left with one hand near his chin; Sam Altman from Image 4 at CENTER, sharply focused, leaning slightly forward with paper held at table edge, looking attentively offscreen LEFT. Keep the anonymous younger dark-haired man at far right background with knuckles touching his mouth, and desk lamps, glassware, tabletop spacing and office geometry. This shot's focus is Sam Altman, not a wide four-person group. Preserve the exact original crop including partial head cutoffs. Sam's body/head are angled slightly toward screen LEFT, serious with closed lips, slightly furrowed brows. Dana is stocky, bald, no glasses, relaxed eyelids, no smile. Tobi is bald with round glasses and original dark suit. Rebuild faces, necks, hands and bodies as coherent photography under low-key office side light, natural skin texture and asymmetry; no portrait frontal lighting or enlarged faces. Everyone wears original dark suits, pale shirts and ties. No text, watermarks, logos or captions."
+  },
+  {
+    "id": "group-late-natural",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/target-group-late.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg"
+    ],
+    "prompt": "Create a photorealistic black-and-white 16:9 film frame using Image 1 as the exact camera, framing, body pose, hand position, room and light target. Recast the original row left to right: Tobi Lutke from Image 2 in the large cropped out-of-focus foreground LEFT looking DOWN; Dana White from Image 3 CENTER LEFT sitting upright, BOTH HANDS DOWN on the tabletop, looking up attentively toward the chairman offscreen LEFT; Sam Altman from Image 4 CENTER RIGHT leaning forward with closed lips and focused eyes toward screen LEFT. Keep the anonymous younger dark-haired man at far right leaning on knuckles, exactly as original. Crucially Dana's hands rest on the table in this shot, NO hand-under-chin pose. Preserve the original tighter framing and all original relative head sizes, shoulder spacing, perspective and chair positions. Dark suits, light shirts, original ties. Dana is stocky, bald, natural heavy neck, no glasses, no smile; Tobi is bald with round glasses; Sam has his natural tousled dark hair. Coherent dim side lighting on face and body, natural creases, soft skin detail, shaded eyes and real asymmetry, no waxy skin or pasted portrait faces. No readable text, watermarks or captions."
+  }
+]

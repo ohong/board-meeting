@@ -1,0 +1,118 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "r11-acknowledge",
+  "config": {
+    "shot_id": "r11-acknowledge",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/report-natural.png"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/marc-native-voice.wav"
+    ],
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Photoreal black-and-white movie shot with exactly Image 1's oblique row composition, identities, dark suits, dim room lighting and natural face proportions. Marc Andreessen at foreground RIGHT briefly looks up toward the chairman at screen LEFT and softly says one quick word: \"Okay.\" His native voice matches Audio 1, relaxed conversational American male, not narration. Start at 0.15s and finish the entire word by 0.6s. He then shuts his mouth and listens silently for the remaining four seconds, lowering his gaze briefly to his report and glancing up again. Daniel Ek directly beside him also listens with lips closed. No other person speaks. Modest natural blinks, breathing, subtle eyelines, hands resting on papers. No additional dialogue or narration whatsoever. Static single camera frame, no cuts or zooming. Real uneven skin, no shiny wax, no smile, no exaggerated nodding or gestures. Quiet room ambience only after the one short acknowledgement."
+  },
+  "config_sha256": "843dc8784fd9e037f5e17c16daa2761cd25e24e4f88248e76f02eb6947932038",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/report-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/report-natural.png",
+      "content_type": "image/png",
+      "bytes": 1505733,
+      "sha256": "e968cc4b77916f63f6bc98ca68ac4939657ec7ff4276096c5595f5ebd502eff1",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa93ad2/f7pt03FFlPOy1tPGI8ha2_report-natural.png"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/marc-native-voice.wav",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/marc-native-voice.wav",
+      "content_type": "audio/wav",
+      "bytes": 829158,
+      "sha256": "6ddd279aca4e698b530c4df77ebab6d91517fd2cf2935c34929d4624b63c44a1",
+      "duration_seconds": 4.7,
+      "url": "https://v3b.fal.media/files/b/0aa93abb/ypBjd6XdHiPjpLsakuB_3_marc-native-voice.wav"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 1912.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 0,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 40,
+    "reserved_cents": 54,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 54,
+  "created_at": "2026-09-05T17:03:12.143Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Photoreal black-and-white movie shot with exactly Image 1's oblique row composition, identities, dark suits, dim room lighting and natural face proportions. Marc Andreessen at foreground RIGHT briefly looks up toward the chairman at screen LEFT and softly says one quick word: \"Okay.\" His native voice matches Audio 1, relaxed conversational American male, not narration. Start at 0.15s and finish the entire word by 0.6s. He then shuts his mouth and listens silently for the remaining four seconds, lowering his gaze briefly to his report and glancing up again. Daniel Ek directly beside him also listens with lips closed. No other person speaks. Modest natural blinks, breathing, subtle eyelines, hands resting on papers. No additional dialogue or narration whatsoever. Static single camera frame, no cuts or zooming. Real uneven skin, no shiny wax, no smile, no exaggerated nodding or gestures. Quiet room ambience only after the one short acknowledgement.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa93ad2/f7pt03FFlPOy1tPGI8ha2_report-natural.png"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa93abb/ypBjd6XdHiPjpLsakuB_3_marc-native-voice.wav"
+    ]
+  },
+  "submit_started_at": "2026-09-05T17:03:14.009Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07286-393b-7101-baca-c2a9c5962f83",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07286-393b-7101-baca-c2a9c5962f83",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07286-393b-7101-baca-c2a9c5962f83/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07286-393b-7101-baca-c2a9c5962f83/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07286-393b-7101-baca-c2a9c5962f83",
+  "submitted_at": "2026-09-05T17:03:14.263Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a07286-393b-7101-baca-c2a9c5962f83",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07286-393b-7101-baca-c2a9c5962f83",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07286-393b-7101-baca-c2a9c5962f83/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07286-393b-7101-baca-c2a9c5962f83/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 71.32299995422363
+    }
+  },
+  "last_checked_at": "2026-09-05T17:05:23.128Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa93ac2/aWy51W8SMjmVMplZ2Ycx3_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "aWy51W8SMjmVMplZ2Ycx3_minimax-h3.mp4",
+        "file_size": 3664821
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is the bald man in the foreground right in <Picture 1>, wearing a dark suit, white shirt, and light blue tie.\n<Subject 2> is the bald man with glasses and a beard sitting to the left of <Subject 1> in <Picture 1>, wearing a dark suit, white shirt, and dark tie.\n<Picture 1> is the edited first frame of [Shot 1], keeping the oblique row composition, lighting, and identities, but modifying the color to black-and-white.\n<Audio 1> is the voice timbre reference for <Subject 1>'s voice, providing a relaxed, conversational American male vocal texture.\n\nsummary:\n[keyframe completion + reference generation + audio reference] The target video begins with an edited black-and-white version of <Picture 1>. <Subject 1> looks up slightly and softly speaks a single word of agreement using the voice timbre from <Audio 1>, while <Subject 2> and the rest of the row sit quietly. The video remains a perfectly static shot capturing their subtle, realistic breathing and eye movements in the dim room, with no other dialogue.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the target uses the same bald man in the dark suit and light blue tie, retaining his facial features while adapting his gaze and mouth movements for the requested speech.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the target uses the same bald man with glasses, beard, dark suit, and dark tie, preserving his seated posture and appearance.\n<Picture 1> ([Shot 1] first frame): partially_preserved - the target preserves the exact oblique row composition, subjects, dark suits, and dim room lighting, but changes the color palette to black-and-white.\n<Audio 1>: reference - the target does not copy the source speech, but references its relaxed conversational American male vocal timbre for the spoken word.\n\ndetailed_description:\nThe target video is in a photoreal black-and-white cinematic style, capturing a tense, professional atmosphere in a dimly lit boardroom. The shot begins from <Picture 1>, keeping the exact oblique row composition, subjects, dark suits, dim room lighting, and natural face proportions, but transforming the color palette entirely to black-and-white. The camera holds a perfectly static single frame, with no cuts, panning, or zooming throughout the sequence. In the sharp foreground on the right, <Subject 1>, a bald man in a dark suit, white shirt, and light blue tie, is seated angled slightly inward. Directly beside him to the left sits <Subject 2>, a bald man with glasses, a beard, a dark suit, and a dark tie. Both men have their hands resting quietly on papers spread across the dark table. Further down the row to the left, a woman with dark pulled-back hair and an older grey-haired man in a patterned tie remain still and attentive, adding depth to the corporate environment. The lighting casts soft, natural shadows across their faces, emphasizing real, uneven skin texture without any shiny wax appearance.\n\nAt the beginning of the shot, only a quiet, muted room ambience is audible. <Subject 1> maintains a serious expression with no smile or exaggerated gestures. He briefly looks up, directing his gaze toward the off-screen chairman at screen left. Establishing a relaxed, conversational American male tone derived from the timbre of <Audio 1>, <Subject 1> (S1) softly says one quick word, <d>[English] Okay.</d> \n\nImmediately after the final syllable, <Subject 1> shuts his mouth completely, his lips meeting in a relaxed but firm closed position, ending all speaking motion. Carrying the duration forward, he listens silently, slowly lowering his gaze from the off-screen speaker down to the printed report on the table before him, holding his focus there for a moment, and then subtly glancing back up. Beside him, <Subject 2> remains completely silent, listening attentively with his lips pressed closed. Throughout this post-speech span, no other person speaks, and there is no additional dialogue or narration. The subjects maintain an incredibly lifelike presence through modest, natural blinks, gentle breathing rhythms, and subtle eyeline shifts. Their hands stay anchored on the papers without restless movement. The quiet room ambience seamlessly continues through the remainder of the shot, supporting the silent, realistic observation until the video concludes.\n\noverall_soundscape:\nQuiet, dim meeting room ambience, interrupted only by one short, soft spoken word, followed by silence and subtle natural rustling or breathing.\n\nnon_diegetic_music:\nN/A",
+      "seed": 777823261,
+      "timings": {
+        "inference": 3.758452471003693
+      }
+    },
+    "requestId": "01a07286-393b-7101-baca-c2a9c5962f83"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/r11-acknowledge.mp4",
+  "output_sha256": "0d0c9a51dd3f31b1def4d8a85477980903dc19be3585820a66d33f3e39825568",
+  "output_bytes": 3664821,
+  "downloaded_at": "2026-09-05T17:05:33.684Z"
+}

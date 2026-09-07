@@ -1,0 +1,17 @@
+{
+  "shot_id": "s10-interrupt",
+  "model": "minimax/h3-max/reference-to-video",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/interrupt-natural.png"
+  ],
+  "video_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s10-interrupt-motion.mp4"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav"
+  ],
+  "duration": 6,
+  "resolution": "768P",
+  "prompt_expansion_mode": "quality",
+  "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Audio 1 supplies the chairman's voice timbre. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone leans forward to interrupt the reporting executive at screen LEFT, his raised right hand falls in a small dismissive gesture. Start already speaking with brisk, casually impatient cadence. Say exactly: \"Marc, it's a little early for all that. Just speak to me in plain English.\" Stress 'plain English', run the first sentence together. Finish by 4.7 seconds. Brian Armstrong remains silent and blurred behind him. Do not change the foreground bald head."
+}

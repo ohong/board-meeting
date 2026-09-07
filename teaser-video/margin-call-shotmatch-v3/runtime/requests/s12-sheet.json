@@ -1,0 +1,135 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s12-sheet",
+  "config": {
+    "shot_id": "s12-sheet",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/sheet-natural.png"
+    ],
+    "video_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s12-sheet-motion.mp4"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav"
+    ],
+    "duration": 12,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Audio 1 supplies the chairman's voice timbre. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone holds the report low, maintains a pronounced three-quarter profile toward screen LEFT, lifts the sheet slightly and makes a loose hand gesture while talking. Brian Armstrong sits blurred behind. Say exactly, briskly and conversationally: \"In fact, I'd like to speak to the guy who put this together. Mr. Altman, is it? Does he speak English?\" Pause briefly, then continue firmly: \"I'd like to speak with the analyst who seems to have stumbled across this mess.\" Complete both parts by 11.6 seconds. A dry rhetorical question, not anger. Keep report paper real and physically stable."
+  },
+  "config_sha256": "515370d7f1806e04e011ecacf28cf1bbd288981ec69e9a8468157f6a6c9c03cd",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/sheet-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/sheet-natural.png",
+      "content_type": "image/png",
+      "bytes": 1833999,
+      "sha256": "7c19a8649a4b4409b7e47b8759c55bef712f05475fe38507e9c3185cba7e2650",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa939e1/BeTQSu3vNCY7miFr87fNu_sheet-natural.png"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "content_type": "audio/wav",
+      "bytes": 1005558,
+      "sha256": "62a7d70a84da41586403708546d50aad1c356ec26c6b4df379b9d711c4da22c1",
+      "duration_seconds": 5.7,
+      "url": "https://v3b.fal.media/files/b/0aa939f8/wDcBe_8ZaDOpJ7aG2aWdP_doug-pilot-voice.wav"
+    },
+    {
+      "kind": "video",
+      "role": "motion_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s12-sheet-motion.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s12-sheet-motion.mp4",
+      "content_type": "video/mp4",
+      "bytes": 125341,
+      "sha256": "9bfdc1da8e8230d6ba78148c5c73120cfaba58429332f684360b427775490b80",
+      "duration_seconds": 3,
+      "url": "https://v3b.fal.media/files/b/0aa939e1/P5DQStspzxyDSNEAsXFrG_s12-sheet-motion.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 24372.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 20276.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 136.552953125,
+    "reserved_cents": 161,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 161,
+  "created_at": "2026-09-05T16:26:53.009Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Audio 1 supplies the chairman's voice timbre. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone holds the report low, maintains a pronounced three-quarter profile toward screen LEFT, lifts the sheet slightly and makes a loose hand gesture while talking. Brian Armstrong sits blurred behind. Say exactly, briskly and conversationally: \"In fact, I'd like to speak to the guy who put this together. Mr. Altman, is it? Does he speak English?\" Pause briefly, then continue firmly: \"I'd like to speak with the analyst who seems to have stumbled across this mess.\" Complete both parts by 11.6 seconds. A dry rhetorical question, not anger. Keep report paper real and physically stable.",
+    "duration": 12,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa939e1/BeTQSu3vNCY7miFr87fNu_sheet-natural.png"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa939f8/wDcBe_8ZaDOpJ7aG2aWdP_doug-pilot-voice.wav"
+    ],
+    "reference_video_urls": [
+      "https://v3b.fal.media/files/b/0aa939e1/P5DQStspzxyDSNEAsXFrG_s12-sheet-motion.mp4"
+    ]
+  },
+  "submit_started_at": "2026-09-05T16:26:55.495Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07264-fb47-7c02-8951-f901b8fbde77",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-fb47-7c02-8951-f901b8fbde77",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-fb47-7c02-8951-f901b8fbde77/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-fb47-7c02-8951-f901b8fbde77/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07264-fb47-7c02-8951-f901b8fbde77",
+  "submitted_at": "2026-09-05T16:26:55.717Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a07264-fb47-7c02-8951-f901b8fbde77",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-fb47-7c02-8951-f901b8fbde77",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-fb47-7c02-8951-f901b8fbde77/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-fb47-7c02-8951-f901b8fbde77/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 92.32800006866455
+    }
+  },
+  "last_checked_at": "2026-09-05T16:33:07.232Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa939e8/yGvsToIyfKvNRZtt9RLgv_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "yGvsToIyfKvNRZtt9RLgv_minimax-h3.mp4",
+        "file_size": 9329976
+      },
+      "expanded_prompt": "subject_definitions:\n<Picture 1> is the keyframe of [Shot 1], defining the exact cast identities, camera, face angles, room, and scale.\n<Subject 1> is the chairman, derived from the foreground man in <Picture 1> (an older bald man with glasses, wearing a dark suit, white collared shirt, and dark red textured tie, holding a printed report), whose performance blocking, eyelines, speech cadence, and restrained hand gestures are referenced from <Video 1>.\n<Subject 2> is the background man in <Picture 1> (a balding man with glasses, wearing a light collared shirt and dark tie).\n<Audio 1> is the voice timbre reference for <Subject 1>'s voice, containing an English spoken vocal layer.\n\nsummary:\n[keyframe completion + reference generation + audio reference] The target video is a single, continuous black-and-white shot anchored by <Picture 1>. The chairman, <Subject 1>, sits in the foreground holding a report and delivering a firm, briskly paced dialogue. His voice timbre is guided by <Audio 1>, and his restrained gestures and speech cadence are referenced from <Video 1>. Behind him, <Subject 2> sits quietly in the blurred background.\n\nretention_analysis:\n<Picture 1> ([Shot 1] keyframe): partially_preserved - the exact cast identities, camera, face angles, room, and scale are maintained, but the rendering style is explicitly changed to black-and-white.\n<Subject 1> (appears in [Shot 1]): fully_preserved - the older bald man's identity, glasses, dark suit, white collared shirt, dark red textured tie, and report from <Picture 1> are preserved, alongside the performance blocking and restrained gestures sourced from <Video 1>.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the balding man's identity, glasses, light collared shirt, and dark tie from <Picture 1> are maintained in the background.\n<Audio 1>: reference - the voice timbre from <Audio 1> guides <Subject 1>'s spoken dialogue, while the exact target words are newly provided by the user.\n\ndetailed_description:\nThe target video is in a photoreal live-action black-and-white style with coherent dim room lighting on the faces and bodies. The single continuous shot's keyframe corresponds to <Picture 1>, maintaining the exact fixed composition, camera, and room scale without cuts or zooms. In the right foreground, <Subject 1>, the chairman, is an older bald man with glasses, wearing a dark suit, white collared shirt, and dark textured tie. He maintains a pronounced three-quarter profile toward screen left, holding a printed report low. Sitting blurred in the left background is <Subject 2>, a balding man with glasses in a light shirt and dark tie. <Subject 1> (S1) speaks with a brisk conversational pace, relaxed consonants, irregular stresses, and the voice timbre of <Audio 1>, conveying a dry, rhetorical tone without anger. Faint room tone and subtle paper sounds are audible in the background. Lifting the sheet slightly and making a loose, restrained hand gesture referenced from <Video 1>, <Subject 1> (S1) says, <d>[English] In fact, I'd like to speak to the guy who put this together. Mr. Altman, is it? Does he speak English?</d> He pauses briefly, his face showing nuanced tired muscles and shaded eyes, taking a small authentic breath. <Subject 1> (S1) then continues firmly, <d>[English] I'd like to speak with the analyst who seems to have stumbled across this mess.</d> As his voice stops and his lips close naturally, <Subject 1> immediately lowers the report slightly, settling his gesturing hand back to a stable resting position on his lap while the faint room tone continues over the final moment.\n\noverall_soundscape:\nThe soundscape features clear, natural diegetic dialogue with a voice timbre referenced from <Audio 1>, accompanied only by faint room tone and subtle cloth and paper sounds.\n\nnon_diegetic_music:\nN/A",
+      "seed": 1331629906,
+      "timings": {
+        "inference": 22.442369373020483
+      }
+    },
+    "requestId": "01a07264-fb47-7c02-8951-f901b8fbde77"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/s12-sheet.mp4",
+  "output_sha256": "c5dcb78fbeca832243dae726c9d2aa3e205ff3ef2d16df2cd526541840153a48",
+  "output_bytes": 9329976,
+  "downloaded_at": "2026-09-05T16:33:39.267Z"
+}

@@ -1,0 +1,118 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s15-introduce",
+  "config": {
+    "shot_id": "s15-introduce",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/pair-later-natural.png"
+    ],
+    "video_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s15-introduce-motion.mp4"
+    ],
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Marc Andreessen at right introduces an analyst seated offscreen LEFT. Only Marc speaks. A natural resonant middle-aged American male voice, slightly breathy and conversational, brisk reply without drama. Say exactly: \"Certainly. That would be Sam Altman, right here.\" Finish by 2.7 seconds. Gesture ONCE with an open palm toward screen LEFT on 'right here', then lower the arm naturally. Daniel Ek at left follows the gesture with his eyes, silent. Maintain original tight profile view."
+  },
+  "config_sha256": "fca79f4c54933dea11bb3eb131bb42b25b710573af5e054323a14f9aaa619635",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/pair-later-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/pair-later-natural.png",
+      "content_type": "image/png",
+      "bytes": 1547272,
+      "sha256": "1f096ffc4722de534efb7d360d28927de1e99a68706e7c73ff63f7873ea151b3",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa93a30/1tH1D0If-hVFu4j6HuG2O_pair-later-natural.png"
+    },
+    {
+      "kind": "video",
+      "role": "motion_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s15-introduce-motion.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s15-introduce-motion.mp4",
+      "content_type": "video/mp4",
+      "bytes": 134623,
+      "sha256": "4d481574edff87403a2e1c432e1c8aa4dea7f4c90d2c42a6a9c4979c28fdfa29",
+      "duration_seconds": 2.166667,
+      "url": "https://v3b.fal.media/files/b/0aa93a30/jCEorS5htTT-_1TcQe7d4_s15-introduce-motion.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 17699.8123825,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 13603.8123825,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 67.207624765,
+    "reserved_cents": 84,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 84,
+  "created_at": "2026-09-05T16:36:14.750Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Marc Andreessen at right introduces an analyst seated offscreen LEFT. Only Marc speaks. A natural resonant middle-aged American male voice, slightly breathy and conversational, brisk reply without drama. Say exactly: \"Certainly. That would be Sam Altman, right here.\" Finish by 2.7 seconds. Gesture ONCE with an open palm toward screen LEFT on 'right here', then lower the arm naturally. Daniel Ek at left follows the gesture with his eyes, silent. Maintain original tight profile view.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa93a30/1tH1D0If-hVFu4j6HuG2O_pair-later-natural.png"
+    ],
+    "reference_video_urls": [
+      "https://v3b.fal.media/files/b/0aa93a30/jCEorS5htTT-_1TcQe7d4_s15-introduce-motion.mp4"
+    ]
+  },
+  "submit_started_at": "2026-09-05T16:36:16.742Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a0726d-8b85-7971-a046-fd1b62332e68",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-8b85-7971-a046-fd1b62332e68",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-8b85-7971-a046-fd1b62332e68/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-8b85-7971-a046-fd1b62332e68/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a0726d-8b85-7971-a046-fd1b62332e68",
+  "submitted_at": "2026-09-05T16:36:16.928Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a0726d-8b85-7971-a046-fd1b62332e68",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-8b85-7971-a046-fd1b62332e68",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-8b85-7971-a046-fd1b62332e68/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-8b85-7971-a046-fd1b62332e68/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 98.48799991607666
+    }
+  },
+  "last_checked_at": "2026-09-05T16:40:11.885Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa93a39/-B3Jaimb4bS2G4KuxnNcm_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "-B3Jaimb4bS2G4KuxnNcm_minimax-h3.mp4",
+        "file_size": 3639514
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is the bald middle-aged man on the right in <Picture 1>, featuring nuanced tired facial muscles, face asymmetry, and shaded eyes, wearing a dark suit, white shirt, and light tie, whose performance blocking and gesturing action are sourced from the man in <Video 1>.\n<Subject 2> is the bald man on the left in <Picture 1>, featuring a beard and dark-rimmed glasses, wearing a dark suit, white shirt, and dark tie, whose observing eyeline is sourced from the woman in <Video 1>.\n<Picture 1> is the composition anchor of [Shot 1], showing a black-and-white boardroom framing of <Subject 1> and <Subject 2>.\n<Audio 1> is the voice cadence and speech rhythm reference for <Subject 1>'s dialogue.\n\nsummary:\n[keyframe completion + reference generation + audio reference] The target video is a continuous black-and-white static shot anchored by the exact composition of <Picture 1>. Seated on the right, <Subject 1> (Marc Andreessen) delivers a brisk line of dialogue, drawing his performance blocking and restrained gestures from <Video 1> while adopting his speech cadence from <Audio 1>. As he speaks, he gestures with an open palm toward screen left. Beside him, <Subject 2> (Daniel Ek) sits silently and observes, shifting his gaze to follow the gesture based on the reaction in <Video 1>. The scene preserves the photoreal boardroom lighting and identities from <Picture 1> without cuts or camera movement.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the exact facial structure, face asymmetry, bald head, dark suit, and light tie from <Picture 1> are maintained, while the performance blocking and gesturing actions sourced from <Video 1> are applied to him.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the exact facial structure, beard, glasses, dark suit, and dark tie from <Picture 1> are maintained, while the silent observing and gaze-shifting behavior sourced from <Video 1> is applied to him.\n<Picture 1> ([Shot 1] composition anchor): fully_preserved - the exact black-and-white style, dim boardroom lighting, tight profile camera angle, scale, and placement of the two subjects are preserved.\n<Audio 1>: reference - the speech cadence, rhythm, relaxed consonants, and conversational pace from <Audio 1> guide <Subject 1>'s delivery, though the exact spoken words are authored by the user.\n\ndetailed_description:\nThe target video is in a photoreal live-action black-and-white style, maintaining the exact fixed composition, tight profile camera angle, scale, and coherent dim boardroom lighting of <Picture 1> throughout. [Shot 1] The shot begins anchored on the composition of <Picture 1>. On the right, <Subject 1>, a bald middle-aged man wearing a dark suit, white shirt, and light tie, sits in profile with nuanced tired facial muscles, face asymmetry, and shaded eyes. To his left sits <Subject 2>, a bald man with a beard and dark-rimmed glasses, wearing a dark suit, white shirt, and dark tie. A faint room tone with subtle cloth and paper sounds establishes the quiet atmosphere. Drawing his speech cadence and relaxed consonants from <Audio 1>, <Subject 1> (S1) speaks with a natural, resonant middle-aged American male voice in a slightly breathy and conversational delivery. Without staring at the camera, <Subject 1> (S1) begins a brisk reply, <d>[English] Certainly. That would be Sam Altman,</d> At this exact moment, maintaining his restrained gestures and authentic thoughtful hesitation modeled after <Video 1>, <Subject 1> (S1) raises his right hand and says, <d>[English] right here.</d> During these final words, he gestures once with an open palm toward screen left. Immediately after his speech concludes, <Subject 1> closes his lips in a relaxed position and naturally lowers his arm back down. Simultaneously, <Subject 2>, remaining silent, follows the gesture by shifting his eyes toward screen left. The quiet room tone continues underneath as the two men maintain their restrained presence in the static boardroom until the video ends.\n\noverall_soundscape:\nThe overall soundscape features clear, natural diegetic dialogue from the main speaker, underpinned by a continuous, faint room tone and subtle cloth and paper rustling sounds, with no non-diegetic music or narrator present.\n\nnon_diegetic_music:\nN/A",
+      "seed": 648575121,
+      "timings": {
+        "inference": 6.460331202004454
+      }
+    },
+    "requestId": "01a0726d-8b85-7971-a046-fd1b62332e68"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/s15-introduce.mp4",
+  "output_sha256": "346717fadb362375c802defb76ea80bb89eabf78e59375e50f4f36c8fbf4e223",
+  "output_bytes": 3639514,
+  "downloaded_at": "2026-09-05T16:40:13.299Z"
+}

@@ -1,0 +1,101 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "r13-tight-reaction",
+  "config": {
+    "shot_id": "r13-tight-reaction",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/group-tight-natural.png"
+    ],
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Animate Image 1 as an understated SILENT reaction shot in a realistic black-and-white movie. EXACT existing identities, body shapes, head positions, tabletop geometry, camera framing and room lighting stay fixed. These people listen to a speaker OUTSIDE the frame. ALL visible mouths remain gently CLOSED throughout. No one on screen speaks, nods repeatedly, smiles or gestures to make a point. Only natural tiny eye movements, occasional blinks, breathing and small finger shifts. No camera movement, no zoom, no cut, no newly appearing people. Soft room hum only; no dialogue, voiceover, narration, music or captions. Sam Altman in sharp focus at CENTER holds his report and looks attentively to offscreen LEFT, a little anxious; he makes a small glance down at the paper and returns to the same left eyeline, no direct camera look. Dana White at left holds his chin, shifts only his eyes. Tobi Lutke stays cropped and blurred at extreme left. The anonymous man at right keeps knuckles at his mouth. Preserve the original tight analyst-centered composition. Skin and fabric are physically real with coherent dim light and natural facial asymmetry."
+  },
+  "config_sha256": "47ac0d0eaadb3fd07d9c0f93bcd353070978efa0e638d97e68a362348d7a1c94",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/group-tight-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/group-tight-natural.png",
+      "content_type": "image/png",
+      "bytes": 1663806,
+      "sha256": "c800d00a34f95349ceec6c19666153fc392252d2394ff36280cb7d4721bf8fd3",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa93b33/bwv2pyeDxjrsNxwSwtT3e_group-tight-natural.png"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 1536.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 0,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 40,
+    "reserved_cents": 54,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 54,
+  "created_at": "2026-09-05T17:23:16.390Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Animate Image 1 as an understated SILENT reaction shot in a realistic black-and-white movie. EXACT existing identities, body shapes, head positions, tabletop geometry, camera framing and room lighting stay fixed. These people listen to a speaker OUTSIDE the frame. ALL visible mouths remain gently CLOSED throughout. No one on screen speaks, nods repeatedly, smiles or gestures to make a point. Only natural tiny eye movements, occasional blinks, breathing and small finger shifts. No camera movement, no zoom, no cut, no newly appearing people. Soft room hum only; no dialogue, voiceover, narration, music or captions. Sam Altman in sharp focus at CENTER holds his report and looks attentively to offscreen LEFT, a little anxious; he makes a small glance down at the paper and returns to the same left eyeline, no direct camera look. Dana White at left holds his chin, shifts only his eyes. Tobi Lutke stays cropped and blurred at extreme left. The anonymous man at right keeps knuckles at his mouth. Preserve the original tight analyst-centered composition. Skin and fabric are physically real with coherent dim light and natural facial asymmetry.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa93b33/bwv2pyeDxjrsNxwSwtT3e_group-tight-natural.png"
+    ]
+  },
+  "submit_started_at": "2026-09-05T17:23:17.471Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07298-964e-7393-bf3d-50c70db020cf",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07298-964e-7393-bf3d-50c70db020cf",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07298-964e-7393-bf3d-50c70db020cf/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07298-964e-7393-bf3d-50c70db020cf/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07298-964e-7393-bf3d-50c70db020cf",
+  "submitted_at": "2026-09-05T17:23:17.740Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a07298-964e-7393-bf3d-50c70db020cf",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07298-964e-7393-bf3d-50c70db020cf",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07298-964e-7393-bf3d-50c70db020cf/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07298-964e-7393-bf3d-50c70db020cf/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 52.44099998474121
+    }
+  },
+  "last_checked_at": "2026-09-05T17:24:47.319Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa93b38/Gj6_Pe2joSHV-hfasWULX_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "Gj6_Pe2joSHV-hfasWULX_minimax-h3.mp4",
+        "file_size": 3435756
+      },
+      "expanded_prompt": "subject_definitions:\n<Picture 1> is the keyframe of [Shot 1], showing four men sitting at a table with clear water glasses in a dimly lit room in black-and-white.\n<Subject 1> is the man in sharp focus at the center of <Picture 1>, featuring dark hair, wearing a dark suit, a crisp white shirt, and a dark tie, holding a piece of paper over the table.\n<Subject 2> is the bald man to the left of center in <Picture 1>, wearing a dark suit, white shirt, and patterned dark tie, with his left hand holding his chin.\n<Subject 3> is the cropped and blurred man at the extreme left edge of <Picture 1>, wearing glasses, with a hand near his face.\n<Subject 4> is the man on the right side of <Picture 1>, featuring dark curly hair and wearing a dark suit, with his hand and knuckles firmly resting against his mouth.\n\nsummary:\n[keyframe completion] The target video begins with <Picture 1> as a static, black-and-white reaction shot. <Subject 1> sits in sharp focus at the center, holding a report and glancing slightly at it before looking back left. <Subject 2>, <Subject 3>, and <Subject 4> maintain their fixed poses around him, listening silently to an off-screen speaker with only subtle, natural micro-movements like blinking and breathing.\n\nretention_analysis:\n<Picture 1> ([Shot 1] keyframe): fully_preserved - the target video starts from this exact black-and-white composition, maintaining the tight framing, dim lighting, tabletop geometry with glasses, and the positions of all four men.\n<Subject 1> (appears in [Shot 1]): fully_preserved - his identity, dark hair, dark suit, white shirt, dark tie, holding the paper, and exact seated position at the center are maintained; he only performs minor eye and finger shifts without changing his core pose.\n<Subject 2> (appears in [Shot 1]): fully_preserved - his bald appearance, suit and tie, and pose holding his chin remain fixed, showing only slight eye movements.\n<Subject 3> (appears in [Shot 1]): fully_preserved - his cropped, blurred presence at the extreme left edge with glasses is perfectly maintained.\n<Subject 4> (appears in [Shot 1]): fully_preserved - his dark curly hair, suit, and exact pose with knuckles at his mouth remain unchanged.\n\ndetailed_description:\nThe target video is in a realistic black-and-white movie style, capturing the crisp, physically real textures of skin and fabric under coherent, dim room lighting with natural facial asymmetry.\n\n[Shot 1] The static shot begins from <Picture 1>, maintaining a strict, locked-off camera with no movement, zooming, or cutting. The tight, analyst-centered composition perfectly preserves the original geometry of the dark tabletop, which holds partially filled clear water glasses reflecting the moody light. Four men sit side-by-side, their body shapes and head positions remaining completely fixed as they listen intently to an unseen speaker situated outside the frame to the off-screen left. Throughout the continuous sequence, the room is filled only with a soft, ambient room hum; absolutely no dialogue, voiceover, narration, music, or captions are heard, and every visible mouth remains gently closed. In sharp focus at the center, <Subject 1> sits with dark hair, a dark suit, a crisp white shirt, and a dark tie. He holds a piece of paper over the table, keeping a steady grip on the report. To his immediate left, <Subject 2> appears as a bald man in a dark suit, white shirt, and patterned dark tie, locked in a static pose with his left hand securely holding his chin. At the extreme left edge, <Subject 3> remains heavily cropped and softly blurred, wearing glasses with a hand near his face. On the right side of the frame, <Subject 4>, a man with dark curly hair in a dark suit, keeps his hand and knuckles firmly resting against his mouth. As the unseen speaker presumably talks off-camera, no one on screen speaks, nods, smiles, or gestures to make a point. The visible physical progression is restricted entirely to natural micro-movements: subtle chest rises from breathing, occasional blinks, and tiny eye shifts. <Subject 1> looks attentively and slightly anxiously toward the off-screen left. Midway through the hold, <Subject 1> makes a small, understated downward glance at the paper in his hands, accompanied by a tiny, natural shift of his fingers against the crisp paper, before smoothly returning his eyeline to the exact same off-screen left position. He never breaks character to look directly into the camera lens. Beside him, <Subject 2> subtly shifts only his eyes while maintaining his fixed grip on his chin. <Subject 3> and <Subject 4> remain perfectly still in their respective blurred and focused zones, anchored by their resting hands. The quiet, tense observation continues flawlessly, preserving the identities and exact opening postures without introducing any newly appearing people or changing the solemn, cinematic atmosphere, ending precisely on this held, silent reaction state.\n\noverall_soundscape:\nThe target video features a continuous, soft ambient room hum, emphasizing the quiet, tense atmosphere of the silent reaction shot without any diegetic dialogue or sound effects.\n\nnon_diegetic_music:\nN/A",
+      "seed": 2009207736,
+      "timings": {
+        "inference": 3.6200870320026297
+      }
+    },
+    "requestId": "01a07298-964e-7393-bf3d-50c70db020cf"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/r13-tight-reaction.mp4",
+  "output_sha256": "c2d49614f360be3468c0433d16ea528acdc327a6858debff9658a84eca532d9a",
+  "output_bytes": 3435756,
+  "downloaded_at": "2026-09-05T17:25:31.135Z"
+}

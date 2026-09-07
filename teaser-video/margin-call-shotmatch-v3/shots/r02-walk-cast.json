@@ -1,0 +1,18 @@
+{
+  "shot_id": "r02-walk-cast",
+  "model": "minimax/h3-max/reference-to-video",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/walk-natural.png",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg"
+  ],
+  "video_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s02-walk-motion.mp4"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav"
+  ],
+  "duration": 5,
+  "resolution": "768P",
+  "prompt_expansion_mode": "quality",
+  "prompt": "Reenact the lateral walking and foreground occlusion of Video 1 using the exact cast of Image 1. Image 2 reinforces Marc Andreessen's BALD identity when he moves through the foreground. Doug Leone is the older BALD chairman with thin rectangular glasses, dark suit and white shirt, walking toward screen RIGHT behind seated executives. Marc Andreessen is the large BALD executive in the foreground: he must remain the same bald, heavyset man when the camera pan carries him from right to left. Never restore the original actor's face or add brown hair to Marc. All near-camera male executives are bald. Preserve Doug's same older face, glasses, head proportions, dim natural lighting and three-quarter profile. No new identifiable people appear. Camera tracks Doug gently sideways while a blurred bald foreground head briefly occludes him. Doug says naturally at 1.0s, in a quick quiet older American voice matching Audio 1, \"Please sit down.\" Finish at 2.2s, then continue moving purposefully. No other speech. Filmic black-and-white realism, no beauty fill, no waxy faces, small natural head movement. A single continuous moving shot with real depth, not a static portrait. No music, text, subtitles or narrator."
+}

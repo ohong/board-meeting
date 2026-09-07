@@ -1,0 +1,135 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s03-welcome",
+  "config": {
+    "shot_id": "s03-welcome",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/standing-natural.png"
+    ],
+    "video_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s03-welcome-motion.mp4"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav"
+    ],
+    "duration": 11,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Audio 1 supplies the chairman's voice timbre. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone stands in the exact three-quarter angle, serious but courteous, glances once across the room. He speaks immediately, then starts to lower himself toward his chair near the end. Speak with dry authority and a quick flowing apology. Say exactly: \"Welcome, everyone. I must apologize for dragging you all here at such an uncommon hour. But from what I've been told, this matter needs to be dealt with urgently.\" Finish by 9.8 seconds and remain naturally attentive."
+  },
+  "config_sha256": "a662a02b580bbc74a8cfe3ecef744cdb632406fc5a2bc14d20ee6d84af07c7e4",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/standing-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/standing-natural.png",
+      "content_type": "image/png",
+      "bytes": 1592008,
+      "sha256": "bb2be0f7225937df59d7bce23ad404bf897c5adb21cc26ce9ab0870c4c41ae7e",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa939df/PFpGmJF0Wu53BaO-3SfM1_standing-natural.png"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "content_type": "audio/wav",
+      "bytes": 1005558,
+      "sha256": "62a7d70a84da41586403708546d50aad1c356ec26c6b4df379b9d711c4da22c1",
+      "duration_seconds": 5.7,
+      "url": "https://v3b.fal.media/files/b/0aa939f7/8eDbbr8LFtnh4bpP2rfQj_doug-pilot-voice.wav"
+    },
+    {
+      "kind": "video",
+      "role": "motion_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s03-welcome-motion.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s03-welcome-motion.mp4",
+      "content_type": "video/mp4",
+      "bytes": 121063,
+      "sha256": "28f0761aa9f9d7f25ab0758ff8bd5f5b2eac3619332f2491694eea72748cdb3c",
+      "duration_seconds": 2.5,
+      "url": "https://v3b.fal.media/files/b/0aa939f7/a-ZJt__l7clBolyzCL9EB_s03-welcome-motion.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 20642.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 16546.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 121.09295312500001,
+    "reserved_cents": 144,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 144,
+  "created_at": "2026-09-05T16:26:39.225Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Audio 1 supplies the chairman's voice timbre. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone stands in the exact three-quarter angle, serious but courteous, glances once across the room. He speaks immediately, then starts to lower himself toward his chair near the end. Speak with dry authority and a quick flowing apology. Say exactly: \"Welcome, everyone. I must apologize for dragging you all here at such an uncommon hour. But from what I've been told, this matter needs to be dealt with urgently.\" Finish by 9.8 seconds and remain naturally attentive.",
+    "duration": 11,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa939df/PFpGmJF0Wu53BaO-3SfM1_standing-natural.png"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa939f7/8eDbbr8LFtnh4bpP2rfQj_doug-pilot-voice.wav"
+    ],
+    "reference_video_urls": [
+      "https://v3b.fal.media/files/b/0aa939f7/a-ZJt__l7clBolyzCL9EB_s03-welcome-motion.mp4"
+    ]
+  },
+  "submit_started_at": "2026-09-05T16:26:41.765Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07264-c6f6-7f92-8826-3838da4e2ee7",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-c6f6-7f92-8826-3838da4e2ee7",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-c6f6-7f92-8826-3838da4e2ee7/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-c6f6-7f92-8826-3838da4e2ee7/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07264-c6f6-7f92-8826-3838da4e2ee7",
+  "submitted_at": "2026-09-05T16:26:42.332Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a07264-c6f6-7f92-8826-3838da4e2ee7",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-c6f6-7f92-8826-3838da4e2ee7",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-c6f6-7f92-8826-3838da4e2ee7/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-c6f6-7f92-8826-3838da4e2ee7/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 140.22000002861023
+    }
+  },
+  "last_checked_at": "2026-09-05T16:33:04.965Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa939eb/5uLRgAjibqedUTZ7kSLfS_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "5uLRgAjibqedUTZ7kSLfS_minimax-h3.mp4",
+        "file_size": 7585643
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is the older bald man in <Picture 1>, wearing glasses, a dark suit, a white collared shirt, and a dark tie; <Video 1> provides his performance blocking, eyelines, and restrained gestures.\n<Picture 1> is the first frame composition anchor of [Shot 1], establishing the black-and-white boardroom, camera, face angles, and scale.\n<Audio 1> is the voice timbre reference for <Subject 1>'s voice, containing a spoken vocal layer.\n\nsummary:\n[keyframe completion + reference generation + audio reference] The video is a single continuous shot starting from <Picture 1>, featuring <Subject 1> standing in a dim black-and-white boardroom. Adapting performance blocking and gestures from <Video 1>, <Subject 1> delivers a brisk, authoritative apology to the room using the voice timbre from <Audio 1>. As he finishes his precise dialogue, he seamlessly lowers himself toward his chair and remains attentively seated.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the target perfectly maintains his exact identity, bald head, glasses, dark suit, white shirt, and dark tie from <Picture 1>, while incorporating the requested eyelines, blocking, and restrained gestures from <Video 1>.\n<Picture 1> ([Shot 1] first frame): fully_preserved - the target video exactly replicates the black-and-white boardroom setting, dim lighting, camera placement, room scale, and precise three-quarter face angle.\n<Audio 1>: reference - the target audio uses the voice timbre from <Audio 1> for the character's spoken dialogue, matching its tone without directly copying the original lexical content.\n\ndetailed_description:\nThe target video is in a photoreal live-action black-and-white cinematic style. Coherent dim room lighting casts accurate shadows across the subject's face and body in the boardroom setting.\n[Shot 1] The shot begins with the exact composition of <Picture 1>. The camera is a perfectly locked-off static shot that maintains the fixed room scale and framing without any cuts or zooms. <Subject 1>, the older bald man wearing glasses, a dark suit, a white collared shirt, and a dark tie, stands at a precise three-quarter angle. His face exhibits nuanced, tired facial muscles, natural asymmetry, and accurate head and neck proportions under the shaded lighting. The ambient soundscape is sparse, containing only faint room tone and the subtle rustling of cloth and paper. The voice of <Subject 1> (S1) features the timbre of <Audio 1>, characterized by natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation, and a brisk conversational pace with dry authority. <Subject 1> glances once across the room, carefully keeping his eyeline away from the camera. Adopting the restrained gestures and performance blocking derived from <Video 1>, <Subject 1> (S1) speaks immediately, <d>[English] Welcome, everyone.</d> He maintains his serious but courteous demeanor and accurate speech-linked lip movements, <Subject 1> (S1) offering a quick, flowing apology, <d>[English] I must apologize for dragging you all here at such an uncommon hour.</d> Near the end of his address, he begins a smooth, restrained downward movement. As he starts to lower himself toward his chair, <Subject 1> (S1) concludes his statement, <d>[English] But from what I've been told, this matter needs to be dealt with urgently.</d> Immediately after the final word, his voice stops, his lips meet in a relaxed closed position, and the dialogue entirely ceases. He completes the physical progression of lowering his body into the unseen chair, his suit shifting slightly as he settles his weight. For the remainder of the video, he remains naturally attentive, holding his three-quarter gaze across the room in silence as the faint diegetic room tone continues until the end.\n\noverall_soundscape:\nThe soundscape consists of clear, natural diegetic dialogue spoken with the voice timbre of <Audio 1>, accompanied only by faint room tone and subtle cloth or paper sounds, without any prominent background noise.\n\nnon_diegetic_music:\nN/A",
+      "seed": 130455259,
+      "timings": {
+        "inference": 19.11712618599995
+      }
+    },
+    "requestId": "01a07264-c6f6-7f92-8826-3838da4e2ee7"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/s03-welcome.mp4",
+  "output_sha256": "093372d4d23e190b599cc88ef64131eb566ffb54356f03a7c53061acdecf938b",
+  "output_bytes": 7585643,
+  "downloaded_at": "2026-09-05T16:33:28.889Z"
+}

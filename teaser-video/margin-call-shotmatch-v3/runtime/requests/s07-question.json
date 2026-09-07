@@ -1,0 +1,135 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s07-question",
+  "config": {
+    "shot_id": "s07-question",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/question-natural.png"
+    ],
+    "video_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s07-question-motion.mp4"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav"
+    ],
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Audio 1 supplies the chairman's voice timbre. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone is the only speaker. Keep his torso slightly angled left and the soft foreground colleague at bottom right. He looks from one colleague to another, asks with understated impatience and a slight eyebrow lift: \"So why doesn't somebody tell me what they think is going on here?\" Begin at 0.1 seconds and finish by 4.2 seconds. No smile."
+  },
+  "config_sha256": "c0b4ba73f61803aa5ae3ccff5c9fd900e0284af0b1b41fb7f7e2a4a8eca9462c",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/question-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/question-natural.png",
+      "content_type": "image/png",
+      "bytes": 1442525,
+      "sha256": "38d8ea7036f9110ae6816b3f40568b25ba43f4018cf2c0e010bb9900b34a925e",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa939e0/2Sx_yizMSFNTvRli9PBA1_question-natural.png"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "content_type": "audio/wav",
+      "bytes": 1005558,
+      "sha256": "62a7d70a84da41586403708546d50aad1c356ec26c6b4df379b9d711c4da22c1",
+      "duration_seconds": 5.7,
+      "url": "https://v3b.fal.media/files/b/0aa939f7/gkEfeTJs7XcRXcrypUhrk_doug-pilot-voice.wav"
+    },
+    {
+      "kind": "video",
+      "role": "motion_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s07-question-motion.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s07-question-motion.mp4",
+      "content_type": "video/mp4",
+      "bytes": 67540,
+      "sha256": "6e6bd9add87d48ad33a57529a9be930ca6547970a9f3f1aaed843c87617e894c",
+      "duration_seconds": 2.466667,
+      "url": "https://v3b.fal.media/files/b/0aa939e0/MKrsz62B-LAEmg58Ipe-h_s07-question-motion.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 20393.8123825,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 16297.8123825,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 72.595624765,
+    "reserved_cents": 90,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 90,
+  "created_at": "2026-09-05T16:26:42.971Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Audio 1 supplies the chairman's voice timbre. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone is the only speaker. Keep his torso slightly angled left and the soft foreground colleague at bottom right. He looks from one colleague to another, asks with understated impatience and a slight eyebrow lift: \"So why doesn't somebody tell me what they think is going on here?\" Begin at 0.1 seconds and finish by 4.2 seconds. No smile.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa939e0/2Sx_yizMSFNTvRli9PBA1_question-natural.png"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa939f7/gkEfeTJs7XcRXcrypUhrk_doug-pilot-voice.wav"
+    ],
+    "reference_video_urls": [
+      "https://v3b.fal.media/files/b/0aa939e0/MKrsz62B-LAEmg58Ipe-h_s07-question-motion.mp4"
+    ]
+  },
+  "submit_started_at": "2026-09-05T16:26:48.964Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07264-e257-7403-84d7-3cf26de03c82",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-e257-7403-84d7-3cf26de03c82",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-e257-7403-84d7-3cf26de03c82/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-e257-7403-84d7-3cf26de03c82/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 1
+  },
+  "request_id": "01a07264-e257-7403-84d7-3cf26de03c82",
+  "submitted_at": "2026-09-05T16:26:49.335Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a07264-e257-7403-84d7-3cf26de03c82",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-e257-7403-84d7-3cf26de03c82",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-e257-7403-84d7-3cf26de03c82/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07264-e257-7403-84d7-3cf26de03c82/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 127.19099998474121
+    }
+  },
+  "last_checked_at": "2026-09-05T16:33:05.607Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa93a03/bUUEuzjnX3v3sCYupg_8R_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "bUUEuzjnX3v3sCYupg_8R_minimax-h3.mp4",
+        "file_size": 2902912
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is the older bald chairman with glasses, wearing a dark suit, a white shirt, and a dark tie in <Picture 1>, who performs the eyelines, speech cadence, and restrained gestures sourced from <Video 1>.\n<Subject 2> is the soft, out-of-focus colleague visible in the right foreground in <Picture 1> and <Video 1>.\n<Picture 1> is the composition anchor of [Shot 1], defining the exact black-and-white framing, camera placement, face angles, and room scale.\n<Audio 1> is the voice timbre reference for <Subject 1>'s voice, providing his natural spoken delivery style.\n\nsummary:\n[keyframe completion + reference generation + audio reference] The target video is a single continuous black-and-white shot of a boardroom where <Subject 1>, the chairman, asks a question to his colleagues. Anchored by the composition of <Picture 1>, <Subject 1> looks between colleagues and speaks with a nuanced, tired expression, performing the restrained gestures and eyelines from <Video 1>. His voice timbre is guided by <Audio 1>. A blurry <Subject 2> sits in the right foreground.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the target uses the exact identity, bald head, glasses, dark suit, white shirt, and dark tie from <Picture 1>, while performing the eyelines, speech cadence, and restrained gestures from <Video 1>.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the target maintains the soft, out-of-focus foreground placement from <Picture 1> and <Video 1>.\n<Picture 1> ([Shot 1] composition anchor): fully_preserved - the target exactly preserves the black-and-white aesthetic, camera framing, face angles, room scale, and dim lighting on the face and body.\n<Audio 1>: reference - <Audio 1> serves as the voice timbre and delivery style reference for <Subject 1>'s spoken dialogue, guiding his brisk conversational pace and natural speech.\n\ndetailed_description:\nThe target video is in a photoreal live-action black-and-white style. The lighting is dim and coherent, casting realistic shadows and shaded areas across faces and bodies in a professional boardroom setting.\n[Shot 1] The shot's composition corresponds exactly to <Picture 1>, framing a static, continuous view with no cuts or zooms that preserves the exact camera placement, room scale, and face angles. <Subject 1>, an older bald chairman with glasses, a dark suit, a crisp white shirt, and a dark tie, sits with his torso slightly angled to the left in a dark leather chair. In the bottom right foreground, <Subject 2> remains a soft, out-of-focus presence. During the brief opening moment, the ambient soundscape consists of faint room tone and subtle cloth and paper rustling. Drawing upon the voice timbre of <Audio 1>, the chairman's (S1) voice is characterized by a brisk conversational pace, natural connected speech, relaxed consonants, irregular stresses, small breaths, and an absence of theatrical declamation. <Subject 1> (S1) exhibits a nuanced, tired facial expression with shaded eyes, authentic asymmetrical muscle tension, and realistic head-to-neck proportions. Following the performance blocking of <Video 1>, he shifts his gaze from one off-camera colleague to another, displaying understated impatience without ever looking directly at the camera. Lifting his eyebrow slightly and incorporating restrained, accurate speech-linked gestures, the chairman (S1) asks with authentic thoughtful hesitation, <d>[English] So why doesn't somebody tell me what they think is going on here?</d> Immediately after his words end, his lips close into a firm, serious line without a smile. He maintains his seated posture and holds his questioning gaze toward the colleague, while the subtle room tone and quiet rustling continue through the end of the video.\n\noverall_soundscape:\nThe overall soundscape consists of clear natural diegetic dialogue from the chairman, accompanied by faint room tone and subtle cloth and paper sounds without any music or narration.\n\nnon_diegetic_music:\nN/A",
+      "seed": 1111431829,
+      "timings": {
+        "inference": 7.618216574017424
+      }
+    },
+    "requestId": "01a07264-e257-7403-84d7-3cf26de03c82"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/s07-question.mp4",
+  "output_sha256": "1e8a70b541787651234758045628037e36d891988a6e1e33a1f0cb0f21885c48",
+  "output_bytes": 2902912,
+  "downloaded_at": "2026-09-05T16:33:30.657Z"
+}

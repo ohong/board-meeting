@@ -1,0 +1,14 @@
+{
+  "shot_id": "r02-walk-image-only",
+  "model": "minimax/h3-max/reference-to-video",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/walk-natural.png"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav"
+  ],
+  "duration": 5,
+  "resolution": "768P",
+  "prompt_expansion_mode": "quality",
+  "prompt": "Animate this exact black-and-white movie frame as a single natural lateral tracking shot in a boardroom. The older bald executive with thin rectangular glasses is Doug Leone; he walks toward screen RIGHT behind the seated bald executive Marc Andreessen in foreground. The camera pans right at Doug's walking speed. Marc leans down toward his table and passes out of the LEFT edge due to parallax, keeping his bald head and same face. Do not add any other person entering the frame; only the two existing men, their chairs and the wall. Doug takes two or three purposeful steps, gently moving his shoulders and arms, turns his head briefly toward the people seated offscreen. At 1.1 seconds he says in the natural low, quick older American voice of Audio 1, \"Please sit down.\" All speech ends by 2.5 seconds, with precise natural lips. Doug continues walking toward the right. Exact image identities and proportions, physically coherent soft dim room lighting, natural wrinkles, no portrait gaze, no smile, no face changes. No cuts, music, subtitles, logos or narrator. Quiet footsteps and chair rustle."
+}

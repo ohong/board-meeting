@@ -1,0 +1,106 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "r09-group-silent",
+  "config": {
+    "shot_id": "r09-group-silent",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/group-natural.png"
+    ],
+    "video_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s09-group-motion.mp4"
+    ],
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "A silent, restrained black-and-white boardroom REACTION shot. Reenact the tiny movements and eye directions of Video 1 using ONLY the identities and room of Image 1. Four men listen to someone OUTSIDE the frame. NONE OF THE VISIBLE MEN SPEAKS. Their lips remain gently closed throughout. Tobi Lutke at cropped left stays still, hands resting down on the table, looks offscreen LEFT. Dana White center keeps knuckles under his chin, tired serious eyes glancing toward the chairman offscreen LEFT. Sam Altman beside him looks DOWN reading his report, makes one small page adjustment and briefly looks left. The anonymous far-right colleague looks down. Ordinary blinks and quiet breathing only. No gesturing speaker, no camera-facing lecture, no synchronized nods. Low-key room lighting, realistic skin texture and soft focus; preserve all face proportions and exact camera frame. No camera movement or cuts. Only a quiet room hum and barely audible paper rustle. No speech, dialogue, voiceover, narration, music or captions."
+  },
+  "config_sha256": "f9a67bb855a29ee77f93dd4b2baf46447b19397d6ee5f0583f664d2bfc99306c",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/group-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/group-natural.png",
+      "content_type": "image/png",
+      "bytes": 1855937,
+      "sha256": "e7e59255e133d04f217839083e2e806db652da5aeca782e2bfda153003e3dbcb",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa93a5a/7QwAUSGjitds1ToSfHVMs_group-natural.png"
+    },
+    {
+      "kind": "video",
+      "role": "motion_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s09-group-motion.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s09-group-motion.mp4",
+      "content_type": "video/mp4",
+      "bytes": 85624,
+      "sha256": "deaf3a5fbb12766e62da3c185b5fd5227cb0afe778007a0891d8ac70cd12f257",
+      "duration_seconds": 2.1,
+      "url": "https://v3b.fal.media/files/b/0aa93a71/djYnn_xAiA7iPvue3pL-i_s09-group-motion.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 17202.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 13106.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 66.212953125,
+    "reserved_cents": 83,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 83,
+  "created_at": "2026-09-05T16:47:05.268Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "A silent, restrained black-and-white boardroom REACTION shot. Reenact the tiny movements and eye directions of Video 1 using ONLY the identities and room of Image 1. Four men listen to someone OUTSIDE the frame. NONE OF THE VISIBLE MEN SPEAKS. Their lips remain gently closed throughout. Tobi Lutke at cropped left stays still, hands resting down on the table, looks offscreen LEFT. Dana White center keeps knuckles under his chin, tired serious eyes glancing toward the chairman offscreen LEFT. Sam Altman beside him looks DOWN reading his report, makes one small page adjustment and briefly looks left. The anonymous far-right colleague looks down. Ordinary blinks and quiet breathing only. No gesturing speaker, no camera-facing lecture, no synchronized nods. Low-key room lighting, realistic skin texture and soft focus; preserve all face proportions and exact camera frame. No camera movement or cuts. Only a quiet room hum and barely audible paper rustle. No speech, dialogue, voiceover, narration, music or captions.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa93a5a/7QwAUSGjitds1ToSfHVMs_group-natural.png"
+    ],
+    "reference_video_urls": [
+      "https://v3b.fal.media/files/b/0aa93a71/djYnn_xAiA7iPvue3pL-i_s09-group-motion.mp4"
+    ]
+  },
+  "submit_started_at": "2026-09-05T16:47:07.144Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07277-786d-7be3-b80f-16d82ad1c68a",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07277-786d-7be3-b80f-16d82ad1c68a",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07277-786d-7be3-b80f-16d82ad1c68a/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07277-786d-7be3-b80f-16d82ad1c68a/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07277-786d-7be3-b80f-16d82ad1c68a",
+  "submitted_at": "2026-09-05T16:47:07.403Z",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa93a78/FMzWbHTRy0pKdm_w9iwAA_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "FMzWbHTRy0pKdm_w9iwAA_minimax-h3.mp4",
+        "file_size": 4491316
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is Tobi Lutke, the bald man with round glasses on the cropped left side of <Picture 1>, wearing a dark suit and patterned tie.\n<Subject 2> is Dana White, the bald man in the center of <Picture 1>, wearing a dark suit and patterned tie, holding his knuckles under his chin.\n<Subject 3> is Sam Altman, the man with dark hair in the right-middle of <Picture 1>, wearing a dark suit and holding a printed paper report.\n<Subject 4> is the anonymous colleague on the far right of <Picture 1>, wearing a dark suit.\n<Subject 5> is the dimly lit boardroom environment with a dark conference table in <Picture 1>.\n<Picture 1> is the first frame of [Shot 1], establishing the exact black-and-white composition, identities, and low-key lighting for the scene.\n<Video 1> is the action reference for [Shot 1], defining the restrained micro-movements, blinks, and subtle eye directions of the listening men.\n\nsummary:\n[keyframe completion + reference generation] The target video begins with <Picture 1> as the exact starting frame, showing four men—<Subject 1>, <Subject 2>, <Subject 3>, and <Subject 4>—sitting together in a dimly lit boardroom (<Subject 5>). The camera remains completely static as the men listen silently to an unseen offscreen speaker, enacting the subtle micro-movements and eye directions referenced from <Video 1> without any speech, large gestures, or synchronized nodding.\n\nretention_analysis:\n<Picture 1> ([Shot 1] first frame): fully_preserved - the exact black-and-white composition, face proportions, soft focus, and low-key lighting are retained as the opening state.\n<Video 1> ([Shot 1] action reference): attribute_transfer - the subtle blinks, quiet breathing, and eye directions from the actors in the video are applied to <Subject 1>, <Subject 2>, <Subject 3>, and <Subject 4>.\n<Subject 1> (appears in [Shot 1]): fully_preserved - retains his identity, round glasses, dark suit, cropped left position, and hands resting down on the table.\n<Subject 2> (appears in [Shot 1]): fully_preserved - retains his identity, bald head, dark suit, center position, and knuckles resting firmly under his chin.\n<Subject 3> (appears in [Shot 1]): fully_preserved - retains his identity, dark hair, suit, right-middle position, and held paper report.\n<Subject 4> (appears in [Shot 1]): fully_preserved - retains his identity, dark suit, and far-right position.\n<Subject 5> (appears in [Shot 1]): fully_preserved - retains the dark conference table, background, and realistic low-key lighting of the boardroom.\n\ndetailed_description:\nThe target video is in a realistic, high-fidelity black-and-white photographic style with low-key room lighting, soft focus depth of field, and highly detailed skin textures, capturing a silent, restrained boardroom reaction shot.\n\n[Shot 1] The shot begins with <Picture 1> as the exact opening frame, establishing a static, tightly framed horizontal composition of four men seated side-by-side along a dark, reflective conference table within <Subject 5>, the dimly lit, austere boardroom environment. On the cropped left edge of the frame, <Subject 1> is positioned in a partial profile view, wearing his dark suit, collared shirt, patterned tie, and round glasses. In the center midground, <Subject 2> anchors the composition, dressed in a dark suit and dark patterned tie, leaning slightly forward. Beside him to the right, <Subject 3> sits angled slightly toward the table in a dark suit and white shirt, holding a printed paper report in his hands. On the far right edge of the frame, <Subject 4> is partially visible, wearing a dark suit. Throughout the continuous sequence, the camera remains completely locked in a Static Shot, preserving the exact face proportions, spatial relationships, and compositional boundaries of the opening frame without any pans, tilts, zooms, or cuts. The scene enacts a subtle, restrained listening dynamic directed toward an unseen speaker located entirely outside the frame to the left. None of the visible men speaks, gestures, or engages in a camera-facing lecture; their lips remain gently closed for the entire duration, and they refrain from any synchronized nodding or overt body language. Instead, the video focuses purely on quiet breathing, ordinary blinks, and subtle micro-movements inspired by the pacing of <Video 1>. <Subject 1> stays perfectly still, his hands resting down flat on the smooth table surface, while his gaze remains unwavering and fixed on the offscreen left direction. In the center, <Subject 2> keeps his knuckles resting firmly under his chin, supporting his head. His tired, serious eyes glance steadily toward the offscreen chairman on the left, his face showing tiny, natural muscular shifts and blinks under the soft, directional lighting that emphasizes the realistic texture of his skin. To his right, <Subject 3> looks down intently, reading the text on his report. Halfway through the sequence, he makes one small, delicate page adjustment, sliding the top sheet of paper slightly over the others. Following this subtle motion, <Subject 3> briefly lifts his gaze to look offscreen left, taking in the unseen speaker for a moment before smoothly lowering his eyes back down to his document. On the far right, <Subject 4> maintains a subdued posture, keeping his head bowed and looking down continuously, blending into the soft background focus. The men hold these restrained, listening poses through the end of the shot, driven only by the underlying quiet room hum and the barely audible rustle of the paper adjustment, resulting in a tense, perfectly silent boardroom atmosphere.\n\noverall_soundscape:\nA continuous quiet room hum combined with a barely audible paper rustle from a delicate page adjustment, maintaining a tense, completely dialogue-free boardroom environment.\n\nnon_diegetic_music:\nN/A",
+      "seed": 1407584466,
+      "timings": {
+        "inference": 6.774352034000913
+      }
+    },
+    "requestId": "01a07277-786d-7be3-b80f-16d82ad1c68a"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/r09-group-silent.mp4",
+  "output_sha256": "e6fb234f52faee2c433624957fdfe851dac1ab0ef51f7f5c6206a6af851824ab",
+  "output_bytes": 4491316,
+  "generation_outcome": "succeeded",
+  "downloaded_at": "2026-09-05T16:50:08.279Z"
+}

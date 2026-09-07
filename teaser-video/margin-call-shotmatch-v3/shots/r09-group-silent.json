@@ -1,0 +1,14 @@
+{
+  "shot_id": "r09-group-silent",
+  "model": "minimax/h3-max/reference-to-video",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/group-natural.png"
+  ],
+  "video_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s09-group-motion.mp4"
+  ],
+  "duration": 5,
+  "resolution": "768P",
+  "prompt_expansion_mode": "quality",
+  "prompt": "A silent, restrained black-and-white boardroom REACTION shot. Reenact the tiny movements and eye directions of Video 1 using ONLY the identities and room of Image 1. Four men listen to someone OUTSIDE the frame. NONE OF THE VISIBLE MEN SPEAKS. Their lips remain gently closed throughout. Tobi Lutke at cropped left stays still, hands resting down on the table, looks offscreen LEFT. Dana White center keeps knuckles under his chin, tired serious eyes glancing toward the chairman offscreen LEFT. Sam Altman beside him looks DOWN reading his report, makes one small page adjustment and briefly looks left. The anonymous far-right colleague looks down. Ordinary blinks and quiet breathing only. No gesturing speaker, no camera-facing lecture, no synchronized nods. Low-key room lighting, realistic skin texture and soft focus; preserve all face proportions and exact camera frame. No camera movement or cuts. Only a quiet room hum and barely audible paper rustle. No speech, dialogue, voiceover, narration, music or captions."
+}

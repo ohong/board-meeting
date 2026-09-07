@@ -1,0 +1,135 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s02-walk",
+  "config": {
+    "shot_id": "s02-walk",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/walk-natural.png"
+    ],
+    "video_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s02-walk-motion.mp4"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav"
+    ],
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone walks purposefully behind the seated executives toward his chair, following Video 1's lateral blocking and camera move. Foreground Marc Andreessen settles into his chair, naturally occluding part of Doug's body. Camera follows Doug gently in profile. At 1.2 seconds Doug says quickly and quietly, with casual older American male authority: \"Please sit down.\" Finish by 2.4s then he continues walking. No other speech."
+  },
+  "config_sha256": "98e8337e384bb0c645bdb80c919577210edff73158240565fcb71371768e4be1",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/walk-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/walk-natural.png",
+      "content_type": "image/png",
+      "bytes": 1599919,
+      "sha256": "c65f59088a887104e9853202c6abae0174e288e15c37b5d5ced656e0b7d86414",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa93a2e/BnMLAIqxiCZAIeTzFDXvm_walk-natural.png"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/doug-pilot-voice.wav",
+      "content_type": "audio/wav",
+      "bytes": 1005558,
+      "sha256": "62a7d70a84da41586403708546d50aad1c356ec26c6b4df379b9d711c4da22c1",
+      "duration_seconds": 5.7,
+      "url": "https://v3b.fal.media/files/b/0aa93a18/tLsoPG-_EpzZaG6R_Zazq_doug-pilot-voice.wav"
+    },
+    {
+      "kind": "video",
+      "role": "motion_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s02-walk-motion.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s02-walk-motion.mp4",
+      "content_type": "video/mp4",
+      "bytes": 187627,
+      "sha256": "e967d8af1cdd177c01c3cae6dc1160ce6f3e801929a60c19bc1124c7735ed54f",
+      "duration_seconds": 3.033333,
+      "url": "https://v3b.fal.media/files/b/0aa93a18/q4JrMerUEFq2Y0iBg8Orn_s02-walk-motion.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 24621.1407425,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 20525.1407425,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 81.050281485,
+    "reserved_cents": 100,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 100,
+  "created_at": "2026-09-05T16:35:56.811Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Image 1 supplies the exact cast identities, camera, face angles, room and scale. Video 1 supplies the source performance blocking, eyelines, speech cadence and restrained gestures only, never the original actors' faces. Preserve Image 1 identities throughout. Photoreal live-action black-and-white boardroom scene with coherent dim room lighting on face and body. Natural connected speech, relaxed consonants, irregular stresses, small breaths, authentic thoughtful hesitation only when meaningful. Brisk conversational pace around 225 words/minute, no theatrical declamation, no word-by-word or robotic narration. Maintain nuanced tired facial muscles, shaded eyes, face asymmetry and head/neck proportions. Accurate speech-linked lips and small gestures, never stare at camera. One continuous shot, exact fixed composition, no cuts or zooms. Clear natural diegetic dialogue, faint room tone and cloth/paper sounds only, no music, subtitles or narrator. Doug Leone walks purposefully behind the seated executives toward his chair, following Video 1's lateral blocking and camera move. Foreground Marc Andreessen settles into his chair, naturally occluding part of Doug's body. Camera follows Doug gently in profile. At 1.2 seconds Doug says quickly and quietly, with casual older American male authority: \"Please sit down.\" Finish by 2.4s then he continues walking. No other speech.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa93a2e/BnMLAIqxiCZAIeTzFDXvm_walk-natural.png"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa93a18/tLsoPG-_EpzZaG6R_Zazq_doug-pilot-voice.wav"
+    ],
+    "reference_video_urls": [
+      "https://v3b.fal.media/files/b/0aa93a18/q4JrMerUEFq2Y0iBg8Orn_s02-walk-motion.mp4"
+    ]
+  },
+  "submit_started_at": "2026-09-05T16:36:07.016Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a0726d-65f9-7d03-ad62-92f6d3cbb213",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-65f9-7d03-ad62-92f6d3cbb213",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-65f9-7d03-ad62-92f6d3cbb213/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-65f9-7d03-ad62-92f6d3cbb213/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a0726d-65f9-7d03-ad62-92f6d3cbb213",
+  "submitted_at": "2026-09-05T16:36:07.317Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a0726d-65f9-7d03-ad62-92f6d3cbb213",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-65f9-7d03-ad62-92f6d3cbb213",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-65f9-7d03-ad62-92f6d3cbb213/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a0726d-65f9-7d03-ad62-92f6d3cbb213/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 102.81500005722046
+    }
+  },
+  "last_checked_at": "2026-09-05T16:40:04.129Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa93a38/3LqDVQr2-jSuKX4el08qx_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "3LqDVQr2-jSuKX4el08qx_minimax-h3.mp4",
+        "file_size": 3213925
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is the older bald man with glasses, wearing a black suit jacket, white shirt, and dark tie in the midground of <Picture 1>, and also corresponds to the man walking laterally in <Video 1> who provides his performance blocking and restrained gestures.\n<Subject 2> is the bald man in the foreground right of <Picture 1>, wearing a dark suit jacket and light shirt.\n<Picture 1> is the composition and first-frame anchor for [Shot 1], defining the camera angle, room scale, and black-and-white photoreal style.\n<Video 1> is the camera motion, blocking, and pacing reference for the lateral tracking movement in [Shot 1].\n<Audio 1> is the voice timbre reference for <Subject 1>'s voice, containing a confident older male delivery.\n\nsummary:\n[keyframe completion + reference generation + audio reference] <Subject 1> walks purposefully behind seated executives in a dim black-and-white boardroom, following the lateral camera blocking of <Video 1>. <Subject 2> settles into his chair in the foreground, naturally occluding part of <Subject 1>'s body as established by the exact composition of <Picture 1>. During the tracking shot, <Subject 1> quickly speaks a command, with his voice timbre and authority guided by <Audio 1>.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the exact facial identity, glasses, bald head, dark suit, and white shirt from <Picture 1> are maintained, while the walking action, eyeline, and restrained gestures from <Video 1> are smoothly applied to him.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the exact bald appearance and dark suit jacket of the foreground man from <Picture 1> are maintained as he settles into his chair.\n<Picture 1> ([Shot 1] keyframe): fully_preserved - the black-and-white photoreal style, specific camera angle, room lighting, frame composition, and relative depth scale between the two men are preserved.\n<Video 1> (camera motion and blocking): fully_preserved - the lateral tracking shot, profile framing of the walking subject, and exact pacing from the source video are recreated in the target.\n<Audio 1>: reference - <Audio 1> serves as the voice timbre and stylistic delivery reference for <Subject 1>'s spoken dialogue, while the actual spoken words are supplied by the intended target script.\n\ndetailed_description:\nThe target video is in a photoreal live-action black-and-white style. [Shot 1] The single continuous shot begins from the exact composition anchored by <Picture 1>, establishing a dim, atmospheric boardroom with coherent directional lighting illuminating the faces and bodies of the attendees. In the softly out-of-focus right foreground, <Subject 2>, a bald man wearing a dark suit jacket and light collared shirt, sits close to the camera. Behind him in the sharp midground, <Subject 1> (S1)—an older bald man with glasses, a sharp black suit jacket, white shirt, and dark tie—stands in profile facing the right side of the frame, mirroring the source framing. As the scene unfolds, <Subject 2> physically settles deeper into his foreground chair, shifting his body weight slightly and causing his dark suit fabric to rustle. This natural downward settling movement allows his shoulder to organically occlude the lower portion of <Subject 1>'s moving body, reinforcing the precise spatial depth and room scale. Simultaneously, <Subject 1> (S1) begins to walk purposefully toward the right, passing behind the seated executives. The camera immediately initiates a smooth lateral truck right, matching the exact tracking motion and blocking from <Video 1>. It follows <Subject 1> (S1) gently in a sustained profile view, keeping his nuanced, slightly asymmetrical facial features, shaded eyes, and proper head-to-neck proportions perfectly stable without ever having him stare at the camera. Faint room tone and the subtle, crisp sounds of clothing friction and shifting paper establish the quiet diegetic atmosphere. As <Subject 1> (S1) strides forward with restrained, fluid gestures and a determined eyeline, the ambient room tone continues underneath. As the movement smoothly progresses, without breaking his stride or shifting his gaze toward the lens, <Subject 1> (S1) opens his mouth. Delivering the line quickly and quietly with a casual, older American male authority that reflects the timbre of <Audio 1>, <Subject 1> (S1) speaks, <d>[English] Please sit down.</d> His lips synchronize perfectly with the authentic, connected speech, exhibiting relaxed consonants and a small thoughtful breath. After this brief utterance, his lips close firmly back into a neutral, tired expression. <Subject 1> (S1) immediately transitions into the remainder of his purposeful walk toward his chair, his arms swinging subtly at his sides as the tracking camera continues to glide alongside him. The diegetic sounds of his quiet footsteps and the faint ambient room tone remain the only audible elements through the conclusion of the shot, echoing in the shadowy black-and-white boardroom until the video ends.\n\noverall_soundscape:\nThe video features a quiet, highly realistic diegetic soundscape consisting only of faint ambient room tone, subtle clothing and paper rustling, and the quick, naturally spoken dialogue, maintaining a hushed and serious atmosphere.\n\nnon_diegetic_music:\nN/A",
+      "seed": 352333933,
+      "timings": {
+        "inference": 8.667573497979902
+      }
+    },
+    "requestId": "01a0726d-65f9-7d03-ad62-92f6d3cbb213"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/s02-walk.mp4",
+  "output_sha256": "37f96ba2c9532464a298dd5054455d6e9c7a4e0cb59a2cbff67ef2c511ad6735",
+  "output_bytes": 3213925,
+  "downloaded_at": "2026-09-05T16:40:07.530Z"
+}

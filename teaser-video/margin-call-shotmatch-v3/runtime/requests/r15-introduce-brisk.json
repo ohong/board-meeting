@@ -1,0 +1,106 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "r15-introduce-brisk",
+  "config": {
+    "shot_id": "r15-introduce-brisk",
+    "model": "minimax/h3-max/reference-to-video",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/pair-later-natural.png"
+    ],
+    "video_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s15-introduce-motion.mp4"
+    ],
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "prompt": "Image 1 supplies Marc Andreessen at right and Daniel Ek at left, the exact face angles, room, clothes, framing and dim natural lighting. Video 1 is a reference for the quick conversational reply and one brief indicating gesture. Retain Image 1 identities, not the original actors. Marc replies briskly and casually in ONE continuous connected breath: \"Certainly, that would be Sam Altman right here.\" No pause after 'certainly', no pause before 'right here', no elongated syllables. Natural American male voice with a resonant matter-of-fact tone. Begin at 0.1s, all nine words complete by 2.6s, then stay quiet. Lips move naturally in precise sync; speak like a real busy executive, not an announcer. His open hand briefly indicates the analyst offscreen LEFT and lowers by the end of the sentence. Daniel silently follows his eyeline. Serious subdued faces, no smiles. Exact same single camera shot, no cut or zoom. Black-and-white movie realism, natural room lighting and quiet ambience. Only that one spoken line, no music, captions or narrator."
+  },
+  "config_sha256": "3e1e772f8bbc8a46e5cbf12b3770a89ad2aaebc0bb2983c7578762cba25dd612",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/pair-later-natural.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/frames/pair-later-natural.png",
+      "content_type": "image/png",
+      "bytes": 1547272,
+      "sha256": "1f096ffc4722de534efb7d360d28927de1e99a68706e7c73ff63f7873ea151b3",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa93a72/IW6paJCxNJLdyqK4R43Ha_pair-later-natural.png"
+    },
+    {
+      "kind": "video",
+      "role": "motion_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s15-introduce-motion.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/reference/s15-introduce-motion.mp4",
+      "content_type": "video/mp4",
+      "bytes": 134623,
+      "sha256": "4d481574edff87403a2e1c432e1c8aa4dea7f4c90d2c42a6a9c4979c28fdfa29",
+      "duration_seconds": 2.166667,
+      "url": "https://v3b.fal.media/files/b/0aa93a5b/CSBrILYuMADfM_uyZfwN6_s15-introduce-motion.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 17699.8123825,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 13603.8123825,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 67.207624765,
+    "reserved_cents": 84,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 84,
+  "created_at": "2026-09-05T16:47:07.556Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Image 1 supplies Marc Andreessen at right and Daniel Ek at left, the exact face angles, room, clothes, framing and dim natural lighting. Video 1 is a reference for the quick conversational reply and one brief indicating gesture. Retain Image 1 identities, not the original actors. Marc replies briskly and casually in ONE continuous connected breath: \"Certainly, that would be Sam Altman right here.\" No pause after 'certainly', no pause before 'right here', no elongated syllables. Natural American male voice with a resonant matter-of-fact tone. Begin at 0.1s, all nine words complete by 2.6s, then stay quiet. Lips move naturally in precise sync; speak like a real busy executive, not an announcer. His open hand briefly indicates the analyst offscreen LEFT and lowers by the end of the sentence. Daniel silently follows his eyeline. Serious subdued faces, no smiles. Exact same single camera shot, no cut or zoom. Black-and-white movie realism, natural room lighting and quiet ambience. Only that one spoken line, no music, captions or narrator.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "quality",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa93a72/IW6paJCxNJLdyqK4R43Ha_pair-later-natural.png"
+    ],
+    "reference_video_urls": [
+      "https://v3b.fal.media/files/b/0aa93a5b/CSBrILYuMADfM_uyZfwN6_s15-introduce-motion.mp4"
+    ]
+  },
+  "submit_started_at": "2026-09-05T16:47:10.544Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07277-856e-7322-b735-f30df4062733",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07277-856e-7322-b735-f30df4062733",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07277-856e-7322-b735-f30df4062733/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07277-856e-7322-b735-f30df4062733/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07277-856e-7322-b735-f30df4062733",
+  "submitted_at": "2026-09-05T16:47:10.735Z",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa93a61/R2VA12OwHfY-RX6nnzKR8_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "R2VA12OwHfY-RX6nnzKR8_minimax-h3.mp4",
+        "file_size": 3674569
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is the bald man positioned on the right in <Picture 1>, wearing a dark suit, white collared shirt, and a light-colored tie, who also performs the quick conversational reply and indicating gesture referenced from <Video 1>.\n<Subject 2> is the bald man with dark-framed glasses and a neatly trimmed beard positioned on the left in <Picture 1>, wearing a dark suit, white shirt, and dark tie.\n<Picture 1> is the first frame of [Shot 1], showing a black-and-white view of <Subject 1> and <Subject 2> seated in a dimly lit room.\n\nsummary:\n[keyframe completion + reference generation] The target video is a single, continuous static shot rendered in black-and-white movie realism. It begins with <Picture 1>, featuring <Subject 1> and <Subject 2> seated in a dimly lit room. <Subject 1> delivers a rapid, single-breath response while pointing offscreen to the left, adapting the conversational gesture from <Video 1>. <Subject 2> watches silently, following his eyeline. The scene maintains serious expressions and quiet room ambience throughout.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - the target video uses the exact facial features, bald head, dark suit, light tie, and black-and-white visual design of the man on the right in Picture 1, while he performs the requested indicating gesture.\n<Subject 2> (appears in [Shot 1]): fully_preserved - the target video uses the exact facial features, glasses, beard, dark suit, dark tie, and black-and-white visual design of the man on the left in Picture 1.\n<Picture 1> ([Shot 1] first frame): fully_preserved - the target video begins with and maintains the exact framing, black-and-white style, dim natural lighting, and seated arrangement of the two men as established in the referenced image.\n\ndetailed_description:\nThe target video is in a black-and-white movie realism style, characterized by dim natural room lighting, deep soft shadows, and a quiet cinematic atmosphere.\n[Shot 1] The unbroken sequence begins with <Picture 1>, anchoring a static medium shot of two men seated at a dark conference table. The camera maintains this exact single framing throughout, employing a perfectly steady perspective with no cuts, pans, or zooms. On the right side of the composition sits <Subject 1>, a bald man with a strong profile, wearing a sharply tailored dark suit, a crisp white collared shirt, and a smooth, light-colored tie. His face catches the subdued natural light, highlighting a serious, unsmiling expression. Positioned slightly behind him on the left is <Subject 2>, a bald man with thick, dark-framed glasses and a short, neatly trimmed beard, dressed identically in a dark suit, white shirt, and a dark tie. The spatial relationship between the two figures creates a realistic sense of depth against the softly blurred background wall. For a brief moment at the start, only the quiet natural room ambience is audible as the men hold their serious postures. Suddenly, <Subject 1> initiates a quick conversational reply, executing a brisk, confident movement. With a resonant, matter-of-fact American male voice, the busy executive <Subject 1> (S1) speaks rapidly in one continuous connected breath, <d>[English] Certainly, that would be Sam Altman right here.</d> His lips move in precise synchronization with the crisp syllables, exhibiting no hesitation, no pauses, and no artificially elongated vowels. Perfectly timed with his opening words, <Subject 1> raises his left arm into the frame, extending an open hand in a brief, direct indicating gesture toward an offscreen analyst positioned to the left. Throughout this decisive delivery, <Subject 2> remains entirely silent and motionless, his serious face reflecting pure concentration as his eyes precisely track <Subject 1>'s eyeline toward the offscreen left. At the exact moment the spoken sentence finishes, a clear visible transition occurs: <Subject 1>'s voice stops, his lips meet in a relaxed closed position to end the speaking motion, and simultaneously, his extended left arm smoothly lowers back down, returning his hand to a resting state off-camera. After the final word, the vocal track remains entirely silent. During the remaining seconds, the steady room ambience persists as both men sustain their serious, subdued expressions, their focused gaze remaining fixed on the offscreen space under the timeless, high-contrast black-and-white lighting.\n\noverall_soundscape:\nThe soundscape consists of quiet, natural room ambience without any captions, narration, or additional sound effects, supporting a single line of clear, closely recorded dialogue.\n\nnon_diegetic_music:\nN/A",
+      "seed": 1946375964,
+      "timings": {
+        "inference": 6.58319809299428
+      }
+    },
+    "requestId": "01a07277-856e-7322-b735-f30df4062733"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v3/runtime/outputs/r15-introduce-brisk.mp4",
+  "output_sha256": "992b713bd92c17c884465520839413ca2a91b1dac73fbe3a320b903325d2495a",
+  "output_bytes": 3674569,
+  "generation_outcome": "succeeded",
+  "downloaded_at": "2026-09-05T16:50:09.006Z"
+}

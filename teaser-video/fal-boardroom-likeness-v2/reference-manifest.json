@@ -1,0 +1,51 @@
+[
+  {
+    "image": 1,
+    "name": "Doug Leone",
+    "path": "/Users/ohong/dev/board-meeting/teaser-video/fal-boardroom-discussion/references/member-1.png",
+    "bytes": 1938021,
+    "sha256": "fe59f03c3ffb0551ccabfcbed34689878dc03959f2328c0a3674ed7a5fbb4b6f"
+  },
+  {
+    "image": 2,
+    "name": "Daniel Ek",
+    "path": "/Users/ohong/dev/board-meeting/teaser-video/fal-boardroom-discussion/references/member-2.png",
+    "bytes": 817984,
+    "sha256": "1d2878738607b532e244a53c727819bf6de92f5b618b91f2dce5b47ac509d49e"
+  },
+  {
+    "image": 3,
+    "name": "Tobi Lutke",
+    "path": "/Users/ohong/dev/board-meeting/teaser-video/fal-boardroom-discussion/references/member-3.png",
+    "bytes": 3691921,
+    "sha256": "4f805724300714da7afa45ae697fbd3f2cef44e0d654143c2d0a200f4acbb544"
+  },
+  {
+    "image": 4,
+    "name": "Brian Armstrong",
+    "path": "/Users/ohong/dev/board-meeting/teaser-video/fal-boardroom-discussion/references/member-4.png",
+    "bytes": 3419387,
+    "sha256": "ab66fe5ebef9e7f591dfd89c2811595e8cd945d03e828ecb0f033257672dda9d"
+  },
+  {
+    "image": 5,
+    "name": "Marc Andreessen",
+    "path": "/Users/ohong/dev/board-meeting/teaser-video/fal-boardroom-discussion/references/member-5.png",
+    "bytes": 1866542,
+    "sha256": "c19f1848c807f4f79b93a353314989460b32d7afaa3da5da030722332d1fa3d4"
+  },
+  {
+    "image": 6,
+    "name": "Dana White",
+    "path": "/Users/ohong/dev/board-meeting/teaser-video/fal-boardroom-discussion/references/member-6.png",
+    "bytes": 3368472,
+    "sha256": "824d8bb66a5addc18705dd1e552a655dabad0bbdaf89f227768e0c49fe835ec6"
+  },
+  {
+    "image": 7,
+    "name": "Sam Altman",
+    "path": "/Users/ohong/dev/board-meeting/teaser-video/fal-boardroom-discussion/references/member-7.png",
+    "bytes": 2282777,
+    "sha256": "52b150e6a9167eb06d8b2d4f1ff2a61b77be3ff7ea1bab1c9beb7f372417b9d4"
+  }
+]

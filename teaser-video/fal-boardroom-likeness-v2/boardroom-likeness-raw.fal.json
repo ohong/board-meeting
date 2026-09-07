@@ -1,0 +1,73 @@
+{
+  "requestId": "01a06e81-cb24-7b00-a5cc-db447894d4fa",
+  "model": "minimax/h3-max/reference-to-video",
+  "status": "COMPLETED",
+  "statusUrl": "https://queue.fal.run/minimax/h3-max/requests/01a06e81-cb24-7b00-a5cc-db447894d4fa/status",
+  "responseUrl": "https://queue.fal.run/minimax/h3-max/requests/01a06e81-cb24-7b00-a5cc-db447894d4fa",
+  "output": "/Users/ohong/dev/board-meeting/teaser-video/fal-boardroom-likeness-v2/boardroom-likeness-raw.mp4",
+  "submittedAt": "2026-09-04T22:19:55.232Z",
+  "input": {
+    "referenceImages": [
+      {
+        "bytes": 1938021,
+        "contentType": "image/png",
+        "path": "/Users/ohong/dev/board-meeting/teaser-video/fal-boardroom-discussion/references/member-1.png",
+        "source": "local-file"
+      },
+      {
+        "bytes": 817984,
+        "contentType": "image/png",
+        "path": "/Users/ohong/dev/board-meeting/teaser-video/fal-boardroom-discussion/references/member-2.png",
+        "source": "local-file"
+      },
+      {
+        "bytes": 3691921,
+        "contentType": "image/png",
+        "path": "/Users/ohong/dev/board-meeting/teaser-video/fal-boardroom-discussion/references/member-3.png",
+        "source": "local-file"
+      },
+      {
+        "bytes": 3419387,
+        "contentType": "image/png",
+        "path": "/Users/ohong/dev/board-meeting/teaser-video/fal-boardroom-discussion/references/member-4.png",
+        "source": "local-file"
+      },
+      {
+        "bytes": 1866542,
+        "contentType": "image/png",
+        "path": "/Users/ohong/dev/board-meeting/teaser-video/fal-boardroom-discussion/references/member-5.png",
+        "source": "local-file"
+      },
+      {
+        "bytes": 3368472,
+        "contentType": "image/png",
+        "path": "/Users/ohong/dev/board-meeting/teaser-video/fal-boardroom-discussion/references/member-6.png",
+        "source": "local-file"
+      },
+      {
+        "bytes": 2282777,
+        "contentType": "image/png",
+        "path": "/Users/ohong/dev/board-meeting/teaser-video/fal-boardroom-discussion/references/member-7.png",
+        "source": "local-file"
+      }
+    ],
+    "aspectRatio": "16:9",
+    "prompt": "Create a photorealistic 10-second board meeting video with these SEVEN SPECIFIC REAL PEOPLE, using the original portrait references as authoritative facial identities throughout:\nImage 1 = Doug Leone.\nImage 2 = Daniel Ek.\nImage 3 = Tobi Lutke.\nImage 4 = Brian Armstrong.\nImage 5 = Marc Andreessen.\nImage 6 = Dana White.\nImage 7 = Sam Altman.\nThe order above is essential. Preserve every person's distinct facial proportions, eyes, nose, mouth, ears, head shape, age, hairline, facial hair and eyewear exactly as shown. These must be recognizable likenesses of the named people, not generic businessmen, not approximations based on baldness or glasses. Do not average or blend their identities. Keep seven separate identities. The supplied portraits take priority over any other interpretation of appearance.\n\nDoug Leone: Image 1's older, lean face, fine rectangular glasses, distinctive broad smile and light button-up shirt.\nDaniel Ek: Image 2's broad round head, short close beard, thick rounded dark glasses and black polo.\nTobi Lutke: Image 3's very lean elongated face, small round dark glasses, narrow jaw and light work jacket.\nBrian Armstrong: Image 4's clean-shaven face, strong angular jaw, dark rectangular glasses and black zip jacket.\nMarc Andreessen: Image 5's tall smooth bald head, full cheeks, clean-shaven face without glasses, white collar beneath a black sweater.\nDana White: Image 6's stockier neck and face, low brow, characteristic nose and clean-shaven face without glasses, plain black polo.\nSam Altman: Image 7's dark tousled hair, characteristic eye shape and nose, clean-shaven face and dark crewneck sweater.\n\nScene: an intimate modern executive boardroom during a lively but civil discussion. Exactly these seven board members, no additional visible people. FIRST-PERSON POV from the eyes of the eighth participant seated at the near end of a small oval conference table, with the viewer's notebook and pen at the bottom foreground. Everyone sits at conversational distance, upper bodies and faces large enough to recognize. Arrange Doug near left, Daniel middle left, Tobi far left, Brian opposite center, Marc far right, Dana middle right, Sam near right. Angle the chairs gently toward the viewer and table center so all faces are frontal or modest three-quarter views; avoid side profiles and keep every face unobscured. Preserve the reference expressions and facial structure as they speak and react. Camera stays almost stationary at seated eye level, with only breathing-scale POV movement; no pan or orbit. Keep all seven heads in frame for the full shot.\n\nFictional English discussion with native synchronized audio and three distinct natural adult male voices. 0.2–3.2 seconds Doug Leone, the near-left man from Image 1, says confidently: \"Let's test it with ten customers.\" He makes a measured open-palm gesture. 3.3–5.7 seconds Sam Altman, near right from Image 7, responds: \"Only if they come back.\" He leans slightly forward, making a small precise hand gesture. 6.0–9.0 seconds Brian Armstrong, opposite center from Image 4, says: \"Then we measure retention first.\" He raises one finger briefly. The other four follow the speakers with their eyes, give thoughtful small nods and react naturally; Daniel briefly touches a pen to his notes. Complete the last word before 9.4 seconds and finish with a natural short beat of agreement.\n\nPure neutral BLACK AND WHITE, realistic documentary-style photography, soft window illumination, authentic skin texture. Likeness fidelity is more important than stylization. Natural facial articulation and restrained body movement. Clear audible dialogue with subtle room reverberation, quiet paper and pen sounds beneath voices; no music or narrator. No subtitles, titles, logos, watermarks, portraits displayed inside the room, on-screen image labels, collages, face morphing, extra people, identity swaps or cuts.",
+    "duration": 10,
+    "resolution": "768P",
+    "promptExpansionMode": "balanced",
+    "safetyChecker": true
+  },
+  "completedAt": "2026-09-04T22:20:40.488Z",
+  "bytes": 12268727,
+  "video": {
+    "url": "https://v3b.fal.media/files/b/0aa92069/uAzun7kfxaGT7ebpX9JYl_minimax-h3.mp4",
+    "content_type": "video/mp4",
+    "file_name": "uAzun7kfxaGT7ebpX9JYl_minimax-h3.mp4",
+    "file_size": 12268727
+  },
+  "expandedPrompt": "subject_definitions:\n<Subject 1> is the man in <Picture 1>, featuring an older lean face, fine rectangular glasses, bald head, and a light collared shirt.\n<Subject 2> is the man in <Picture 2>, featuring a broad round bald head, short trimmed beard, thick rounded dark glasses, and a black polo.\n<Subject 3> is the man in <Picture 3>, featuring a lean face, small round dark glasses, bald head, and a denim work jacket.\n<Subject 4> is the man in <Picture 4>, featuring a clean-shaven bald head, angular jaw, dark rectangular glasses, and a black zip jacket.\n<Subject 5> is the man in <Picture 5>, featuring a tall smooth bald head, full cheeks, clean-shaven face without glasses, and a black sweater over a light collared shirt.\n<Subject 6> is the man in <Picture 6>, featuring a stocky bald head, thick neck, clean-shaven face without glasses, and a plain black polo.\n<Subject 7> is the man in <Picture 7>, featuring short tousled dark hair, clean-shaven face, and a dark crewneck sweater.\n\nsummary:\n[reference generation] A 10-second first-person POV shot inside a minimalist executive boardroom in black-and-white, where an eighth participant looks across an oval table at <Subject 1>, <Subject 2>, <Subject 3>, <Subject 4>, <Subject 5>, <Subject 6>, and <Subject 7> as three of them discuss product validation and customer retention.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - facial features, glasses, baldness, and expression matched to <Picture 1>.\n<Subject 2> (appears in [Shot 1]): fully_preserved - facial structure, beard, rounded glasses, and dark polo matched to <Picture 2>.\n<Subject 3> (appears in [Shot 1]): fully_preserved - lean facial features, round frames, and jacket matched to <Picture 3>.\n<Subject 4> (appears in [Shot 1]): fully_preserved - clean-shaven jaw, rectangular frames, and zip jacket matched to <Picture 4>.\n<Subject 5> (appears in [Shot 1]): fully_preserved - smooth head shape, cheeks, and layered collar matched to <Picture 5>.\n<Subject 6> (appears in [Shot 1]): fully_preserved - stocky features, brow line, and polo matched to <Picture 6>.\n<Subject 7> (appears in [Shot 1]): fully_preserved - hair texture, facial structure, and crewneck sweater matched to <Picture 7>.\n\ndetailed_description:\nRendered in high-contrast documentary black-and-white with natural window lighting and fine skin texture.\n\n[Shot 1] The camera sits at eye level in a POV shot, viewing an oval conference table with a notepad and pen at the bottom edge. Seated around the table from left to right are <Subject 1>, <Subject 2>, <Subject 3>, <Subject 4>, <Subject 5>, <Subject 6>, and <Subject 7>, all oriented slightly toward the viewer. The camera holds a Static Shot with subtle breathing sway. Between 00:00.200 and 00:03.200, <Subject 1> (S1) gestures with an open palm and says, <d>[English] Let's test it with ten customers.</d> Between 00:03.300 and 00:05.700, <Subject 7> (S2) leans forward slightly, making a subtle hand motion, and replies, <d>[English] Only if they come back.</d> Between 00:06.000 and 00:09.000, <Subject 4> (S3) raises an index finger from opposite center and states, <d>[English] Then we measure retention first.</d> Throughout the exchange, <Subject 2>, <Subject 3>, <Subject 5>, and <Subject 6> track the speakers attentively with subtle nods, with <Subject 2> lightly tapping his pen on paper. The shot concludes with a brief shared pause of mutual agreement before 00:10.000.\n\noverall_soundscape:\nSubtle boardroom ambience featuring natural room reverberation, soft pen scribbling on paper, and gentle rustling of clothing.\n\nnon_diegetic_music:\nN/A",
+  "timings": {
+    "inference": 14.057709330998478
+  }
+}

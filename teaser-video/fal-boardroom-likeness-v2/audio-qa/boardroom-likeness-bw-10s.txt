@@ -1,0 +1,3 @@
+Let's test it with ten customers.
+Only if they come back.
+Then we measure retention first.

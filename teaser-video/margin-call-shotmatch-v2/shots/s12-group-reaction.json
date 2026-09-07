@@ -1,0 +1,8 @@
+{
+  "shot_id": "s12-group-reaction",
+  "model": "minimax/h3-max/image-to-video",
+  "image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/reaction-group.png",
+  "duration": 8,
+  "resolution": "768P",
+  "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Image 1 specifies the exact camera angle, framing, room, clothing, faces and subject positions. Maintain this single shot throughout. Natural restrained acting and small gestures. No cuts, camera orbit, music, narration, subtitles, text or logos. Animate this exact first frame: Tobi Lutke at blurred left foreground, Dana White center with knuckles resting near chin, Sam Altman right listening intently. Everyone is silent with closed relaxed lips. A few natural blinks, subtle eye movements toward chairman offscreen left and small head turns. Hands retain their positions. Quiet room tone only. Preserve all faces and this static camera composition."
+}

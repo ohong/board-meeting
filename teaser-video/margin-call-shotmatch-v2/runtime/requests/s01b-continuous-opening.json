@@ -1,0 +1,145 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s01b-continuous-opening",
+  "config": {
+    "shot_id": "s01b-continuous-opening",
+    "model": "minimax/h3-max/reference-to-video",
+    "duration": 15,
+    "resolution": "768P",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/entrance-16x9.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-standing-16x9.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+    ],
+    "prompt": "A single continuous 15-second tracking shot in a photorealistic black-and-white dramatic boardroom. Image 1 is the OPENING composition, Image 2 is the ENDING camera framing and location, and Image 3 is Doug Leone's exact facial identity. Audio 1 supplies only Doug's mature authoritative vocal timbre, not its words. At 0-3 seconds Doug, the older bald man with thin rectangular glasses in the center background, enters while the suited executives in the foreground sit in chairs. At 3-8 seconds the camera tracks smoothly right and closer as Doug walks right behind the seated executives. Foreground heads briefly pass across the lens. At 8 seconds he stops at the head of the table, remains STANDING, and turns to face the executives slightly screen left. From 8-15 seconds hold the chest-up framing from Image 2, with his WHOLE head and shoulders visible against the plain office wall. He stays standing throughout; do not sit down. Match the continuous cinematic blocking and camera path, no hard cuts. Serious composed expression, understated gestures. Doug says at second 5: 'Please sit down.' At second 8.5 he begins 'Welcome everyone. I must apologize for dragging you all here at such an uncommon hour.' Finish by 14.7 seconds in a brisk natural conversational cadence. No further dialogue. Synchronized speech, faint chair and fabric sounds, quiet room ambience, no music. Preserve Doug's glasses and face and the surrounding people. No text, subtitles, logos, or new characters."
+  },
+  "config_sha256": "e46aeb7348d1de557348b8ed5ec238381167a30934d4ba4ed9316892905a5806",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/entrance-16x9.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/entrance-16x9.png",
+      "content_type": "image/png",
+      "bytes": 1325390,
+      "sha256": "94f35a4d4e6725fae05e06bb2f3b6d4ae1e08b5d7d3bdc186c68d227a5e12800",
+      "width": 1582,
+      "height": 890,
+      "url": "https://v3b.fal.media/files/b/0aa9257e/6y9IG7sWeIWxRmUjNSvcM_entrance-16x9.png"
+    },
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-standing-16x9.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-standing-16x9.png",
+      "content_type": "image/png",
+      "bytes": 1413549,
+      "sha256": "19d14df1fe6787e2a32afd6c38f707129c5d875214a2070bdba2d4d38f8b0426",
+      "width": 1582,
+      "height": 888,
+      "url": "https://v3b.fal.media/files/b/0aa9257e/Qcwpgr_Wo4NgOXFsCqh96_chair-standing-16x9.png"
+    },
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "content_type": "image/jpeg",
+      "bytes": 510806,
+      "sha256": "c850ce3b0bce23a04ae1855f2e89aa822e46ad1ee821fe005c9eb2cfbf123f9f",
+      "width": 2400,
+      "height": 1920,
+      "url": "https://v3b.fal.media/files/b/0aa92596/kt-W4kX3hh_qKGfF9w7GX_doug.jpeg"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "content_type": "audio/mpeg",
+      "bytes": 241415,
+      "sha256": "cfccd4aa6ccb7a868a605052bee07e32823a80ed532564253a397efe0f9bdb18",
+      "duration_seconds": 10,
+      "url": "https://v3b.fal.media/files/b/0aa9257f/ygAFNSMA4lfKsFcmCzzqT_doug-leone-reference-10s.mp3"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 8046.87109375,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 3950.87109375,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 127.9017421875,
+    "reserved_cents": 151,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 151,
+  "created_at": "2026-09-05T01:57:08.175Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "A single continuous 15-second tracking shot in a photorealistic black-and-white dramatic boardroom. Image 1 is the OPENING composition, Image 2 is the ENDING camera framing and location, and Image 3 is Doug Leone's exact facial identity. Audio 1 supplies only Doug's mature authoritative vocal timbre, not its words. At 0-3 seconds Doug, the older bald man with thin rectangular glasses in the center background, enters while the suited executives in the foreground sit in chairs. At 3-8 seconds the camera tracks smoothly right and closer as Doug walks right behind the seated executives. Foreground heads briefly pass across the lens. At 8 seconds he stops at the head of the table, remains STANDING, and turns to face the executives slightly screen left. From 8-15 seconds hold the chest-up framing from Image 2, with his WHOLE head and shoulders visible against the plain office wall. He stays standing throughout; do not sit down. Match the continuous cinematic blocking and camera path, no hard cuts. Serious composed expression, understated gestures. Doug says at second 5: 'Please sit down.' At second 8.5 he begins 'Welcome everyone. I must apologize for dragging you all here at such an uncommon hour.' Finish by 14.7 seconds in a brisk natural conversational cadence. No further dialogue. Synchronized speech, faint chair and fabric sounds, quiet room ambience, no music. Preserve Doug's glasses and face and the surrounding people. No text, subtitles, logos, or new characters.",
+    "duration": 15,
+    "resolution": "768P",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa9257e/6y9IG7sWeIWxRmUjNSvcM_entrance-16x9.png",
+      "https://v3b.fal.media/files/b/0aa9257e/Qcwpgr_Wo4NgOXFsCqh96_chair-standing-16x9.png",
+      "https://v3b.fal.media/files/b/0aa92596/kt-W4kX3hh_qKGfF9w7GX_doug.jpeg"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa9257f/ygAFNSMA4lfKsFcmCzzqT_doug-leone-reference-10s.mp3"
+    ]
+  },
+  "submit_started_at": "2026-09-05T01:57:11.671Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f48-b807-7d12-8208-9feb5d0332ff",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f48-b807-7d12-8208-9feb5d0332ff",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f48-b807-7d12-8208-9feb5d0332ff/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f48-b807-7d12-8208-9feb5d0332ff/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f48-b807-7d12-8208-9feb5d0332ff",
+  "submitted_at": "2026-09-05T01:57:11.851Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f48-b807-7d12-8208-9feb5d0332ff",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f48-b807-7d12-8208-9feb5d0332ff",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f48-b807-7d12-8208-9feb5d0332ff/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f48-b807-7d12-8208-9feb5d0332ff/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 38.728999853134155
+    }
+  },
+  "last_checked_at": "2026-09-05T01:58:04.432Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa92580/lz2EwXBFDV7pHHHOFp0DK_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "lz2EwXBFDV7pHHHOFp0DK_minimax-h3.mp4",
+        "file_size": 11110706
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is Doug Leone, an older bald man with thin rectangular glasses wearing a dark suit and tie, defined visually by <Picture 1>, <Picture 2>, and <Picture 3>.\n<Subject 2> is the group of corporate executives seated in suits along the boardroom table in <Picture 1>.\n<Subject 3> is the black-and-white executive boardroom setting depicted across <Picture 1> and <Picture 2>.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1).\n\nsummary:\n[keyframe completion + reference generation + audio reference] A continuous 15-second black-and-white tracking shot begins with the composition in <Picture 1> and transitions smoothly to the chest-up framing in <Picture 2>, tracking <Subject 1> as he walks to the head of the table and speaks using the voice timbre of <Audio 1>.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - Facial identity from <Picture 3>, glasses, suit, and standing posture preserved from <Picture 1> through <Picture 2>.\n<Subject 2> (appears in [Shot 1]): partially_preserved - Seated positions and silhouettes from <Picture 1> remain in the foreground.\n<Subject 3> (appears in [Shot 1]): fully_preserved - Boardroom environment and neutral wall backdrop maintained.\n<Picture 1> (appears in [Shot 1]): fully_preserved - Initial spatial layout and camera framing.\n<Picture 2> (appears in [Shot 1]): fully_preserved - Final camera framing and composition from 8 to 15 seconds.\n<Picture 3> (appears in [Shot 1]): fully_preserved - Precise facial features and eyewear transferred to <Subject 1>.\n<Audio 1>: reference - Vocal timbre and mature tone applied directly to <Subject 1> (S1).\n\ndetailed_description:\nThe video features sharp black-and-white cinematography with high-contrast office lighting and shallow depth of field.\n\n[Shot 1] The shot opens matching <Picture 1>. In <Subject 3>, <Subject 1> (S1) walks forward in the background behind seated executives <Subject 2>. The camera executes a smooth Truck Right and Push In at moderate speed between 00:03.000 and 00:08.000, tracking <Subject 1> while foreground silhouettes drift past the lens. At 00:05.000, while continuing his stride, <Subject 1> (S1) speaks: <d>[English] Please sit down.</d> At 00:08.000, <Subject 1> stops at the head of the table and turns slightly screen left, remaining fully standing as the camera settles into the chest-up framing of <Picture 2>. Holding a static chest-up composition from 00:08.000 to 00:15.000 against the plain wall, <Subject 1> (S1) delivers dialogue in the authoritative vocal timbre of <Audio 1> starting at 00:08.500 and finishing by 00:14.700: <d>[English] Welcome everyone. I must apologize for dragging you all here at such an uncommon hour.</d> His delivery is composed, accompanied only by subtle, natural head motion.\n\noverall_soundscape:\nQuiet boardroom ambience with subtle HVAC hum, muted suit fabric rustle, and faint chair movement as attendees settle into their seats.\n\nnon_diegetic_music:\nN/A",
+      "seed": 711346422,
+      "timings": {
+        "inference": 23.097911217999354
+      }
+    },
+    "requestId": "01a06f48-b807-7d12-8208-9feb5d0332ff"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s01b-continuous-opening.mp4",
+  "output_sha256": "2ae71065ef1c5096e91f1b58f6dcfc5f21e38e6a791a8cac3ced069e4126326d",
+  "output_bytes": 11110706,
+  "downloaded_at": "2026-09-05T01:58:13.676Z"
+}

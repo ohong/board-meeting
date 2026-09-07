@@ -1,0 +1,94 @@
+{
+  "model": "minimax/h3-max/image-to-video",
+  "shot_id": "s12-group-reaction",
+  "config": {
+    "shot_id": "s12-group-reaction",
+    "model": "minimax/h3-max/image-to-video",
+    "image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/reaction-group.png",
+    "duration": 8,
+    "resolution": "768P",
+    "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Image 1 specifies the exact camera angle, framing, room, clothing, faces and subject positions. Maintain this single shot throughout. Natural restrained acting and small gestures. No cuts, camera orbit, music, narration, subtitles, text or logos. Animate this exact first frame: Tobi Lutke at blurred left foreground, Dana White center with knuckles resting near chin, Sam Altman right listening intently. Everyone is silent with closed relaxed lips. A few natural blinks, subtle eye movements toward chairman offscreen left and small head turns. Hands retain their positions. Quiet room tone only. Preserve all faces and this static camera composition."
+  },
+  "config_sha256": "f516e841297baca716141ee75fb5b16fd9eef632af0d3e7922f9c0b6959f823c",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "first_frame",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/reaction-group.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/reaction-group.png",
+      "content_type": "image/png",
+      "bytes": 1811315,
+      "sha256": "76673c4ee7e31805759c17b3b977fc88f58efbce404e4546a8fc4bf2b0ab4bc4",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92574/XPaTH1kdAK4vQ5a1zGas4_reaction-group.png"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 0,
+    "included_reference_tokens": 0,
+    "billable_reference_tokens": 0,
+    "reference_cents_per_1000_tokens": 0,
+    "estimated_cents": 64,
+    "reserved_cents": 81,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 81,
+  "created_at": "2026-09-05T01:55:25.255Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Image 1 specifies the exact camera angle, framing, room, clothing, faces and subject positions. Maintain this single shot throughout. Natural restrained acting and small gestures. No cuts, camera orbit, music, narration, subtitles, text or logos. Animate this exact first frame: Tobi Lutke at blurred left foreground, Dana White center with knuckles resting near chin, Sam Altman right listening intently. Everyone is silent with closed relaxed lips. A few natural blinks, subtle eye movements toward chairman offscreen left and small head turns. Hands retain their positions. Quiet room tone only. Preserve all faces and this static camera composition.",
+    "duration": 8,
+    "resolution": "768P",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "image_url": "https://v3b.fal.media/files/b/0aa92574/XPaTH1kdAK4vQ5a1zGas4_reaction-group.png"
+  },
+  "submit_started_at": "2026-09-05T01:55:25.993Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f47-1b37-7dc2-a700-845525bc3bc5",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f47-1b37-7dc2-a700-845525bc3bc5",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f47-1b37-7dc2-a700-845525bc3bc5/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f47-1b37-7dc2-a700-845525bc3bc5/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f47-1b37-7dc2-a700-845525bc3bc5",
+  "submitted_at": "2026-09-05T01:55:26.219Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f47-1b37-7dc2-a700-845525bc3bc5",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f47-1b37-7dc2-a700-845525bc3bc5",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f47-1b37-7dc2-a700-845525bc3bc5/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f47-1b37-7dc2-a700-845525bc3bc5/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 8.555000066757202
+    }
+  },
+  "last_checked_at": "2026-09-05T01:57:16.844Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa92574/xwsE0rDtrGkLsEto75bDz_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "xwsE0rDtrGkLsEto75bDz_minimax-h3.mp4",
+        "file_size": 7014063
+      },
+      "expanded_prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] This is a photorealistic, cinematic black-and-white live-action shot. <Picture 1> establishes the initial composition: a dramatic boardroom scene with three men seated at a dark, polished conference table. In the blurred left foreground is Tobi Lutke (S1), a man with glasses and a slight smile. In the center is Dana White (S2), a bald man in a dark suit and patterned tie, with his knuckles resting thoughtfully near his chin. To the right is Sam Altman (S3), a man in a dark blazer and white shirt, listening intently. The lighting is high-contrast, creating deep shadows and crisp highlights on their suits and faces. The camera remains in a Static Shot for the entire duration. As the scene unfolds, the subjects remain silent with their lips completely closed and relaxed. S1, S2, and S3 exhibit natural, restrained acting: they perform a few slow, organic blinks and subtle shifts in their gaze, occasionally glancing toward an unseen chairman located off-screen to the left. S2 makes a very slight, slow tilt of his head while keeping his hand and knuckles firmly resting near his chin. S3 shifts his eyes slightly to track the off-screen speaker. All hands and bodies maintain their original positions from the first frame, with only minimal, microscopic muscle movements to indicate life. The image quality is sharp, preserving the exact facial features, textures of the fabric, and the reflective surface of the table and water glasses on the right.\n\noverall_soundscape: A quiet, sterile room tone characterized by a faint, low-frequency ambient hum of a professional office environment. There are no voices, footsteps, or sudden noises, only the oppressive stillness of a high-stakes boardroom.\n\nnon_diegetic_music: N/A",
+      "timings": {
+        "inference": 5.466119335964322
+      }
+    },
+    "requestId": "01a06f47-1b37-7dc2-a700-845525bc3bc5"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s12-group-reaction.mp4",
+  "output_sha256": "d0d50c4a5a0b29d45fc48a33471e163bea3fc42f9243032fbfa3e43f527a8160",
+  "output_bytes": 7014063,
+  "downloaded_at": "2026-09-05T01:57:18.166Z"
+}

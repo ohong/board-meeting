@@ -1,0 +1,37 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'teaser-video/margin-call-shotmatch-v2/runtime/outputs/s03-urgency.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf58.76.100
+  Duration: 00:00:12.26, start: 0.000000, bitrate: 4928 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Constrained Baseline) (avc1 / 0x31637661), yuv420p(progressive), 1344x768, 4714 kb/s, 24 fps, 24 tbr, 24k tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 202 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+[Parsed_volumedetect_0 @ 0x7c028186c0] n_samples: 0
+Stream mapping:
+  Stream #0:1 -> #0:0 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.102
+  Stream #0:0(und): Audio: pcm_s16le, 32000 Hz, stereo, s16, 1024 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.28.102 pcm_s16le
+      handler_name    : SoundHandler
+[Parsed_volumedetect_0 @ 0x7c02818b40] n_samples: 784384
+[Parsed_volumedetect_0 @ 0x7c02818b40] mean_volume: -19.8 dB
+[Parsed_volumedetect_0 @ 0x7c02818b40] max_volume: -1.7 dB
+[Parsed_volumedetect_0 @ 0x7c02818b40] histogram_1db: 7
+[Parsed_volumedetect_0 @ 0x7c02818b40] histogram_2db: 24
+[Parsed_volumedetect_0 @ 0x7c02818b40] histogram_3db: 174
+[Parsed_volumedetect_0 @ 0x7c02818b40] histogram_4db: 537
+[Parsed_volumedetect_0 @ 0x7c02818b40] histogram_5db: 1256
+[out#0/null @ 0x7c028183c0] video:0KiB audio:1532KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:12.25 bitrate=N/A speed=1.04e+03x elapsed=0:00:00.01    

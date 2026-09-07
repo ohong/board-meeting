@@ -1,0 +1,131 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s04-report",
+  "config": {
+    "shot_id": "s04-report",
+    "model": "minimax/h3-max/reference-to-video",
+    "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Image 1 specifies the exact camera angle, framing, room, clothing, faces and subject positions. Maintain this single shot throughout. Natural restrained acting and small gestures. No cuts, camera orbit, music, narration, subtitles, text or logos. Image 2 is Marc Andreessen, the large bald executive without glasses; preserve his facial likeness. Audio 1 guides only the speaker's vocal timbre and cadence; never repeat its words. Marc is nearest camera at right. He looks down at the report and speaks earnestly to the chairman offscreen, then stops mid-sentence at the end. Daniel Ek, next to him, listens. Speak exactly: \"Mr. Leone, as I mentioned earlier, if you compare the figure at the top of page—\"",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/report-row.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3"
+    ],
+    "duration": 6,
+    "resolution": "768P"
+  },
+  "config_sha256": "b29f15ca31ea03a91dd792064c2d68693c5a41f438e8221824a79b8d58b82495",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/report-row.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/report-row.png",
+      "content_type": "image/png",
+      "bytes": 1873352,
+      "sha256": "2a699d0f74c9c64cd292f8af3a64dbc320f2ea93e4ceabdf241e77552f470592",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92572/XJtYqhzqeCJklKAYxnAds_report-row.png"
+    },
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "content_type": "image/jpeg",
+      "bytes": 482690,
+      "sha256": "4e4adfdc325c757624e37d82831a45450e558a25e7ad766c656692c90c9424da",
+      "width": 1920,
+      "height": 2400,
+      "url": "https://v3b.fal.media/files/b/0aa92572/CuGahBji4U7WTriFV0AL7_marc.jpeg"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3",
+      "content_type": "audio/mpeg",
+      "bytes": 208187,
+      "sha256": "16678ef86e2aeb44897cb57dd7cb8ed4b4e9f58c01e875f59f2498420b2b1b2c",
+      "duration_seconds": 8.6,
+      "url": "https://v3b.fal.media/files/b/0aa92572/JDjr0FNNNMWMmXZGHxIZG_marc-andreessen-reference-8s6.mp3"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 6724.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 2628.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 53.256953125,
+    "reserved_cents": 69,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 69,
+  "created_at": "2026-09-05T01:55:08.149Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Image 1 specifies the exact camera angle, framing, room, clothing, faces and subject positions. Maintain this single shot throughout. Natural restrained acting and small gestures. No cuts, camera orbit, music, narration, subtitles, text or logos. Image 2 is Marc Andreessen, the large bald executive without glasses; preserve his facial likeness. Audio 1 guides only the speaker's vocal timbre and cadence; never repeat its words. Marc is nearest camera at right. He looks down at the report and speaks earnestly to the chairman offscreen, then stops mid-sentence at the end. Daniel Ek, next to him, listens. Speak exactly: \"Mr. Leone, as I mentioned earlier, if you compare the figure at the top of page—\"",
+    "duration": 6,
+    "resolution": "768P",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa92572/XJtYqhzqeCJklKAYxnAds_report-row.png",
+      "https://v3b.fal.media/files/b/0aa92572/CuGahBji4U7WTriFV0AL7_marc.jpeg"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa92572/JDjr0FNNNMWMmXZGHxIZG_marc-andreessen-reference-8s6.mp3"
+    ]
+  },
+  "submit_started_at": "2026-09-05T01:55:10.570Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f46-def2-7472-a092-69ceec8a5441",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-def2-7472-a092-69ceec8a5441",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-def2-7472-a092-69ceec8a5441/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-def2-7472-a092-69ceec8a5441/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f46-def2-7472-a092-69ceec8a5441",
+  "submitted_at": "2026-09-05T01:55:10.742Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f46-def2-7472-a092-69ceec8a5441",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-def2-7472-a092-69ceec8a5441",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-def2-7472-a092-69ceec8a5441/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-def2-7472-a092-69ceec8a5441/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 15.955000162124634
+    }
+  },
+  "last_checked_at": "2026-09-05T01:57:09.417Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa92573/FpMyceha5blF7Udfokd2d_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "FpMyceha5blF7Udfokd2d_minimax-h3.mp4",
+        "file_size": 5664794
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is the bald executive seated in the foreground on the right in <Picture 1>, with facial features guided by <Picture 2>, dressed in a dark business suit, white shirt, and tie.\n<Subject 2> is the bald man with glasses and a beard seated beside <Subject 1>, wearing a dark suit and tie in <Picture 1>.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1).\n\nsummary:\n[keyframe completion + reference generation + audio reference] The 6-second video animates the black-and-white boardroom keyframe from <Picture 1>, featuring <Subject 1> speaking off-screen while looking down at documents alongside <Subject 2>.\n\nretention_analysis:\n<Picture 1> (appears in [Shot 1]): fully_preserved - Exact camera angle, framing, lighting, set, and subject layout are maintained throughout.\n<Picture 2> (appears in [Shot 1]): attribute_transfer - Facial likeness applied to <Subject 1>.\n<Audio 1>: reference - Vocal timbre and cadence guide for <Subject 1> (S1).\n<Subject 1> (appears in [Shot 1]): fully_preserved - Main foreground speaker.\n<Subject 2> (appears in [Shot 1]): fully_preserved - Background boardroom listener.\n\ndetailed_description:\nPhotorealistic black-and-white dramatic boardroom interior rendered in high contrast with rich grayscale tones.\n\n[Shot 1] The frame preserves the exact static angle, composition, and subjects from <Picture 1>. A Static Shot remains locked off as <Subject 1> (S1), matching the likeness of <Picture 2>, looks downward toward the table with an earnest expression. He delivers his dialogue using the vocal timbre and cadence of <Audio 1>, gesturing minimally before cutting himself off mid-sentence near the end: <d>[English] Mr. Leone, as I mentioned earlier, if you compare the figure at the top of page—</d>. Beside him, <Subject 2> and the other executives remain seated in quiet, attentive focus with subtle natural breathing movements.\n\noverall_soundscape:\nSubdued boardroom room tone with faint HVAC hum and microscopic paper friction.\n\nnon_diegetic_music:\nN/A",
+      "seed": 2026511544,
+      "timings": {
+        "inference": 5.9083545680041425
+      }
+    },
+    "requestId": "01a06f46-def2-7472-a092-69ceec8a5441"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s04-report.mp4",
+  "output_sha256": "3da91a45e84deef878fe45c72b63248143c5c9f140286c32b6b4fc9f7af0f1dd",
+  "output_bytes": 5664794,
+  "downloaded_at": "2026-09-05T01:57:10.567Z"
+}

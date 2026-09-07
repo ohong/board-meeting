@@ -1,0 +1,202 @@
+{
+  "clips": [
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s01-arrival.mp4",
+      "in": 0,
+      "out": 4,
+      "output_frames": 96,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 0,
+      "monochrome": true,
+      "fade_in_frames": 20
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s01-arrival.mp4",
+      "in": 4.5,
+      "out": 8,
+      "output_frames": 102,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 4,
+      "monochrome": true,
+      "fade_in_frames": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s01b-continuous-opening.mp4",
+      "in": 8.25,
+      "out": 14.125,
+      "output_frames": 141,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 8.25,
+      "monochrome": true,
+      "fade_in_frames": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s09-pair-reaction.mp4",
+      "in": 0,
+      "out": 5,
+      "output_frames": 120,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 14.125,
+      "monochrome": true,
+      "fade_in_frames": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s03-urgency.mp4",
+      "in": 0.6033783783783802,
+      "out": 3.1439189189189207,
+      "output_frames": 48,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 19.125,
+      "monochrome": true,
+      "fade_in_frames": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s10-dana-reaction.mp4",
+      "in": 0,
+      "out": 4.125,
+      "output_frames": 99,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 21.125,
+      "monochrome": true,
+      "fade_in_frames": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s03b-front-question.mp4",
+      "in": 4.05857,
+      "out": 8,
+      "output_frames": 102,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 25.25,
+      "monochrome": true,
+      "fade_in_frames": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s04-report.mp4",
+      "in": 0.4543478260869565,
+      "out": 4.889130434782609,
+      "output_frames": 102,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 29.5,
+      "monochrome": true,
+      "fade_in_frames": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s12-group-reaction.mp4",
+      "in": 0,
+      "out": 2.5,
+      "output_frames": 60,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 33.75,
+      "monochrome": true,
+      "fade_in_frames": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s05b-interruption.mp4",
+      "in": 3.45,
+      "out": 5.95,
+      "output_frames": 49,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 36.25,
+      "monochrome": true,
+      "fade_in_frames": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s14-okay.mp4",
+      "in": 0.65,
+      "out": 4.9,
+      "output_frames": 85,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 38.291666666666664,
+      "monochrome": true,
+      "fade_in_frames": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s06-author.mp4",
+      "in": 2.8822404371163937,
+      "out": 7.405464480916401,
+      "output_frames": 86,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 41.833333333333336,
+      "monochrome": true,
+      "fade_in_frames": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s12-group-reaction.mp4",
+      "in": 3,
+      "out": 6,
+      "output_frames": 72,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 45.416666666666664,
+      "monochrome": true,
+      "fade_in_frames": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s07-reverse.mp4",
+      "in": 2.7250000000500023,
+      "out": 5.03,
+      "output_frames": 37,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 48.416666666666664,
+      "monochrome": true,
+      "fade_in_frames": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s08-introduction-close.mp4",
+      "in": 1.71,
+      "out": 4.5414,
+      "output_frames": 61,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 49.958333333333336,
+      "monochrome": true,
+      "fade_in_frames": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s08-introduction.mp4",
+      "in": 4.5414,
+      "out": 7.04,
+      "output_frames": 72,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 52.5,
+      "monochrome": true,
+      "fade_in_frames": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s12-group-reaction.mp4",
+      "in": 4.7,
+      "out": 7.7,
+      "output_frames": 72,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 55.5,
+      "monochrome": true,
+      "fade_in_frames": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s11-closing.mp4",
+      "in": 4.802138157894738,
+      "out": 15.104,
+      "output_frames": 258,
+      "audio_mode": "carryover",
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/margin-call-recreation-final.master.wav",
+      "audio_in": 58.5,
+      "monochrome": true,
+      "fade_in_frames": 0
+    }
+  ]
+}

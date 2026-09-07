@@ -1,0 +1,8 @@
+{
+  "shot_id": "s13-report-reaction",
+  "model": "minimax/h3-max/image-to-video",
+  "duration": 5,
+  "resolution": "768P",
+  "image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/report-row.png",
+  "prompt": "Photorealistic black and white dramatic boardroom. Animate this exact image with the same fixed oblique camera down the seated row. Marc Andreessen in foreground right is listening to a chairman offscreen. His lips stay closed, and he stops looking down and glances up slightly, serious and uncomfortable. Daniel Ek beside him also listens silently. Very restrained eye and eyebrow changes and natural blinks. Heads, suits, chairs and room preserve exact appearance. No talking, no music, no narration, quiet room ambience only. No cuts, text or camera movement."
+}

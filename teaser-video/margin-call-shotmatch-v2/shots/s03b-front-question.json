@@ -1,0 +1,14 @@
+{
+  "shot_id": "s03b-front-question",
+  "model": "minimax/h3-max/reference-to-video",
+  "duration": 8,
+  "resolution": "768P",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-front.png",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+  ],
+  "prompt": "Photorealistic black and white cinematic boardroom, exact same static medium frontal camera, seated chairman at left and empty wall space at right as Image 1. Image 2 is Doug Leone's face; preserve the older bald man's face and thin rectangular glasses. Audio 1 guides his mature voice timbre, never repeat its words. Doug stays serious and authoritative, hands largely below the frame, looking toward the executives slightly camera left. One continuous shot. Speak exactly: \"But that is spilt milk under the bridge. So why doesn't somebody tell me what they think is going on here?\" Begin at second 0.5, finish by 7.5, calm and conversational. Natural synchronized speech. Quiet room tone, no music, no captions, no text, no camera movement or cuts."
+}

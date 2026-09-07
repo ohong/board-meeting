@@ -1,0 +1,94 @@
+{
+  "model": "minimax/h3-max/image-to-video",
+  "shot_id": "s10-dana-reaction",
+  "config": {
+    "shot_id": "s10-dana-reaction",
+    "model": "minimax/h3-max/image-to-video",
+    "prompt": "Photoreal black and white film, single locked camera angle precisely preserving the supplied firstframe. Dana White remains seated with his left knuckles against his chin, silently listens, blinks once and shifts his gaze slightly toward the speaker. Keep the camera completely still. Quiet boardroom room tone only. No speech, no music, no cuts, no pan, no zoom, no subtitles, no text. Preserve all facial identities, clothing and spacing.",
+    "image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/dana-close.png",
+    "duration": 5,
+    "resolution": "768P"
+  },
+  "config_sha256": "ec93c7ff4e4d60286b1ea7ddb75155b0950b5e4eaa03aa893b19c4b9482be13d",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "first_frame",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/dana-close.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/dana-close.png",
+      "content_type": "image/png",
+      "bytes": 1531506,
+      "sha256": "f727f01e09d53006e66a884bed5390064a3f6371959f100234435ac2c24878a9",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92538/1zADN-8Lnqopx2J95Tac0_dana-close.png"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 0,
+    "included_reference_tokens": 0,
+    "billable_reference_tokens": 0,
+    "reference_cents_per_1000_tokens": 0,
+    "estimated_cents": 40,
+    "reserved_cents": 54,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 54,
+  "created_at": "2026-09-05T01:45:24.139Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Photoreal black and white film, single locked camera angle precisely preserving the supplied firstframe. Dana White remains seated with his left knuckles against his chin, silently listens, blinks once and shifts his gaze slightly toward the speaker. Keep the camera completely still. Quiet boardroom room tone only. No speech, no music, no cuts, no pan, no zoom, no subtitles, no text. Preserve all facial identities, clothing and spacing.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "image_url": "https://v3b.fal.media/files/b/0aa92538/1zADN-8Lnqopx2J95Tac0_dana-close.png"
+  },
+  "submit_started_at": "2026-09-05T01:45:25.033Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f3d-efb3-7603-b979-1fcc52b55818",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-efb3-7603-b979-1fcc52b55818",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-efb3-7603-b979-1fcc52b55818/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-efb3-7603-b979-1fcc52b55818/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f3d-efb3-7603-b979-1fcc52b55818",
+  "submitted_at": "2026-09-05T01:45:25.208Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f3d-efb3-7603-b979-1fcc52b55818",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-efb3-7603-b979-1fcc52b55818",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-efb3-7603-b979-1fcc52b55818/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-efb3-7603-b979-1fcc52b55818/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 6.186000108718872
+    }
+  },
+  "last_checked_at": "2026-09-05T01:49:54.267Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa92538/mBYQy2uaq8qUYagMMej_n_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "mBYQy2uaq8qUYagMMej_n_minimax-h3.mp4",
+        "file_size": 3553350
+      },
+      "expanded_prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] This is a photorealistic black and white cinematic film shot. The scene opens with <Picture 1>, a medium close-up of Dana White, a bald man with a stern expression, seated in a dimly lit boardroom. He is wearing a dark tailored suit jacket over a light-colored striped dress shirt and a dark patterned tie. His left arm is raised, with his knuckles resting firmly against his chin in a pensive gesture, and a black-strapped wristwatch is visible on his wrist. The lighting is high-contrast, casting deep shadows on the right side of the frame and highlighting the contours of his face and the texture of his skin. The camera remains a Static Shot throughout the entire duration, maintaining the exact composition and framing of the first frame. Dana White remains seated and silent, listening intently to an off-screen speaker. At 00:02.000, he blinks once slowly and naturally. At 00:03.500, he subtly shifts his gaze a few degrees toward the right side of the frame, acknowledging the speaker without moving his head or changing his hand position. His facial identity, the fabric of his suit, and the spatial arrangement of the background remain perfectly consistent.\n\noverall_soundscape: The audio consists of a clean, quiet boardroom room tone, characterized by a very faint, low-frequency ambient hum of an air conditioning system and the distant, nearly imperceptible silence of a large indoor space. There are no vocalizations, movements, or sharp noises.\n\nnon_diegetic_music: N/A",
+      "timings": {
+        "inference": 2.7776162778027356
+      }
+    },
+    "requestId": "01a06f3d-efb3-7603-b979-1fcc52b55818"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s10-dana-reaction.mp4",
+  "output_sha256": "94193960c8300a8b1f50deec17952ba8864ffcf1ced97e63c31e9e123cdf8980",
+  "output_bytes": 3553350,
+  "downloaded_at": "2026-09-05T01:54:42.088Z"
+}

@@ -1,0 +1,94 @@
+{
+  "model": "minimax/h3-max/image-to-video",
+  "shot_id": "s09-pair-reaction",
+  "config": {
+    "shot_id": "s09-pair-reaction",
+    "model": "minimax/h3-max/image-to-video",
+    "prompt": "Photoreal black and white film, single locked camera angle precisely preserving the supplied firstframe. Daniel Ek at left and Marc Andreessen at right look down at a report, then look up toward the offscreen chairman at screen left. Both remain silent with closed mouths, reserved slightly tense expressions and subtle blinks. Quiet boardroom room tone only. No speech, no music, no cuts, no pan, no zoom, no subtitles, no text. Preserve all facial identities, clothing and spacing.",
+    "image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/pair-close.png",
+    "duration": 7,
+    "resolution": "768P"
+  },
+  "config_sha256": "2d8e9e40d61fc7cece6a6d8ba40d6a965f927bcba571a28cdefed171280a0b00",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "first_frame",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/pair-close.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/pair-close.png",
+      "content_type": "image/png",
+      "bytes": 1786334,
+      "sha256": "f80e9cd11339ed05485a530039e23e3fe1c220a26ef0d57f0e6ec64c8f9baac9",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92538/FTqn9VMqJY1xMOc2qHBRk_pair-close.png"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 0,
+    "included_reference_tokens": 0,
+    "billable_reference_tokens": 0,
+    "reference_cents_per_1000_tokens": 0,
+    "estimated_cents": 56,
+    "reserved_cents": 72,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 72,
+  "created_at": "2026-09-05T01:45:22.496Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Photoreal black and white film, single locked camera angle precisely preserving the supplied firstframe. Daniel Ek at left and Marc Andreessen at right look down at a report, then look up toward the offscreen chairman at screen left. Both remain silent with closed mouths, reserved slightly tense expressions and subtle blinks. Quiet boardroom room tone only. No speech, no music, no cuts, no pan, no zoom, no subtitles, no text. Preserve all facial identities, clothing and spacing.",
+    "duration": 7,
+    "resolution": "768P",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "image_url": "https://v3b.fal.media/files/b/0aa92538/FTqn9VMqJY1xMOc2qHBRk_pair-close.png"
+  },
+  "submit_started_at": "2026-09-05T01:45:23.834Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f3d-eb09-7472-b6dc-c1b79303f29b",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-eb09-7472-b6dc-c1b79303f29b",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-eb09-7472-b6dc-c1b79303f29b/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-eb09-7472-b6dc-c1b79303f29b/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f3d-eb09-7472-b6dc-c1b79303f29b",
+  "submitted_at": "2026-09-05T01:45:24.012Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f3d-eb09-7472-b6dc-c1b79303f29b",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-eb09-7472-b6dc-c1b79303f29b",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-eb09-7472-b6dc-c1b79303f29b/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-eb09-7472-b6dc-c1b79303f29b/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 6.944000005722046
+    }
+  },
+  "last_checked_at": "2026-09-05T01:49:53.999Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa9254f/0ZNVRpFWi-CcyC2hB8jyc_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "0ZNVRpFWi-CcyC2hB8jyc_minimax-h3.mp4",
+        "file_size": 5185911
+      },
+      "expanded_prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] This is a photorealistic, black and white cinematic shot. The scene opens with <Picture 1>, establishing a static, medium shot of two men in a boardroom. On the left is Daniel Ek (S1), a bald man with a groomed beard and thick-rimmed glasses, wearing a dark suit and a dark tie. To the right is Marc Andreessen (S2), a bald man wearing a dark suit and a light-colored tie. Both are captured from the chest up, positioned side-by-side against a blurred, dark corporate background with soft, diffused lighting that creates subtle highlights on their foreheads and shoulders. The camera remains a Static Shot throughout the entire duration. Initially, both (S1) and (S2) are looking downward, their gaze fixed on a report resting off-screen. Their expressions are reserved and slightly tense, with their mouths firmly closed. As the scene progresses, (S1) and (S2) slowly and synchronously lift their heads, shifting their gaze upward and slightly toward the left of the frame to look at an off-screen chairman. Throughout the movement, they maintain their stoic expressions, with only subtle, natural blinks and minute shifts in their facial muscles to convey tension. Their clothing, the spacing between them, and their specific facial identities are precisely preserved from the first frame until the end of the video.\n\noverall_soundscape: The audio consists of a clean, quiet boardroom room tone, featuring a faint, low-frequency atmospheric hum of an air conditioning system and the subtle, distant silence of a large, carpeted professional space.\n\nnon_diegetic_music: N/A",
+      "timings": {
+        "inference": 4.623140641997452
+      }
+    },
+    "requestId": "01a06f3d-eb09-7472-b6dc-c1b79303f29b"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s09-pair-reaction.mp4",
+  "output_sha256": "1f508cc07ed5acc27be636d0a01ff253788fc828851dc1404146e92bd106612d",
+  "output_bytes": 5185911,
+  "downloaded_at": "2026-09-05T01:54:41.201Z"
+}

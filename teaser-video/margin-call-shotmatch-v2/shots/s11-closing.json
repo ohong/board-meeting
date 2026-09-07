@@ -1,0 +1,14 @@
+{
+  "shot_id": "s11-closing",
+  "model": "minimax/h3-max/reference-to-video",
+  "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Image 1 specifies the exact camera angle, framing, room, clothing, faces and subject positions. Maintain this single shot throughout. Natural restrained acting and small gestures. No cuts, camera orbit, music, narration, subtitles, text or logos. Image 2 is Doug Leone, the older bald chairman with thin rectangular glasses; preserve his facial likeness. Audio 1 guides only the speaker's vocal timbre and cadence; never repeat its words. Doug remains seated in the black chair at left, facing slightly screen left, much empty wall space on right. Begin speaking immediately, dry and authoritative, brisk conversational cadence to finish ALL words naturally within 15 seconds. Small open-palm gesture, then a faint wry smile only at the final self-deprecating line. Speak exactly: \"Oh, Mr. Altman, you're here. Good morning. Maybe you could tell me what you think is going on here. And please, speak as you might to a young child or a golden retriever. It wasn't brains that got me here, I can assure you of that.\"",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-front.png",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+  ],
+  "duration": 15,
+  "resolution": "768P"
+}

@@ -1,0 +1,14 @@
+{
+  "shot_id": "s08-introduction",
+  "model": "minimax/h3-max/reference-to-video",
+  "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Image 1 specifies the exact camera angle, framing, room, clothing, faces and subject positions. Maintain this single shot throughout. Natural restrained acting and small gestures. No cuts, camera orbit, music, narration, subtitles, text or logos. Image 2 is Marc Andreessen, the large bald executive without glasses; preserve his facial likeness. Audio 1 guides only the speaker's vocal timbre and cadence; never repeat its words. Marc is at right. He first says Sir with an uncertain questioning inflection, pauses for one second, then says Certainly and makes a small open-hand indication toward the analyst offscreen left. Daniel at left stays silent. Finish the words by second six. Speak exactly: \"Sir? Certainly. That would be Sam Altman right here.\"",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/pair-later-wide.png",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3"
+  ],
+  "duration": 7,
+  "resolution": "768P"
+}

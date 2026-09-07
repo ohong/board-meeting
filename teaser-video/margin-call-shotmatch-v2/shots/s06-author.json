@@ -1,0 +1,14 @@
+{
+  "shot_id": "s06-author",
+  "model": "minimax/h3-max/reference-to-video",
+  "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Maintain Image 1's exact camera angle, framing, room, clothing, faces and subject positions for this entire single shot. Natural controlled acting, subtle facial motion and small gestures. No cuts, no camera orbit, no new establishing shot. No music, narration, subtitles, text, logos or dog. Doug Leone is the bald older chairman with thin rectangular glasses. Use Image 2 to preserve his exact facial likeness. Audio 1 is his voice reference for vocal timbre and natural cadence only; do NOT repeat its words. His spoken delivery is calm, authoritative, dry, conversational and brisk enough to finish the scripted line naturally. Doug lifts a thin printed report from below frame and holds it upright in his right hand at lower screen left. He glances at the report then turns toward the person offscreen left, gesturing with his free hand. Brian watches silently in the background.  Speak exactly this dialogue, with no additions: \"In fact, I'd like to speak to the guy who put this together. Mr. Altman, is it? Does he speak English?\"",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-side.png",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+  ],
+  "duration": 8,
+  "resolution": "768P"
+}

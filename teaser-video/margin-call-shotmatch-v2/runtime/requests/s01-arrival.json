@@ -1,0 +1,94 @@
+{
+  "model": "minimax/h3-max/image-to-video",
+  "shot_id": "s01-arrival",
+  "config": {
+    "shot_id": "s01-arrival",
+    "model": "minimax/h3-max/image-to-video",
+    "image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/entrance-16x9.png",
+    "duration": 8,
+    "resolution": "768P",
+    "prompt": "Black and white cinematic boardroom scene, start precisely at suppliedframe. Doug Leone is the older bald man with thin glasses centered in the black suit and black tie. He steps forward along the boardroom table toward screen right as the camera smoothly tracks him in a medium shot. Other executives in foreground finish sitting and briefly obscure the lower frame as he passes behind them. At five seconds Doug calmly says exactly: 'Please sit down.' He makes a low, small downward hand gesture. End on his three-quarter profile facing right, still standing. Preserve identity and formal outfit. Real room tone, footsteps and soft chair noises, clear dry native dialogue, no music, no narration. One continuous shot, no cuts, no zoom-out to whole table, no dog, no text."
+  },
+  "config_sha256": "4fa58f89b7ae486fae96a3258ca7b308dbe2dd71121b99df7070bf576e74d0a1",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "first_frame",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/entrance-16x9.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/entrance-16x9.png",
+      "content_type": "image/png",
+      "bytes": 1325390,
+      "sha256": "94f35a4d4e6725fae05e06bb2f3b6d4ae1e08b5d7d3bdc186c68d227a5e12800",
+      "width": 1582,
+      "height": 890,
+      "url": "https://v3b.fal.media/files/b/0aa92537/dJLi0CJjhqZ7iNHtDSyBy_entrance-16x9.png"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 0,
+    "included_reference_tokens": 0,
+    "billable_reference_tokens": 0,
+    "reference_cents_per_1000_tokens": 0,
+    "estimated_cents": 64,
+    "reserved_cents": 81,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 81,
+  "created_at": "2026-09-05T01:45:09.763Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Black and white cinematic boardroom scene, start precisely at suppliedframe. Doug Leone is the older bald man with thin glasses centered in the black suit and black tie. He steps forward along the boardroom table toward screen right as the camera smoothly tracks him in a medium shot. Other executives in foreground finish sitting and briefly obscure the lower frame as he passes behind them. At five seconds Doug calmly says exactly: 'Please sit down.' He makes a low, small downward hand gesture. End on his three-quarter profile facing right, still standing. Preserve identity and formal outfit. Real room tone, footsteps and soft chair noises, clear dry native dialogue, no music, no narration. One continuous shot, no cuts, no zoom-out to whole table, no dog, no text.",
+    "duration": 8,
+    "resolution": "768P",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "image_url": "https://v3b.fal.media/files/b/0aa92537/dJLi0CJjhqZ7iNHtDSyBy_entrance-16x9.png"
+  },
+  "submit_started_at": "2026-09-05T01:45:10.701Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f3d-b806-71e2-a328-3637331f486e",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-b806-71e2-a328-3637331f486e",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-b806-71e2-a328-3637331f486e/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-b806-71e2-a328-3637331f486e/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f3d-b806-71e2-a328-3637331f486e",
+  "submitted_at": "2026-09-05T01:45:10.954Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f3d-b806-71e2-a328-3637331f486e",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-b806-71e2-a328-3637331f486e",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-b806-71e2-a328-3637331f486e/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-b806-71e2-a328-3637331f486e/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 11.335999965667725
+    }
+  },
+  "last_checked_at": "2026-09-05T01:49:52.542Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa92537/kDbcD3GJSUzJQ1JjbKwm3_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "kDbcD3GJSUzJQ1JjbKwm3_minimax-h3.mp4",
+        "file_size": 6018677
+      },
+      "expanded_prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Live-action, black-and-white cinematic style, starting from <Picture 1>. The shot opens in a boardroom where the centered, older bald executive (S1) in thin glasses, a dark suit, and tie begins stepping forward toward screen right. In the foreground, colleagues finish taking their seats, briefly obscuring the bottom of the frame before settling. The camera performs a smooth Tracking Shot right, maintaining a medium framing on (S1). At 00:05.000, while continuing to stand, (S1) makes a subtle, low downward gesture with his right hand and calmly delivers dialogue: <d>[English] Please sit down.</d> The shot concludes with (S1) remaining upright in a three-quarter profile facing right.\n\noverall_soundscape: Subdued corporate room tone with the subtle rustle of suit fabric, soft muffled footsteps on carpet, and the quiet creaking of leather conference chairs settling.\n\nnon_diegetic_music: N/A",
+      "timings": {
+        "inference": 5.334988066999358
+      }
+    },
+    "requestId": "01a06f3d-b806-71e2-a328-3637331f486e"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s01-arrival.mp4",
+  "output_sha256": "d20cb91a98ac61f80a8111b5da0e2924005ed0d444501c5d1d6dd045bd623f89",
+  "output_bytes": 6018677,
+  "downloaded_at": "2026-09-05T01:54:33.056Z"
+}

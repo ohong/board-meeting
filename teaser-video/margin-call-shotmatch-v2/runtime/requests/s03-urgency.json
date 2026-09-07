@@ -1,0 +1,131 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s03-urgency",
+  "config": {
+    "shot_id": "s03-urgency",
+    "model": "minimax/h3-max/reference-to-video",
+    "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Maintain Image 1's exact camera angle, framing, room, clothing, faces and subject positions for this entire single shot. Natural controlled acting, subtle facial motion and small gestures. No cuts, no camera orbit, no new establishing shot. No music, narration, subtitles, text, logos or dog. Doug Leone is the bald older chairman with thin rectangular glasses. Use Image 2 to preserve his exact facial likeness. Audio 1 is his voice reference for vocal timbre and natural cadence only; do NOT repeat its words. His spoken delivery is calm, authoritative, dry, conversational and brisk enough to finish the scripted line naturally. Doug is seated at right, Brian remains quietly seated and out of focus behind him at left. Doug makes a small controlled hand gesture, with a mild sardonic glance on the mixed metaphor.  Speak exactly this dialogue, with no additions: \"So urgently, in fact, it probably should have been addressed weeks ago. But that is spilt milk under the bridge. So why doesn't somebody tell me what they think is going on here?\"",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-side.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+    ],
+    "duration": 12,
+    "resolution": "768P"
+  },
+  "config_sha256": "5e08e063b46ab934239b821073575a589138c751cd217370cd8c8f272a347bbf",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-side.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-side.png",
+      "content_type": "image/png",
+      "bytes": 1676496,
+      "sha256": "c16428c10606376ff780d89765f854ba5170b5a6b61412f9580a42561178b5e4",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92537/JgbXJJsO-ak9x1pJDvCwv_chair-side.png"
+    },
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "content_type": "image/jpeg",
+      "bytes": 510806,
+      "sha256": "c850ce3b0bce23a04ae1855f2e89aa822e46ad1ee821fe005c9eb2cfbf123f9f",
+      "width": 2400,
+      "height": 1920,
+      "url": "https://v3b.fal.media/files/b/0aa92537/_UQIz04ek_ZF0dK7shg7A_doug.jpeg"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "content_type": "audio/mpeg",
+      "bytes": 241415,
+      "sha256": "cfccd4aa6ccb7a868a605052bee07e32823a80ed532564253a397efe0f9bdb18",
+      "duration_seconds": 10,
+      "url": "https://v3b.fal.media/files/b/0aa9254e/xXyDJXARaYSmz0F6nGS4f_doug-leone-reference-10s.mp3"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 6836.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 2740.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 101.480953125,
+    "reserved_cents": 122,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 122,
+  "created_at": "2026-09-05T01:45:15.010Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Maintain Image 1's exact camera angle, framing, room, clothing, faces and subject positions for this entire single shot. Natural controlled acting, subtle facial motion and small gestures. No cuts, no camera orbit, no new establishing shot. No music, narration, subtitles, text, logos or dog. Doug Leone is the bald older chairman with thin rectangular glasses. Use Image 2 to preserve his exact facial likeness. Audio 1 is his voice reference for vocal timbre and natural cadence only; do NOT repeat its words. His spoken delivery is calm, authoritative, dry, conversational and brisk enough to finish the scripted line naturally. Doug is seated at right, Brian remains quietly seated and out of focus behind him at left. Doug makes a small controlled hand gesture, with a mild sardonic glance on the mixed metaphor.  Speak exactly this dialogue, with no additions: \"So urgently, in fact, it probably should have been addressed weeks ago. But that is spilt milk under the bridge. So why doesn't somebody tell me what they think is going on here?\"",
+    "duration": 12,
+    "resolution": "768P",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa92537/JgbXJJsO-ak9x1pJDvCwv_chair-side.png",
+      "https://v3b.fal.media/files/b/0aa92537/_UQIz04ek_ZF0dK7shg7A_doug.jpeg"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa9254e/xXyDJXARaYSmz0F6nGS4f_doug-leone-reference-10s.mp3"
+    ]
+  },
+  "submit_started_at": "2026-09-05T01:45:17.213Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f3d-d128-7cc3-aff6-800d16090f4d",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-d128-7cc3-aff6-800d16090f4d",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-d128-7cc3-aff6-800d16090f4d/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-d128-7cc3-aff6-800d16090f4d/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f3d-d128-7cc3-aff6-800d16090f4d",
+  "submitted_at": "2026-09-05T01:45:17.389Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f3d-d128-7cc3-aff6-800d16090f4d",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-d128-7cc3-aff6-800d16090f4d",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-d128-7cc3-aff6-800d16090f4d/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-d128-7cc3-aff6-800d16090f4d/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 28.824999809265137
+    }
+  },
+  "last_checked_at": "2026-09-05T01:49:53.124Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa92538/XWTH91RhgJ4y49kvhQv07_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "XWTH91RhgJ4y49kvhQv07_minimax-h3.mp4",
+        "file_size": 7550937
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is the bald older chairman with thin rectangular glasses wearing a dark suit, white collared shirt, and tie from <Picture 1>, with facial features guided by <Picture 2>.\n<Subject 2> is the blurred bald younger man in glasses, light shirt, and tie seated in the background left from <Picture 1>.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1).\n\nsummary:\n[keyframe completion + reference generation + audio reference] The video maintains the black-and-white boardroom composition of <Picture 1>, featuring <Subject 1> (S1) delivering dialogue with vocal timbre referenced from <Audio 1>, while <Subject 2> sits quietly out of focus in the background.\n\nretention_analysis:\n<Picture 1> (appears in [Shot 1]): fully_preserved - maintains framing, monochrome palette, shallow depth of field, and spatial positions.\n<Picture 2>: attribute_transfer - detailed facial likeness transfer to <Subject 1>.\n<Subject 1> (appears in [Shot 1]): fully_preserved - retains appearance, suit, glasses, and right-side framing.\n<Subject 2> (appears in [Shot 1]): fully_preserved - retains blurred seated position at background left.\n<Audio 1>: reference - timbre and cadence applied to <Subject 1> (S1).\n\ndetailed_description:\nPhotorealistic black-and-white boardroom dramatic shot with shallow depth of field, matching the exact framing, lighting, and placement of <Picture 1>.\n\n[Shot 1] The camera remains a Static Shot framing <Subject 1> (S1) in a medium close-up on the right, with <Subject 2> seated out of focus in the background on the left. Drawing facial likeness from <Picture 2> and vocal timbre from <Audio 1>, <Subject 1> (S1) speaks with a calm, authoritative, and dry delivery, gesturing subtly with one hand and casting a mild sardonic glance mid-sentence: <d>[English] \"So urgently, in fact, it probably should have been addressed weeks ago. But that is spilt milk under the bridge. So why doesn't somebody tell me what they think is going on here?\"</d> <Subject 2> remains motionless and silent in the background throughout the single take.\n\noverall_soundscape:\nSubtle corporate room tone with quiet ambient air, complemented by faint, natural cloth movement during the hand gesture.\n\nnon_diegetic_music:\nN/A",
+      "seed": 1775185239,
+      "timings": {
+        "inference": 15.657393920000686
+      }
+    },
+    "requestId": "01a06f3d-d128-7cc3-aff6-800d16090f4d"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s03-urgency.mp4",
+  "output_sha256": "ae4068b4cb6d10c4c054590f1dff59179cb9ecfbf34b9954a8eadd85bba1d78a",
+  "output_bytes": 7550937,
+  "downloaded_at": "2026-09-05T01:54:37.761Z"
+}

@@ -1,0 +1,239 @@
+{
+  "duration": 69.25,
+  "opening_fade_frames": 20,
+  "room_tone_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s10-dana-reaction.mp4",
+  "audio_segments": [
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s01b-continuous-opening.mp4",
+      "start": 0,
+      "duration": 15,
+      "in": 0,
+      "out": 15,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s02-welcome.mp4",
+      "start": 15.05,
+      "duration": 3.5,
+      "in": 6.2,
+      "out": 9.66,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s03-urgency.mp4",
+      "start": 18.65,
+      "duration": 3.7,
+      "in": 0,
+      "out": 4.7,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s03-urgency.mp4",
+      "start": 22.45,
+      "duration": 2.7,
+      "in": 4.9,
+      "out": 7.65,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s03b-front-question.mp4",
+      "start": 25.4,
+      "duration": 3.85,
+      "in": 4.2,
+      "out": 7.83,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s04-report.mp4",
+      "start": 29.4,
+      "duration": 4.6,
+      "in": 0.35,
+      "out": 5.15,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s05-interruption.mp4",
+      "start": 34.1,
+      "duration": 4.7,
+      "in": 0.55,
+      "out": 6.15,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s14-okay.mp4",
+      "start": 38.9,
+      "duration": 0.55,
+      "in": 1.58,
+      "out": 2.08,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s06-author.mp4",
+      "start": 39.55,
+      "duration": 6.1,
+      "in": 0,
+      "out": 7.7,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s08-introduction.mp4",
+      "start": 45.75,
+      "duration": 0.7,
+      "in": 0,
+      "out": 0.95,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s07-reverse.mp4",
+      "start": 46.6,
+      "duration": 3.3,
+      "in": 0,
+      "out": 4.95,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s08-introduction.mp4",
+      "start": 49.95,
+      "duration": 3.5,
+      "in": 1.7,
+      "out": 5.6,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s11-closing.mp4",
+      "start": 53.65,
+      "duration": 15.2,
+      "in": 0,
+      "out": 15.05,
+      "gain_db": 0
+    }
+  ],
+  "pictures": [
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s01-arrival.mp4",
+      "start": 0,
+      "end": 4,
+      "in": 0,
+      "out": 4
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s01-arrival.mp4",
+      "start": 4,
+      "end": 8.25,
+      "in": 4.5,
+      "out": 8.0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s01b-continuous-opening.mp4",
+      "start": 8.25,
+      "end": 14.125,
+      "in": 8.25,
+      "out": 14.125
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s09-pair-reaction.mp4",
+      "start": 14.125,
+      "end": 19.125,
+      "in": 0,
+      "out": 5
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s03-urgency.mp4",
+      "start": 19.125,
+      "end": 21.125,
+      "in": 0.6033783783783802,
+      "out": 3.1439189189189207
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s10-dana-reaction.mp4",
+      "start": 21.125,
+      "end": 25.25,
+      "in": 0,
+      "out": 4.125
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s03b-front-question.mp4",
+      "start": 25.25,
+      "end": 29.5,
+      "in": 4.05857,
+      "out": 8.0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s04-report.mp4",
+      "start": 29.5,
+      "end": 33.75,
+      "in": 0.4543478260869565,
+      "out": 4.889130434782609
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s12-group-reaction.mp4",
+      "start": 33.75,
+      "end": 36.25,
+      "in": 0,
+      "out": 2.5
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s05b-interruption.mp4",
+      "start": 36.25,
+      "end": 38.291666666666664,
+      "in": 3.45,
+      "out": 5.95
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s14-okay.mp4",
+      "start": 38.291666666666664,
+      "end": 41.833333333333336,
+      "in": 0.65,
+      "out": 4.9
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s06-author.mp4",
+      "start": 41.833333333333336,
+      "end": 45.416666666666664,
+      "in": 2.8822404371163937,
+      "out": 7.405464480916401
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s12-group-reaction.mp4",
+      "start": 45.416666666666664,
+      "end": 48.416666666666664,
+      "in": 3,
+      "out": 6
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s07-reverse.mp4",
+      "start": 48.416666666666664,
+      "end": 49.958333333333336,
+      "in": 2.7250000000500023,
+      "out": 5.03
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s08-introduction-close.mp4",
+      "start": 49.958333333333336,
+      "end": 52.5,
+      "in": 1.71,
+      "out": 4.5414
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s08-introduction.mp4",
+      "start": 52.5,
+      "end": 55.5,
+      "in": 4.5414,
+      "out": 7.04
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s12-group-reaction.mp4",
+      "start": 55.5,
+      "end": 58.5,
+      "in": 4.7,
+      "out": 7.7
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s11-closing.mp4",
+      "start": 58.5,
+      "end": 69.25,
+      "in": 4.802138157894738,
+      "out": 15.104
+    }
+  ]
+}

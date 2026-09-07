@@ -1,0 +1,86 @@
+[
+  {
+    "id": "entrance",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/reference/frame-2.237.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg"
+    ],
+    "prompt": "Use case: identity-preserve. Produce one photoreal cinematic 16:9 BLACK AND WHITE film still, no UI or text. Image 1 is the exact composition target: reproduce ONLY the motion-picture area, preserving its camera angle, medium shot distance, room, lamp, depth of field, poses, and framing. It is an arriving chairman moving between standing executives in a corporate boardroom. Replace the central standing dark-haired chairman with Doug Leone from Image 2: exact older face, bald head, thin rectangular glasses, natural facial proportions. He wears the target chairman's black business suit, white shirt and dark tie, and has a serious restrained expression. Replace the large standing man at the left edge with Dana White from Image 3, in the same suit and foreground position. Replace the blurry seated dark-haired person low center with Daniel Ek from Image 4 in a dark suit. The blurry person at lower right is Marc Andreessen from Image 5. Maintain the original shot's occluding blurred foreground and chairman's full head and waist-up body. Preserve convincing facial likeness, real adult anatomy, atmospheric predawn corporate lighting. Recreate this specific frame and its lens, not a posed group photo. Remove all captions, logos, playback controls, black UI borders and watermark. No dog. No extra central characters."
+  },
+  {
+    "id": "chair-standing",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/reference/frame-9.741.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg"
+    ],
+    "prompt": "Use case: identity-preserve. One photoreal 16:9 BLACK AND WHITE film still. Image 1 is the EXACT composition and camera framing target. Reconstruct only its cinematic picture, eliminating captions, watermark and interface. Replace the standing chairman with Doug Leone, exactly matching the facial identity of Image 2: older bald man, thin rectangular glasses, distinctive cheek and jaw shape. Keep the target's serious restrained expression, black suit, white pointed collar shirt, dark tie, upright posture, same chest-up framing, same head position slightly left of center and eyeline slightly toward screen left. Preserve the sparse gray boardroom wall background, light direction, soft film texture and shallow depth of field. It must look like this film shot recast with Doug, not a portrait session or a new boardroom composition. No table visible. No other faces, no text, no logos, no UI, no dog."
+  },
+  {
+    "id": "chair-side",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/reference/targets/chair-side.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg"
+    ],
+    "prompt": "Use case: identity-preserve. Output one photoreal cinematic BLACK AND WHITE 16:9 film still. Image 1 is the EXACT shot composition target: preserve camera position, lens, framing, relative head sizes, foreground occlusion, architecture, depth of field, body poses and eyelines. Replace only the specified people, matching the headshot likenesses. Keep serious restrained expressions and formal dark business suits, white/light shirts and ties. Remove all subtitles, logos, watermarks and UI. Reconstruct unobstructed picture beneath captions. No dog, no collage, no posed group portrait. The large chairman at screen right is Doug Leone from Image 2, bald with thin rectangular glasses and distinctive older face, in the original black suit, white shirt and dark tie. The softly blurred seated man at screen left behind him is Brian Armstrong from Image 3, bald with dark rectangular glasses, wearing the original light shirt and dark tie with no jacket. Preserve Doug's three-quarter angle looking slightly left of lens and subtle hand gesture near bottom. The room's gray wall and the blurred background man's distance must remain identical. Frame must be exactly the same horizontal 16:9 composition as Image 1."
+  },
+  {
+    "id": "dana-close",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/reference/targets/dana-close.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg"
+    ],
+    "prompt": "Use case: identity-preserve. Output one photoreal cinematic BLACK AND WHITE 16:9 film still. Image 1 is the EXACT shot composition target: preserve camera position, lens, framing, relative head sizes, foreground occlusion, architecture, depth of field, body poses and eyelines. Replace only the specified people, matching the headshot likenesses. Keep serious restrained expressions and formal dark business suits, white/light shirts and ties. Remove all subtitles, logos, watermarks and UI. Reconstruct unobstructed picture beneath captions. No dog, no collage, no posed group portrait. The sole seated executive is Dana White from Image 2, bald, broad face, NO glasses, clean-shaven. Preserve the exact pose: bent left arm, left knuckles resting against chin, wristwatch visible; thoughtful skeptical expression, eyes angled toward offscreen chairman. Preserve the target's striped business shirt, patterned dark tie, suit jacket, chair, negative space at screen right and face framing slightly left of center. Exact same horizontal16:9 frame."
+  },
+  {
+    "id": "pair-close",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/reference/targets/pair-close.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg"
+    ],
+    "prompt": "Use case: identity-preserve. Output one photoreal cinematic BLACK AND WHITE 16:9 film still. Image 1 is the EXACT shot composition target: preserve camera position, lens, framing, relative head sizes, foreground occlusion, architecture, depth of field, body poses and eyelines. Replace only the specified people, matching the headshot likenesses. Keep serious restrained expressions and formal dark business suits, white/light shirts and ties. Remove all subtitles, logos, watermarks and UI. Reconstruct unobstructed picture beneath captions. No dog, no collage, no posed group portrait. Replace the seated person at left with Daniel Ek from Image 2, bald, short beard and dark rounded-square glasses, wearing a dark business suit white shirt and dark tie. Replace the main seated man at right with Marc Andreessen from Image 3, large bald head, broad clean-shaven face, no glasses, in the target man's dark business suit, light shirt and light gray tie. Both look down toward the report on the table. Preserve their positions, side-by-side distance, downward head tilts, shoulders, black chairs, blurred large dark foreground silhouette blocking the far-right edge, and window/wall background. Match headshot identities closely. Exact same16:9 frame."
+  },
+  {
+    "id": "reaction-group",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/reference/analysis/canonical-08-reaction-group.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg"
+    ],
+    "prompt": "Use case: identity-preserve. Create ONE photoreal cinematic BLACK AND WHITE 16:9 film frame. Image 1 is the exact composition target. Preserve its camera angle, lens, head positions and sizes, eyelines, blocking, furniture and architecture, formal wardrobe, soft predawn light, and depth of field. Match the specific composition rather than inventing a new room or group pose. Remove watermark, subtitles and UI. No dog, no text, no collage. Recast the three main executives seated along this diagonal table edge. The partially cropped man closest at far left is Tobi Lutke from Image 2, bald, small round glasses, slim face, dark suit and patterned tie. The central man with knuckles against chin is Dana White from Image 3, bald broad face, clean-shaven, NO glasses, striped shirt, patterned tie, black suit and wristwatch. The younger dark-haired man just to his right is Sam Altman from Image 4, recognizably matching his eyes, nose, mouth and hairstyle, dark suit and open-collar light shirt. The anonymous person farthest right stays deeply blurred and peripheral. Keep Dana sharply in focus, Tobi soft foreground, Sam attentively listening, same negative space, same large table foreground and water glasses. Adult anatomy and exact face likenesses."
+  },
+  {
+    "id": "chair-front",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/reference/analysis/canonical-13-chairman-front-seated.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-side.png"
+    ],
+    "prompt": "Use case: identity-preserve. Create ONE photoreal cinematic BLACK AND WHITE 16:9 film frame. Image 1 is the exact composition target. Preserve its camera angle, lens, head positions and sizes, eyelines, blocking, furniture and architecture, formal wardrobe, soft predawn light, and depth of field. Match the specific composition rather than inventing a new room or group pose. Remove watermark, subtitles and UI. No dog, no text, no collage. Replace the sole seated chairman with Doug Leone from Image 2. Image 3 establishes the SAME Doug identity, glasses and costume for continuity. Doug sits slightly left of frame center, leaning slightly toward the camera, one hand raised palm gently down at lower left, full upper torso and chair visible. Keep the wide negative space to his right, glass decanter and tumblers on credenza at back right, metal desk lamp behind left shoulder, table edge foreground. Bald older face, exact thin rectangular glasses. Black suit, white shirt, black tie. His expression is measured, direct and slightly wry. Match Image1's medium seated framing and body posture exactly."
+  },
+  {
+    "id": "chair-paper",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/reference/analysis/canonical-09-chairman-with-sheet.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-side.png"
+    ],
+    "prompt": "Use case: identity-preserve. Create ONE photoreal cinematic BLACK AND WHITE 16:9 film frame. Image 1 is the exact composition target. Preserve its camera angle, lens, head positions and sizes, eyelines, blocking, furniture and architecture, formal wardrobe, soft predawn light, and depth of field. Match the specific composition rather than inventing a new room or group pose. Remove watermark, subtitles and UI. No dog, no text, no collage. The main man at right is Doug Leone from Image 2, using Image4 as the already established same costume and face. Bald head, thin rectangular glasses, black suit, white shirt and black tie. He turns toward screen left, holds a printed report upright at lower left in his right hand, and gestures with his other hand at right edge just as in Image1. The blurred seated man at background left is Brian Armstrong from Image3, bald with dark rectangular glasses, light business shirt and black tie without jacket. Preserve their relative size and exact placements, same gray wall and chair. No face identity from the original film should remain on these two people."
+  },
+  {
+    "id": "reverse-wide",
+    "refs": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/reference/analysis/canonical-10-reverse-wide.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg"
+    ],
+    "prompt": "Use case: identity-preserve. Create ONE photoreal cinematic BLACK AND WHITE 16:9 film frame. Image 1 is the exact composition target. Preserve its camera angle, lens, head positions and sizes, eyelines, blocking, furniture and architecture, formal wardrobe, soft predawn light, and depth of field. Match the specific composition rather than inventing a new room or group pose. Remove watermark, subtitles and UI. No dog, no text, no collage. This is an over-the-shoulder reverse medium-wide across a broad wood table toward the chairman. Main chairman at right is Doug Leone from Image2, bald, thin rectangular glasses, black suit, white shirt, black tie, same seated posture. The out-of-focus back of the near executive's head filling lower left is Dana White from Image4, bald, with his dark suit shoulders in identical foreground position. The seated man centered at the wall behind Doug is Brian Armstrong from Image3 in light shirt, black tie and dark rectangular glasses. The dim anonymous staffer far back left remains peripheral and blurred. Preserve table width, paper report, pen, water glass, metal desk lamp and chair. Exactly this camera angle and roomy distance across the table."
+  }
+]

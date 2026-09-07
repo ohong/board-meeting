@@ -1,0 +1,108 @@
+{
+  "cap_cents": 1500,
+  "currency": "USD",
+  "shots": {
+    "s01-arrival": {
+      "model": "minimax/h3-max/image-to-video",
+      "reserved_cents": 81,
+      "created_at": "2026-09-05T01:45:09.763Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/requests/s01-arrival.json"
+    },
+    "s02-welcome": {
+      "model": "minimax/h3-max/reference-to-video",
+      "reserved_cents": 104,
+      "created_at": "2026-09-05T01:45:11.068Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/requests/s02-welcome.json"
+    },
+    "s03-urgency": {
+      "model": "minimax/h3-max/reference-to-video",
+      "reserved_cents": 122,
+      "created_at": "2026-09-05T01:45:15.010Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/requests/s03-urgency.json"
+    },
+    "s05-interruption": {
+      "model": "minimax/h3-max/reference-to-video",
+      "reserved_cents": 69,
+      "created_at": "2026-09-05T01:45:17.500Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/requests/s05-interruption.json"
+    },
+    "s06-author": {
+      "model": "minimax/h3-max/reference-to-video",
+      "reserved_cents": 87,
+      "created_at": "2026-09-05T01:45:20.087Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/requests/s06-author.json"
+    },
+    "s09-pair-reaction": {
+      "model": "minimax/h3-max/image-to-video",
+      "reserved_cents": 72,
+      "created_at": "2026-09-05T01:45:22.496Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/requests/s09-pair-reaction.json"
+    },
+    "s10-dana-reaction": {
+      "model": "minimax/h3-max/image-to-video",
+      "reserved_cents": 54,
+      "created_at": "2026-09-05T01:45:24.139Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/requests/s10-dana-reaction.json"
+    },
+    "s04-report": {
+      "model": "minimax/h3-max/reference-to-video",
+      "reserved_cents": 69,
+      "created_at": "2026-09-05T01:55:08.149Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/requests/s04-report.json"
+    },
+    "s07-reverse": {
+      "model": "minimax/h3-max/reference-to-video",
+      "reserved_cents": 61,
+      "created_at": "2026-09-05T01:55:10.857Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/requests/s07-reverse.json"
+    },
+    "s08-introduction": {
+      "model": "minimax/h3-max/reference-to-video",
+      "reserved_cents": 78,
+      "created_at": "2026-09-05T01:55:13.962Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/requests/s08-introduction.json"
+    },
+    "s11-closing": {
+      "model": "minimax/h3-max/reference-to-video",
+      "reserved_cents": 149,
+      "created_at": "2026-09-05T01:55:19.250Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/requests/s11-closing.json"
+    },
+    "s05b-interruption": {
+      "model": "minimax/h3-max/reference-to-video",
+      "reserved_cents": 69,
+      "created_at": "2026-09-05T01:55:22.714Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/requests/s05b-interruption.json"
+    },
+    "s12-group-reaction": {
+      "model": "minimax/h3-max/image-to-video",
+      "reserved_cents": 81,
+      "created_at": "2026-09-05T01:55:25.255Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/requests/s12-group-reaction.json"
+    },
+    "s01b-continuous-opening": {
+      "model": "minimax/h3-max/reference-to-video",
+      "reserved_cents": 151,
+      "created_at": "2026-09-05T01:57:08.175Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/requests/s01b-continuous-opening.json"
+    },
+    "s03b-front-question": {
+      "model": "minimax/h3-max/reference-to-video",
+      "reserved_cents": 87,
+      "created_at": "2026-09-05T01:59:02.584Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/requests/s03b-front-question.json"
+    },
+    "s13-report-reaction": {
+      "model": "minimax/h3-max/image-to-video",
+      "reserved_cents": 54,
+      "created_at": "2026-09-05T01:59:05.368Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/requests/s13-report-reaction.json"
+    },
+    "s14-okay": {
+      "model": "minimax/h3-max/reference-to-video",
+      "reserved_cents": 60,
+      "created_at": "2026-09-05T15:12:51.172Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/requests/s14-okay.json"
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s03b-front-question",
+  "config": {
+    "shot_id": "s03b-front-question",
+    "model": "minimax/h3-max/reference-to-video",
+    "duration": 8,
+    "resolution": "768P",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-front.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+    ],
+    "prompt": "Photorealistic black and white cinematic boardroom, exact same static medium frontal camera, seated chairman at left and empty wall space at right as Image 1. Image 2 is Doug Leone's face; preserve the older bald man's face and thin rectangular glasses. Audio 1 guides his mature voice timbre, never repeat its words. Doug stays serious and authoritative, hands largely below the frame, looking toward the executives slightly camera left. One continuous shot. Speak exactly: \"But that is spilt milk under the bridge. So why doesn't somebody tell me what they think is going on here?\" Begin at second 0.5, finish by 7.5, calm and conversational. Natural synchronized speech. Quiet room tone, no music, no captions, no text, no camera movement or cuts."
+  },
+  "config_sha256": "86f9c4198d1cd79f4b0bf46ad04b7e6949a0ede8520a4f3458970cfbf85601fe",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-front.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-front.png",
+      "content_type": "image/png",
+      "bytes": 1706153,
+      "sha256": "52dd2250edf924d8e08cbbea89b5a5bf6622ffebe534d0e5f912d8cdda352f9b",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa9258a/rfHOmaxDe79Ug3abkZjDe_chair-front.png"
+    },
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "content_type": "image/jpeg",
+      "bytes": 510806,
+      "sha256": "c850ce3b0bce23a04ae1855f2e89aa822e46ad1ee821fe005c9eb2cfbf123f9f",
+      "width": 2400,
+      "height": 1920,
+      "url": "https://v3b.fal.media/files/b/0aa9258a/CERyGqEnOtpYMNetNIcm1_doug.jpeg"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "content_type": "audio/mpeg",
+      "bytes": 241415,
+      "sha256": "cfccd4aa6ccb7a868a605052bee07e32823a80ed532564253a397efe0f9bdb18",
+      "duration_seconds": 10,
+      "url": "https://v3b.fal.media/files/b/0aa9258a/H-VLQk-HypMLEYJTMzXxN_doug-leone-reference-10s.mp3"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 6836.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 2740.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 69.480953125,
+    "reserved_cents": 87,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 87,
+  "created_at": "2026-09-05T01:59:02.584Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Photorealistic black and white cinematic boardroom, exact same static medium frontal camera, seated chairman at left and empty wall space at right as Image 1. Image 2 is Doug Leone's face; preserve the older bald man's face and thin rectangular glasses. Audio 1 guides his mature voice timbre, never repeat its words. Doug stays serious and authoritative, hands largely below the frame, looking toward the executives slightly camera left. One continuous shot. Speak exactly: \"But that is spilt milk under the bridge. So why doesn't somebody tell me what they think is going on here?\" Begin at second 0.5, finish by 7.5, calm and conversational. Natural synchronized speech. Quiet room tone, no music, no captions, no text, no camera movement or cuts.",
+    "duration": 8,
+    "resolution": "768P",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa9258a/rfHOmaxDe79Ug3abkZjDe_chair-front.png",
+      "https://v3b.fal.media/files/b/0aa9258a/CERyGqEnOtpYMNetNIcm1_doug.jpeg"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa9258a/H-VLQk-HypMLEYJTMzXxN_doug-leone-reference-10s.mp3"
+    ]
+  },
+  "submit_started_at": "2026-09-05T01:59:05.065Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f4a-72f9-7ca3-9215-9efcc3b6385d",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f4a-72f9-7ca3-9215-9efcc3b6385d",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f4a-72f9-7ca3-9215-9efcc3b6385d/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f4a-72f9-7ca3-9215-9efcc3b6385d/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f4a-72f9-7ca3-9215-9efcc3b6385d",
+  "submitted_at": "2026-09-05T01:59:05.245Z",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa925a2/iDATV21l7nqmD-aL7W1AS_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "iDATV21l7nqmD-aL7W1AS_minimax-h3.mp4",
+        "file_size": 4628890
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is the mature bald man in <Picture 1> and <Picture 2>, wearing thin rectangular glasses, a dark business suit, white collared shirt, and dark tie.\n<Picture 1> is the framing, environment, and lighting reference for the black-and-white boardroom scene.\n<Picture 2> is the facial identity reference for <Subject 1>.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1).\n\nsummary:\n[reference generation + audio reference] A static black-and-white continuous shot of <Subject 1> seated in a boardroom, speaking authoritatively in the vocal timbre of <Audio 1>.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - Preserves facial likeness from <Picture 2> and attire, posture, and position from <Picture 1>.\n<Picture 1> (appears in [Shot 1]): attribute_transfer - Composition, monochrome palette, and interior boardroom background are preserved.\n<Picture 2> (appears in [Shot 1]): attribute_transfer - Facial likeness, glasses, and bald head are applied to <Subject 1>.\n<Audio 1>: reference - Vocal tone and maturity applied to <Subject 1> (S1) without copying source words.\n\ndetailed_description:\nCinematic monochrome aesthetic with soft, balanced boardroom lighting matching <Picture 1>.\n\n[Shot 1] The camera holds a Static Shot at eye level in medium frontal framing. <Subject 1> is seated on the left in a high-backed leather chair behind a dark wooden table, with negative wall space and glassware softly blurred on the right, matching <Picture 1>. His hands remain primarily below the table edge. Looking slightly toward camera-left with a calm, serious demeanor, <Subject 1> (S1) speaks naturally with lip sync between 00:00.500 and 00:07.500 in the vocal timbre of <Audio 1>: <d>[English] But that is spilt milk under the bridge. So why doesn't somebody tell me what they think is going on here?</d> The shot remains unbroken and static with no on-screen text or cuts through 00:08.000.\n\noverall_soundscape:\nSubtle, quiet interior room tone with low-level air conditioning hum.\n\nnon_diegetic_music:\nN/A",
+      "seed": 1611254165,
+      "timings": {
+        "inference": 8.181835955001588
+      }
+    },
+    "requestId": "01a06f4a-72f9-7ca3-9215-9efcc3b6385d"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s03b-front-question.mp4",
+  "output_sha256": "b3782911796cbea4192c4caf9726204f0d34e07836d6a546db2e459eeb2c615d",
+  "output_bytes": 4628890,
+  "generation_outcome": "succeeded",
+  "downloaded_at": "2026-09-05T02:00:13.302Z"
+}

@@ -1,0 +1,54 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'teaser-video/margin-call-shotmatch-v2/runtime/outputs/s01b-continuous-opening.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf58.76.100
+  Duration: 00:00:15.10, start: 0.000000, bitrate: 5884 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Constrained Baseline) (avc1 / 0x31637661), yuv420p(progressive), 1344x768, 5687 kb/s, 24 fps, 24 tbr, 24k tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 192 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:1 -> #0:0 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.102
+  Stream #0:0(und): Audio: pcm_s16le, 32000 Hz, stereo, s16, 1024 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.28.102 pcm_s16le
+      handler_name    : SoundHandler
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_start: 0
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_end: 1.51425 | silence_duration: 1.51425
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_start: 1.531156
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_end: 2.265469 | silence_duration: 0.734313
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_start: 2.449438
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_end: 3.024531 | silence_duration: 0.575094
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_start: 3.195406
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_end: 3.745313 | silence_duration: 0.549906
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_start: 3.921312
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_end: 4.472344 | silence_duration: 0.551031
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_start: 4.666375
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_end: 5.192438 | silence_duration: 0.526062
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_start: 5.438
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_end: 5.908094 | silence_duration: 0.470094
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_start: 5.908125
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_end: 6.119531 | silence_duration: 0.211406
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_start: 6.863437
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_end: 8.224094 | silence_duration: 1.360656
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_start: 8.628781
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_end: 9.166 | silence_duration: 0.537219
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_start: 10.063187
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_end: 10.530812 | silence_duration: 0.467625
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_start: 10.690406
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_end: 10.9105 | silence_duration: 0.220094
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_start: 14.803875
+[Parsed_silencedetect_0 @ 0x76b2800b40] silence_end: 15.104 | silence_duration: 0.300125
+[out#0/null @ 0x76b28003c0] video:0KiB audio:1888KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:15.10 bitrate=N/A speed=1.32e+03x elapsed=0:00:00.01    

@@ -1,0 +1,119 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s14-okay",
+  "config": {
+    "shot_id": "s14-okay",
+    "model": "minimax/h3-max/reference-to-video",
+    "duration": 5,
+    "resolution": "768P",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/report-row.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3"
+    ],
+    "prompt": "Black and white photorealistic cinematic boardroom. Exact fixed camera down row from Image 1. Marc Andreessen is foreground right, facial likeness from Image 2. Audio 1 guides voice timbre only. Marc looks up at chairman offscreen, pauses, then at second one says ONLY one word: 'Okay.' Quietly, submissive acknowledgement, neutral inflection. After that he keeps his lips closed and listens for the rest of the shot. No other words, no music, no cuts, no text, no camera move. Daniel Ek beside him keeps silent. All positions, suits and room remain identical to Image 1."
+  },
+  "config_sha256": "39ff1e929a4879aeb678fb33bc73ad9c2254080458f93fdf0d92e0bcf8a2cfca",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/report-row.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/report-row.png",
+      "content_type": "image/png",
+      "bytes": 1873352,
+      "sha256": "2a699d0f74c9c64cd292f8af3a64dbc320f2ea93e4ceabdf241e77552f470592",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa93825/G4BPqowa5-urlYhOW6fjY_report-row.png"
+    },
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "content_type": "image/jpeg",
+      "bytes": 482690,
+      "sha256": "4e4adfdc325c757624e37d82831a45450e558a25e7ad766c656692c90c9424da",
+      "width": 1920,
+      "height": 2400,
+      "url": "https://v3b.fal.media/files/b/0aa93825/iNJpJJOKAWa4unACFzaFj_marc.jpeg"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3",
+      "content_type": "audio/mpeg",
+      "bytes": 208187,
+      "sha256": "16678ef86e2aeb44897cb57dd7cb8ed4b4e9f58c01e875f59f2498420b2b1b2c",
+      "duration_seconds": 8.6,
+      "url": "https://v3b.fal.media/files/b/0aa9383d/N8ogtJ8DnCuYnBIEC79x3_marc-andreessen-reference-8s6.mp3"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 6724.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 2628.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 45.256953125,
+    "reserved_cents": 60,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 60,
+  "created_at": "2026-09-05T15:12:51.172Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Black and white photorealistic cinematic boardroom. Exact fixed camera down row from Image 1. Marc Andreessen is foreground right, facial likeness from Image 2. Audio 1 guides voice timbre only. Marc looks up at chairman offscreen, pauses, then at second one says ONLY one word: 'Okay.' Quietly, submissive acknowledgement, neutral inflection. After that he keeps his lips closed and listens for the rest of the shot. No other words, no music, no cuts, no text, no camera move. Daniel Ek beside him keeps silent. All positions, suits and room remain identical to Image 1.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa93825/G4BPqowa5-urlYhOW6fjY_report-row.png",
+      "https://v3b.fal.media/files/b/0aa93825/iNJpJJOKAWa4unACFzaFj_marc.jpeg"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa9383d/N8ogtJ8DnCuYnBIEC79x3_marc-andreessen-reference-8s6.mp3"
+    ]
+  },
+  "submit_started_at": "2026-09-05T15:13:00.046Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07221-4dda-7611-a716-5226afa40a0f",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a07221-4dda-7611-a716-5226afa40a0f",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a07221-4dda-7611-a716-5226afa40a0f/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a07221-4dda-7611-a716-5226afa40a0f/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07221-4dda-7611-a716-5226afa40a0f",
+  "submitted_at": "2026-09-05T15:13:00.414Z",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa9383e/9hp2vlohrQaTXKOHV6A_m_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "9hp2vlohrQaTXKOHV6A_m_minimax-h3.mp4",
+        "file_size": 3749103
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is Marc Andreessen seated foreground right in <Picture 1>, with facial features informed by <Picture 2>, wearing a dark suit and tie.\n<Subject 2> is Daniel Ek and the adjacent board members seated in the row from <Picture 1>.\n<Subject 3> is the black-and-white corporate boardroom setting from <Picture 1>.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1).\n\nsummary:\n[keyframe completion + reference generation + audio reference] In a static black-and-white boardroom shot, <Subject 1> raises his eyes from his downward posture and quietly submits a single-word response to an off-screen speaker.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - posture, suit, and position from <Picture 1> combined with facial structure from <Picture 2>.\n<Subject 2> (appears in [Shot 1]): fully_preserved - position, suits, and still demeanor matching <Picture 1>.\n<Subject 3> (appears in [Shot 1]): fully_preserved - boardroom environment, depth of field, and lighting from <Picture 1>.\n<Picture 1>: fully_preserved - serves as the exact framing and keyframe composition.\n<Picture 2>: attribute_transfer - transfers facial likeness details to <Subject 1>.\n<Audio 1>: reference - voice timbre applied to <Subject 1> (S1).\n\ndetailed_description:\nThe scene is rendered in high-contrast, black-and-white cinematic realism with shallow depth of field. \n\n[Shot 1] A Static Shot frames the boardroom row exactly as in <Picture 1>, focusing on <Subject 1> (S1) in the foreground right alongside <Subject 2> in <Subject 3>. Initially looking downward, <Subject 1> slowly lifts his head and directs his gaze toward an off-screen chairman. At 00:01.000, <Subject 1> (S1) delivers a muted, submissive vocal acknowledgement matching the timbre of <Audio 1>: <d>[English] Okay.</d> After speaking, his mouth closes immediately. He remains entirely still, silently listening with a neutral expression through 00:05.000. <Subject 2> remains motionless beside him, maintaining silence and fixed gaze throughout the shot.\n\noverall_soundscape:\nExtremely quiet, heavy boardroom interior ambience with faint low-frequency room tone and the subtle acoustic reflection of speech in a closed space.\n\nnon_diegetic_music:\nN/A",
+      "seed": 1474776466,
+      "timings": {
+        "inference": 4.12859713400394
+      }
+    },
+    "requestId": "01a07221-4dda-7611-a716-5226afa40a0f"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s14-okay.mp4",
+  "output_sha256": "8b3d9f85ecd1047e19a89359528e6c2457a9e00e08390c95a2deff677645caa8",
+  "output_bytes": 3749103,
+  "generation_outcome": "succeeded",
+  "downloaded_at": "2026-09-05T15:16:11.800Z"
+}

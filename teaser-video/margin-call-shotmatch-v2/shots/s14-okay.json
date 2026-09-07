@@ -1,0 +1,14 @@
+{
+  "shot_id": "s14-okay",
+  "model": "minimax/h3-max/reference-to-video",
+  "duration": 5,
+  "resolution": "768P",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/report-row.png",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3"
+  ],
+  "prompt": "Black and white photorealistic cinematic boardroom. Exact fixed camera down row from Image 1. Marc Andreessen is foreground right, facial likeness from Image 2. Audio 1 guides voice timbre only. Marc looks up at chairman offscreen, pauses, then at second one says ONLY one word: 'Okay.' Quietly, submissive acknowledgement, neutral inflection. After that he keeps his lips closed and listens for the rest of the shot. No other words, no music, no cuts, no text, no camera move. Daniel Ek beside him keeps silent. All positions, suits and room remain identical to Image 1."
+}

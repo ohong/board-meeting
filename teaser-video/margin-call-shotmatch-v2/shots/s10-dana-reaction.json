@@ -1,0 +1,8 @@
+{
+  "shot_id": "s10-dana-reaction",
+  "model": "minimax/h3-max/image-to-video",
+  "prompt": "Photoreal black and white film, single locked camera angle precisely preserving the supplied firstframe. Dana White remains seated with his left knuckles against his chin, silently listens, blinks once and shifts his gaze slightly toward the speaker. Keep the camera completely still. Quiet boardroom room tone only. No speech, no music, no cuts, no pan, no zoom, no subtitles, no text. Preserve all facial identities, clothing and spacing.",
+  "image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/dana-close.png",
+  "duration": 5,
+  "resolution": "768P"
+}

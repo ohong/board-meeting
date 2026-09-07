@@ -1,0 +1,38 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'teaser-video/margin-call-shotmatch-v2/runtime/outputs/s05b-interruption.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf58.76.100
+  Duration: 00:00:06.59, start: 0.000000, bitrate: 4837 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Constrained Baseline) (avc1 / 0x31637661), yuv420p(progressive), 1344x768, 4614 kb/s, 24 fps, 24 tbr, 24k tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 206 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:1 -> #0:0 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.102
+  Stream #0:0(und): Audio: pcm_s16le, 32000 Hz, stereo, s16, 1024 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.28.102 pcm_s16le
+      handler_name    : SoundHandler
+[Parsed_silencedetect_0 @ 0x7b61014b40] silence_start: 0
+[Parsed_silencedetect_0 @ 0x7b61014b40] silence_end: 1.002625 | silence_duration: 1.002625
+[Parsed_silencedetect_0 @ 0x7b61014b40] silence_start: 1.459656
+[Parsed_silencedetect_0 @ 0x7b61014b40] silence_end: 2.147813 | silence_duration: 0.688156
+[Parsed_silencedetect_0 @ 0x7b61014b40] silence_start: 3.666531
+[Parsed_silencedetect_0 @ 0x7b61014b40] silence_end: 3.877094 | silence_duration: 0.210563
+[Parsed_silencedetect_0 @ 0x7b61014b40] silence_start: 4.054
+[Parsed_silencedetect_0 @ 0x7b61014b40] silence_end: 4.2865 | silence_duration: 0.2325
+[Parsed_silencedetect_0 @ 0x7b61014b40] silence_start: 4.547531
+[Parsed_silencedetect_0 @ 0x7b61014b40] silence_end: 4.754969 | silence_duration: 0.207437
+[out#0/null @ 0x7b610143c0] video:0KiB audio:824KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:06.59 bitrate=N/A speed=1.33e+03x elapsed=0:00:00.00    

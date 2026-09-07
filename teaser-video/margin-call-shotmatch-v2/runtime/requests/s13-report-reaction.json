@@ -1,0 +1,82 @@
+{
+  "model": "minimax/h3-max/image-to-video",
+  "shot_id": "s13-report-reaction",
+  "config": {
+    "shot_id": "s13-report-reaction",
+    "model": "minimax/h3-max/image-to-video",
+    "duration": 5,
+    "resolution": "768P",
+    "image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/report-row.png",
+    "prompt": "Photorealistic black and white dramatic boardroom. Animate this exact image with the same fixed oblique camera down the seated row. Marc Andreessen in foreground right is listening to a chairman offscreen. His lips stay closed, and he stops looking down and glances up slightly, serious and uncomfortable. Daniel Ek beside him also listens silently. Very restrained eye and eyebrow changes and natural blinks. Heads, suits, chairs and room preserve exact appearance. No talking, no music, no narration, quiet room ambience only. No cuts, text or camera movement."
+  },
+  "config_sha256": "f97a421440bd64b2850be13b0e3f9804857f9ca2c092d50c1e9bd9bb4f73f4f0",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "first_frame",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/report-row.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/report-row.png",
+      "content_type": "image/png",
+      "bytes": 1873352,
+      "sha256": "2a699d0f74c9c64cd292f8af3a64dbc320f2ea93e4ceabdf241e77552f470592",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa9258a/rUIfFOR_skmsL-vOdvtzk_report-row.png"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 0,
+    "included_reference_tokens": 0,
+    "billable_reference_tokens": 0,
+    "reference_cents_per_1000_tokens": 0,
+    "estimated_cents": 40,
+    "reserved_cents": 54,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 54,
+  "created_at": "2026-09-05T01:59:05.368Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Photorealistic black and white dramatic boardroom. Animate this exact image with the same fixed oblique camera down the seated row. Marc Andreessen in foreground right is listening to a chairman offscreen. His lips stay closed, and he stops looking down and glances up slightly, serious and uncomfortable. Daniel Ek beside him also listens silently. Very restrained eye and eyebrow changes and natural blinks. Heads, suits, chairs and room preserve exact appearance. No talking, no music, no narration, quiet room ambience only. No cuts, text or camera movement.",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "image_url": "https://v3b.fal.media/files/b/0aa9258a/rUIfFOR_skmsL-vOdvtzk_report-row.png"
+  },
+  "submit_started_at": "2026-09-05T01:59:06.276Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f4a-77cd-7872-b61a-353e0711ce7d",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f4a-77cd-7872-b61a-353e0711ce7d",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f4a-77cd-7872-b61a-353e0711ce7d/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f4a-77cd-7872-b61a-353e0711ce7d/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f4a-77cd-7872-b61a-353e0711ce7d",
+  "submitted_at": "2026-09-05T01:59:06.481Z",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa9258a/qubvgw3df_HiMHQJDgiQ__minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "qubvgw3df_HiMHQJDgiQ__minimax-h3.mp4",
+        "file_size": 4133167
+      },
+      "expanded_prompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] This is a photorealistic, cinematic black and white live-action shot. The scene opens with <Picture 1>, showing a dramatic boardroom setting from a fixed oblique angle looking down a row of seated executives. In the foreground right, Marc Andreessen (S1), a bald man in a dark suit and light-colored tie, is positioned with his head tilted downward, looking toward the table. To his left, Daniel Ek (S2), a bald man with a beard and black-rimmed glasses in a dark suit and black tie, sits beside him, also looking down. Further left, two other executives are visible in a shallow depth of field, their forms softer. The lighting is high-contrast, with deep shadows and bright highlights on the subjects' foreheads and shoulders, emphasizing a tense atmosphere. The camera remains a Static Shot throughout the entire duration. As the video progresses, (S1) and (S2) listen silently to an off-screen speaker. (S1) slowly shifts his gaze, stopping his downward look to glance up slightly toward the off-screen chairman; his expression remains serious and visibly uncomfortable. (S2) remains still, listening with a focused, neutral gaze. Both men exhibit very restrained movements: natural, slow blinks and subtle, minute twitches of the eyebrows. The lips of both (S1) and (S2) remain completely closed throughout the shot. The textures of the wool suits, the sheen of the ties, and the architectural lines of the room are perfectly preserved from the initial frame.\n\noverall_soundscape: The soundscape consists of a heavy, oppressive room tone characteristic of a large, quiet boardroom. There are faint, nearly imperceptible sounds of fabric shifting as the men breathe and make minute movements in their chairs, emphasizing the silence and tension of the environment.\n\nnon_diegetic_music: N/A",
+      "timings": {
+        "inference": 2.7717957900022157
+      }
+    },
+    "requestId": "01a06f4a-77cd-7872-b61a-353e0711ce7d"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s13-report-reaction.mp4",
+  "output_sha256": "c47d6b295d82d5e9c90a18c41c30f105d821f5e64bd334cacc650fe056009b65",
+  "output_bytes": 4133167,
+  "generation_outcome": "succeeded",
+  "downloaded_at": "2026-09-05T02:00:15.512Z"
+}

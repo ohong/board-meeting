@@ -1,0 +1,14 @@
+{
+  "shot_id": "s03-urgency",
+  "model": "minimax/h3-max/reference-to-video",
+  "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Maintain Image 1's exact camera angle, framing, room, clothing, faces and subject positions for this entire single shot. Natural controlled acting, subtle facial motion and small gestures. No cuts, no camera orbit, no new establishing shot. No music, narration, subtitles, text, logos or dog. Doug Leone is the bald older chairman with thin rectangular glasses. Use Image 2 to preserve his exact facial likeness. Audio 1 is his voice reference for vocal timbre and natural cadence only; do NOT repeat its words. His spoken delivery is calm, authoritative, dry, conversational and brisk enough to finish the scripted line naturally. Doug is seated at right, Brian remains quietly seated and out of focus behind him at left. Doug makes a small controlled hand gesture, with a mild sardonic glance on the mixed metaphor.  Speak exactly this dialogue, with no additions: \"So urgently, in fact, it probably should have been addressed weeks ago. But that is spilt milk under the bridge. So why doesn't somebody tell me what they think is going on here?\"",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-side.png",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+  ],
+  "duration": 12,
+  "resolution": "768P"
+}

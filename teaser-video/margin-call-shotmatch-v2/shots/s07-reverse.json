@@ -1,0 +1,14 @@
+{
+  "shot_id": "s07-reverse",
+  "model": "minimax/h3-max/reference-to-video",
+  "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Image 1 specifies the exact camera angle, framing, room, clothing, faces and subject positions. Maintain this single shot throughout. Natural restrained acting and small gestures. No cuts, camera orbit, music, narration, subtitles, text or logos. Image 2 is Doug Leone, the older bald chairman with thin rectangular glasses; preserve his facial likeness. Audio 1 guides only the speaker's vocal timbre and cadence; never repeat its words. Doug is seated at right, seen beyond a large blurred bald foreground head. He speaks firmly and briskly to the executives to screen left, without smiling. The foreground man is silent. Speak exactly: \"I'd like to speak with the analyst who seems to have stumbled across this mess.\"",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/reverse-wide.png",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+  ],
+  "duration": 5,
+  "resolution": "768P"
+}

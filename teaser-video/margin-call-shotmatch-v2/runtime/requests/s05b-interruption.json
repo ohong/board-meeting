@@ -1,0 +1,131 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s05b-interruption",
+  "config": {
+    "shot_id": "s05b-interruption",
+    "model": "minimax/h3-max/reference-to-video",
+    "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Image 1 specifies the exact camera angle, framing, room, clothing, faces and subject positions. Maintain this single shot throughout. Natural restrained acting and small gestures. No cuts, camera orbit, music, narration, subtitles, text or logos. Image 2 is Doug Leone, the older bald chairman with thin rectangular glasses; preserve his facial likeness. Audio 1 guides only the speaker's vocal timbre and cadence; never repeat its words. Doug leans forward, raises a small hand gesture near his temple as he interrupts the man offscreen, then lowers it. He is serious and mildly impatient. Match the exact view past the blurred foreground head. Speak exactly: \"Marc, it's a little early for all that. Just speak to me in plain English.\"",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-interrupt.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+    ],
+    "duration": 6,
+    "resolution": "768P"
+  },
+  "config_sha256": "2d3b8907bc31ed97c4b90d06f9d219146f7f9bed073a561cb7a9757da16ce573",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-interrupt.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-interrupt.png",
+      "content_type": "image/png",
+      "bytes": 1658710,
+      "sha256": "da8f26b5e8d1dcf598d4fc2b104adf8c4221e0ea1ad93c86e7f46f2c84b987ce",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92574/YS1PV9EPnWG-DR_MhyT0o_chair-interrupt.png"
+    },
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "content_type": "image/jpeg",
+      "bytes": 510806,
+      "sha256": "c850ce3b0bce23a04ae1855f2e89aa822e46ad1ee821fe005c9eb2cfbf123f9f",
+      "width": 2400,
+      "height": 1920,
+      "url": "https://v3b.fal.media/files/b/0aa92574/iPPI1KE44hmYOEbBpK6NC_doug.jpeg"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "content_type": "audio/mpeg",
+      "bytes": 241415,
+      "sha256": "cfccd4aa6ccb7a868a605052bee07e32823a80ed532564253a397efe0f9bdb18",
+      "duration_seconds": 10,
+      "url": "https://v3b.fal.media/files/b/0aa92574/a34h3fZuJk1vF2Ptax_7h_doug-leone-reference-10s.mp3"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 6836.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 2740.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 53.480953125,
+    "reserved_cents": 69,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 69,
+  "created_at": "2026-09-05T01:55:22.714Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Image 1 specifies the exact camera angle, framing, room, clothing, faces and subject positions. Maintain this single shot throughout. Natural restrained acting and small gestures. No cuts, camera orbit, music, narration, subtitles, text or logos. Image 2 is Doug Leone, the older bald chairman with thin rectangular glasses; preserve his facial likeness. Audio 1 guides only the speaker's vocal timbre and cadence; never repeat its words. Doug leans forward, raises a small hand gesture near his temple as he interrupts the man offscreen, then lowers it. He is serious and mildly impatient. Match the exact view past the blurred foreground head. Speak exactly: \"Marc, it's a little early for all that. Just speak to me in plain English.\"",
+    "duration": 6,
+    "resolution": "768P",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa92574/YS1PV9EPnWG-DR_MhyT0o_chair-interrupt.png",
+      "https://v3b.fal.media/files/b/0aa92574/iPPI1KE44hmYOEbBpK6NC_doug.jpeg"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa92574/a34h3fZuJk1vF2Ptax_7h_doug-leone-reference-10s.mp3"
+    ]
+  },
+  "submit_started_at": "2026-09-05T01:55:24.937Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f47-1714-78e3-8ffd-e06e2fddfb3c",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f47-1714-78e3-8ffd-e06e2fddfb3c",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f47-1714-78e3-8ffd-e06e2fddfb3c/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f47-1714-78e3-8ffd-e06e2fddfb3c/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f47-1714-78e3-8ffd-e06e2fddfb3c",
+  "submitted_at": "2026-09-05T01:55:25.167Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f47-1714-78e3-8ffd-e06e2fddfb3c",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f47-1714-78e3-8ffd-e06e2fddfb3c",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f47-1714-78e3-8ffd-e06e2fddfb3c/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f47-1714-78e3-8ffd-e06e2fddfb3c/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 16.881999969482422
+    }
+  },
+  "last_checked_at": "2026-09-05T01:57:15.556Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa92575/fQOXInwwQRq22Qi3YGHD6_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "fQOXInwwQRq22Qi3YGHD6_minimax-h3.mp4",
+        "file_size": 3986345
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is the bald older chairman wearing thin rectangular glasses, dark suit, and tie from <Picture 1>, with facial features guided by <Picture 2>.\n<Subject 2> is the boardroom environment and colleagues from <Picture 1>, including the blurred foreground silhouette and background observer.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1).\n\nsummary:\n[keyframe completion + reference generation + audio reference] A 6-second static black-and-white boardroom sequence based on <Picture 1>, where <Subject 1> incorporates the facial likeness of <Picture 2> and speaks dialogue using the vocal timbre of <Audio 1>.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - Pose and outfit from <Picture 1>, facial likeness preserved from <Picture 2>.\n<Picture 1> (appears in [Shot 1]): fully_preserved - Exact framing, monochromatic lighting, depth of field, and room setting maintained.\n<Picture 2> (appears in [Shot 1]): attribute_transfer - Facial likeness transferred onto <Subject 1>.\n<Audio 1>: reference - Guides vocal timbre and cadence for (S1).\n\ndetailed_description:\nPhotorealistic black-and-white corporate drama aesthetic with natural, subdued lighting and shallow depth of field.\n\n[Shot 1] The camera remains in a Static Shot matching the framing of <Picture 1>, viewing past a blurred foreground head at <Subject 1> (S1). With a serious, mildly impatient expression, (S1) leans forward slightly, raising his right hand in a small gesture near his temple to interrupt an offscreen speaker, then lowers it. Looking directly toward the foreground listener, (S1) delivers dialogue matching the vocal timbre of <Audio 1>: <d>[English] Marc, it's a little early for all that. Just speak to me in plain English.</d>. Subtle natural micro-expressions, blinks, and minor posture shifts occur without camera movement or cuts across the 6 seconds.\n\noverall_soundscape:\nSubtle corporate interior room tone featuring quiet air handling hum and soft fabric rustle as <Subject 1> gestures.\n\nnon-diegetic_music:\nN/A",
+      "seed": 1875000476,
+      "timings": {
+        "inference": 6.186193475004984
+      }
+    },
+    "requestId": "01a06f47-1714-78e3-8ffd-e06e2fddfb3c"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s05b-interruption.mp4",
+  "output_sha256": "4c86712042211449f88f2d1aa04aa57934ba75a215abcc8b63422a761038793d",
+  "output_bytes": 3986345,
+  "downloaded_at": "2026-09-05T01:57:16.583Z"
+}

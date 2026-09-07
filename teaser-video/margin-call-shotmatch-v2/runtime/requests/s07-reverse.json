@@ -1,0 +1,131 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s07-reverse",
+  "config": {
+    "shot_id": "s07-reverse",
+    "model": "minimax/h3-max/reference-to-video",
+    "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Image 1 specifies the exact camera angle, framing, room, clothing, faces and subject positions. Maintain this single shot throughout. Natural restrained acting and small gestures. No cuts, camera orbit, music, narration, subtitles, text or logos. Image 2 is Doug Leone, the older bald chairman with thin rectangular glasses; preserve his facial likeness. Audio 1 guides only the speaker's vocal timbre and cadence; never repeat its words. Doug is seated at right, seen beyond a large blurred bald foreground head. He speaks firmly and briskly to the executives to screen left, without smiling. The foreground man is silent. Speak exactly: \"I'd like to speak with the analyst who seems to have stumbled across this mess.\"",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/reverse-wide.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+    ],
+    "duration": 5,
+    "resolution": "768P"
+  },
+  "config_sha256": "f65dabf8056c069c7151e0bcc8a66bd59013e549c56aa2237aa4734d260e50e7",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/reverse-wide.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/reverse-wide.png",
+      "content_type": "image/png",
+      "bytes": 1592584,
+      "sha256": "daa67d9296ad39cd8af79e6718dc2a7eea1c4ae862a5beae5ca198aba6e3a3ea",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92573/r-VRR5FzWoj7eyDCvBk7A_reverse-wide.png"
+    },
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "content_type": "image/jpeg",
+      "bytes": 510806,
+      "sha256": "c850ce3b0bce23a04ae1855f2e89aa822e46ad1ee821fe005c9eb2cfbf123f9f",
+      "width": 2400,
+      "height": 1920,
+      "url": "https://v3b.fal.media/files/b/0aa92573/G403TGnPaKKMt4tZpcMph_doug.jpeg"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "content_type": "audio/mpeg",
+      "bytes": 241415,
+      "sha256": "cfccd4aa6ccb7a868a605052bee07e32823a80ed532564253a397efe0f9bdb18",
+      "duration_seconds": 10,
+      "url": "https://v3b.fal.media/files/b/0aa92573/_meQZtTU2sbUMRSbJ3iGm_doug-leone-reference-10s.mp3"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 6836.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 2740.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 45.480953125,
+    "reserved_cents": 61,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 61,
+  "created_at": "2026-09-05T01:55:10.857Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Image 1 specifies the exact camera angle, framing, room, clothing, faces and subject positions. Maintain this single shot throughout. Natural restrained acting and small gestures. No cuts, camera orbit, music, narration, subtitles, text or logos. Image 2 is Doug Leone, the older bald chairman with thin rectangular glasses; preserve his facial likeness. Audio 1 guides only the speaker's vocal timbre and cadence; never repeat its words. Doug is seated at right, seen beyond a large blurred bald foreground head. He speaks firmly and briskly to the executives to screen left, without smiling. The foreground man is silent. Speak exactly: \"I'd like to speak with the analyst who seems to have stumbled across this mess.\"",
+    "duration": 5,
+    "resolution": "768P",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa92573/r-VRR5FzWoj7eyDCvBk7A_reverse-wide.png",
+      "https://v3b.fal.media/files/b/0aa92573/G403TGnPaKKMt4tZpcMph_doug.jpeg"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa92573/_meQZtTU2sbUMRSbJ3iGm_doug-leone-reference-10s.mp3"
+    ]
+  },
+  "submit_started_at": "2026-09-05T01:55:13.522Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f46-eab4-7761-8320-7d1776c77903",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-eab4-7761-8320-7d1776c77903",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-eab4-7761-8320-7d1776c77903/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-eab4-7761-8320-7d1776c77903/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f46-eab4-7761-8320-7d1776c77903",
+  "submitted_at": "2026-09-05T01:55:13.751Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f46-eab4-7761-8320-7d1776c77903",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-eab4-7761-8320-7d1776c77903",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-eab4-7761-8320-7d1776c77903/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-eab4-7761-8320-7d1776c77903/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 16.06599998474121
+    }
+  },
+  "last_checked_at": "2026-09-05T01:57:10.974Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa92574/PuPKiaJAUBC_R0ArgB0fe_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "PuPKiaJAUBC_R0ArgB0fe_minimax-h3.mp4",
+        "file_size": 2994179
+      },
+      "expanded_prompt": "subject_definitions:\n<Picture 1> is the visual reference for the boardroom setting, shot composition, lighting, and characters.\n<Picture 2> is the facial likeness reference for the older bald chairman, Doug Leone.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1).\n<Subject 1> is the chairman Doug Leone from <Picture 1> and <Picture 2>, an older bald man with thin rectangular glasses wearing a dark suit and tie.\n<Subject 2> is the conference room environment and surrounding corporate attendees from <Picture 1>.\n\nsummary:\n[keyframe completion + reference generation + audio reference] The target video animates the black-and-white boardroom scene from <Picture 1>, where <Subject 1> (S1) delivers a firm line across the conference table to colleagues in a single static take, matching his appearance from <Picture 2> and vocal cadence from <Audio 1>.\n\nretention_analysis:\n<Picture 1> (appears in [Shot 1]): fully_preserved - Camera framing, lighting, seating positions, and background set are kept intact.\n<Picture 2> (appears in [Shot 1]): attribute_transfer - Facial features and likeness of the chairman are mapped onto <Subject 1>.\n<Audio 1>: reference - Vocal timbre, pitch, and cadence are used to guide the delivery of <Subject 1> (S1).\n<Subject 1> (appears in [Shot 1]): fully_preserved - Maintained seated at the right side of the table with consistent attire and facial characteristics.\n<Subject 2> (appears in [Shot 1]): fully_preserved - Background and foreground participants maintain their positions and postures.\n\ndetailed_description:\nThe scene is rendered in high-contrast, dramatic monochrome film style with soft shadows and sharp depth of field.\n\n[Shot 1] A Static Shot frames the conference room from an over-the-shoulder perspective behind the large, blurred head of a foreground executive. Across the polished dark table sits <Subject 1> (S1), matching the likeness in <Picture 2> and setting in <Picture 1>. He sits upright in his leather armchair with a composed, serious expression, without smiling. Looking toward the seated colleagues at screen left, <Subject 1> speaks firmly and briskly, his jaw and lips moving with precise natural lip-sync guided by <Audio 1>: <d>[English] I'd like to speak with the analyst who seems to have stumbled across this mess.</d> The foreground executive remains entirely motionless and silent, while background colleagues maintain quiet, restrained postures throughout the 5-second take.\n\noverall_soundscape:\nSubtle indoor room tone with a faint low-frequency HVAC hum and clear, direct boardroom vocal acoustics.\n\nnon_diegetic_music:\nN/A",
+      "seed": 1123066714,
+      "timings": {
+        "inference": 4.382730518000244
+      }
+    },
+    "requestId": "01a06f46-eab4-7761-8320-7d1776c77903"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s07-reverse.mp4",
+  "output_sha256": "a2fefd3ed3dc04f541f9ea4d142cfbb5f53726731189dd5c8f7b2b57316ece8f",
+  "output_bytes": 2994179,
+  "downloaded_at": "2026-09-05T01:57:12.007Z"
+}

@@ -1,0 +1,8 @@
+{
+  "shot_id": "s01-arrival",
+  "model": "minimax/h3-max/image-to-video",
+  "image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/entrance-16x9.png",
+  "duration": 8,
+  "resolution": "768P",
+  "prompt": "Black and white cinematic boardroom scene, start precisely at suppliedframe. Doug Leone is the older bald man with thin glasses centered in the black suit and black tie. He steps forward along the boardroom table toward screen right as the camera smoothly tracks him in a medium shot. Other executives in foreground finish sitting and briefly obscure the lower frame as he passes behind them. At five seconds Doug calmly says exactly: 'Please sit down.' He makes a low, small downward hand gesture. End on his three-quarter profile facing right, still standing. Preserve identity and formal outfit. Real room tone, footsteps and soft chair noises, clear dry native dialogue, no music, no narration. One continuous shot, no cuts, no zoom-out to whole table, no dog, no text."
+}

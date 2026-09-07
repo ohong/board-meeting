@@ -1,0 +1,131 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s06-author",
+  "config": {
+    "shot_id": "s06-author",
+    "model": "minimax/h3-max/reference-to-video",
+    "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Maintain Image 1's exact camera angle, framing, room, clothing, faces and subject positions for this entire single shot. Natural controlled acting, subtle facial motion and small gestures. No cuts, no camera orbit, no new establishing shot. No music, narration, subtitles, text, logos or dog. Doug Leone is the bald older chairman with thin rectangular glasses. Use Image 2 to preserve his exact facial likeness. Audio 1 is his voice reference for vocal timbre and natural cadence only; do NOT repeat its words. His spoken delivery is calm, authoritative, dry, conversational and brisk enough to finish the scripted line naturally. Doug lifts a thin printed report from below frame and holds it upright in his right hand at lower screen left. He glances at the report then turns toward the person offscreen left, gesturing with his free hand. Brian watches silently in the background.  Speak exactly this dialogue, with no additions: \"In fact, I'd like to speak to the guy who put this together. Mr. Altman, is it? Does he speak English?\"",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-side.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+    ],
+    "duration": 8,
+    "resolution": "768P"
+  },
+  "config_sha256": "fc8e9b006917767f6097ded1e7e7f74f107a68b4f676895e1f9ba5b355eace6b",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-side.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-side.png",
+      "content_type": "image/png",
+      "bytes": 1676496,
+      "sha256": "c16428c10606376ff780d89765f854ba5170b5a6b61412f9580a42561178b5e4",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92538/fAw949W9OpNC-VbTzgMBT_chair-side.png"
+    },
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "content_type": "image/jpeg",
+      "bytes": 510806,
+      "sha256": "c850ce3b0bce23a04ae1855f2e89aa822e46ad1ee821fe005c9eb2cfbf123f9f",
+      "width": 2400,
+      "height": 1920,
+      "url": "https://v3b.fal.media/files/b/0aa92538/zMARZGeI_5ft_DoYkOA3g_doug.jpeg"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "content_type": "audio/mpeg",
+      "bytes": 241415,
+      "sha256": "cfccd4aa6ccb7a868a605052bee07e32823a80ed532564253a397efe0f9bdb18",
+      "duration_seconds": 10,
+      "url": "https://v3b.fal.media/files/b/0aa92538/yVxtg4Kb17u-ZDbPnRqD0_doug-leone-reference-10s.mp3"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 6836.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 2740.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 69.480953125,
+    "reserved_cents": 87,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 87,
+  "created_at": "2026-09-05T01:45:20.087Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Maintain Image 1's exact camera angle, framing, room, clothing, faces and subject positions for this entire single shot. Natural controlled acting, subtle facial motion and small gestures. No cuts, no camera orbit, no new establishing shot. No music, narration, subtitles, text, logos or dog. Doug Leone is the bald older chairman with thin rectangular glasses. Use Image 2 to preserve his exact facial likeness. Audio 1 is his voice reference for vocal timbre and natural cadence only; do NOT repeat its words. His spoken delivery is calm, authoritative, dry, conversational and brisk enough to finish the scripted line naturally. Doug lifts a thin printed report from below frame and holds it upright in his right hand at lower screen left. He glances at the report then turns toward the person offscreen left, gesturing with his free hand. Brian watches silently in the background.  Speak exactly this dialogue, with no additions: \"In fact, I'd like to speak to the guy who put this together. Mr. Altman, is it? Does he speak English?\"",
+    "duration": 8,
+    "resolution": "768P",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa92538/fAw949W9OpNC-VbTzgMBT_chair-side.png",
+      "https://v3b.fal.media/files/b/0aa92538/zMARZGeI_5ft_DoYkOA3g_doug.jpeg"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa92538/yVxtg4Kb17u-ZDbPnRqD0_doug-leone-reference-10s.mp3"
+    ]
+  },
+  "submit_started_at": "2026-09-05T01:45:22.242Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f3d-e4d2-7331-bc3a-77b20fbf1a00",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-e4d2-7331-bc3a-77b20fbf1a00",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-e4d2-7331-bc3a-77b20fbf1a00/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-e4d2-7331-bc3a-77b20fbf1a00/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f3d-e4d2-7331-bc3a-77b20fbf1a00",
+  "submitted_at": "2026-09-05T01:45:22.421Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f3d-e4d2-7331-bc3a-77b20fbf1a00",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-e4d2-7331-bc3a-77b20fbf1a00",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-e4d2-7331-bc3a-77b20fbf1a00/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f3d-e4d2-7331-bc3a-77b20fbf1a00/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 26.376999855041504
+    }
+  },
+  "last_checked_at": "2026-09-05T01:49:53.709Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa92539/PW5f5fImctprnB70vkB7F_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "PW5f5fImctprnB70vkB7F_minimax-h3.mp4",
+        "file_size": 5156081
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is the bald older chairman in thin rectangular glasses and dark suit from <Picture 1>, with facial likeness preserved from <Picture 2>.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1).\n<Subject 2> is the younger bald man in glasses, dress shirt, and tie seated in the soft-focus background of <Picture 1>.\n<Subject 3> is the black-and-white boardroom environment from <Picture 1>.\n\nsummary:\n[reference generation + audio reference] The target video presents an 8-second continuous black-and-white medium close-up in <Subject 3>, where <Subject 1> lifts a printed document and delivers dry, authoritative dialogue toward an offscreen individual while <Subject 2> watches silently in the background.\n\nretention_analysis:\n<Picture 1> (appears in [Shot 1]): fully_preserved - Camera framing, two-subject composition, monochrome tone, and lighting.\n<Picture 2>: attribute_transfer - Facial likeness, facial structure, and aging features transferred onto <Subject 1>.\n<Subject 1> (appears in [Shot 1]): fully_preserved - Foreground position, attire, glasses, and performance.\n<Subject 2> (appears in [Shot 1]): fully_preserved - Background placement, shallow depth of field blur, and quiet observer role.\n<Audio 1>: reference - Vocal timbre and conversational cadence applied to <Subject 1> (S1).\n\ndetailed_description:\nPhotorealistic black-and-white cinematic boardroom scene with controlled lighting and shallow depth of field.\n\n[Shot 1] A continuous, locked-off Static Shot precisely reproduces the composition of <Picture 1>. On screen right, <Subject 1> (S1), bearing the facial likeness of <Picture 2>, sits in sharp focus wearing his dark business suit and rectangular spectacles. In the soft-focus background at screen left, <Subject 2> remains motionless and observant. <Subject 1> (S1) raises a thin paper report from beneath the frame, holding it upright at lower screen left. He casts a brief, critical glance down at the document, then turns his gaze toward someone seated offscreen left, accompanying his speech with controlled, subtle hand gestures. Using the dry, calm, authoritative voice timbre of <Audio 1>, <Subject 1> (S1) speaks directly: <d>[English] In fact, I'd like to speak to the guy who put this together. Mr. Altman, is it? Does he speak English?</d> The camera stays firmly static with no cuts or perspective changes throughout the full duration.\n\noverall_soundscape:\nSubtle indoor room tone and faint ambient corporate air resonance, accompanied by the gentle, dry rustle of paper moving into frame.\n\nnon_diegetic_music:\nN/A",
+      "seed": 408660262,
+      "timings": {
+        "inference": 8.223416644999816
+      }
+    },
+    "requestId": "01a06f3d-e4d2-7331-bc3a-77b20fbf1a00"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s06-author.mp4",
+  "output_sha256": "fbea61bd3fbb21c3652540a8f5a0093f80e1dc12289dfca1b6e348940df92a17",
+  "output_bytes": 5156081,
+  "downloaded_at": "2026-09-05T01:54:39.878Z"
+}

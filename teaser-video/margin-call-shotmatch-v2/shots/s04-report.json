@@ -1,0 +1,14 @@
+{
+  "shot_id": "s04-report",
+  "model": "minimax/h3-max/reference-to-video",
+  "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Image 1 specifies the exact camera angle, framing, room, clothing, faces and subject positions. Maintain this single shot throughout. Natural restrained acting and small gestures. No cuts, camera orbit, music, narration, subtitles, text or logos. Image 2 is Marc Andreessen, the large bald executive without glasses; preserve his facial likeness. Audio 1 guides only the speaker's vocal timbre and cadence; never repeat its words. Marc is nearest camera at right. He looks down at the report and speaks earnestly to the chairman offscreen, then stops mid-sentence at the end. Daniel Ek, next to him, listens. Speak exactly: \"Mr. Leone, as I mentioned earlier, if you compare the figure at the top of page—\"",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/report-row.png",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3"
+  ],
+  "duration": 6,
+  "resolution": "768P"
+}

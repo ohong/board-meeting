@@ -1,0 +1,131 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "s08-introduction",
+  "config": {
+    "shot_id": "s08-introduction",
+    "model": "minimax/h3-max/reference-to-video",
+    "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Image 1 specifies the exact camera angle, framing, room, clothing, faces and subject positions. Maintain this single shot throughout. Natural restrained acting and small gestures. No cuts, camera orbit, music, narration, subtitles, text or logos. Image 2 is Marc Andreessen, the large bald executive without glasses; preserve his facial likeness. Audio 1 guides only the speaker's vocal timbre and cadence; never repeat its words. Marc is at right. He first says Sir with an uncertain questioning inflection, pauses for one second, then says Certainly and makes a small open-hand indication toward the analyst offscreen left. Daniel at left stays silent. Finish the words by second six. Speak exactly: \"Sir? Certainly. That would be Sam Altman right here.\"",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/pair-later-wide.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3"
+    ],
+    "duration": 7,
+    "resolution": "768P"
+  },
+  "config_sha256": "0a1b7321e159b58e921ebe4011284540efb05d31b2af1f22b6cbdf20dc69985a",
+  "assets": [
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/pair-later-wide.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/pair-later-wide.png",
+      "content_type": "image/png",
+      "bytes": 1717802,
+      "sha256": "a21fddaabb39aa724f8dfadfe53898cb3f4aaa853fd02a13d52ab236f573d0d2",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92573/koI3UB_WZW8tkA555S41O_pair-later-wide.png"
+    },
+    {
+      "kind": "image",
+      "role": "reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "content_type": "image/jpeg",
+      "bytes": 482690,
+      "sha256": "4e4adfdc325c757624e37d82831a45450e558a25e7ad766c656692c90c9424da",
+      "width": 1920,
+      "height": 2400,
+      "url": "https://v3b.fal.media/files/b/0aa92573/8_BG7jZKQrP2WZ8VWokTv_marc.jpeg"
+    },
+    {
+      "kind": "audio",
+      "role": "voice_reference",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3",
+      "content_type": "audio/mpeg",
+      "bytes": 208187,
+      "sha256": "16678ef86e2aeb44897cb57dd7cb8ed4b4e9f58c01e875f59f2498420b2b1b2c",
+      "duration_seconds": 8.6,
+      "url": "https://v3b.fal.media/files/b/0aa92573/zpFfEc3gq4OF02FmzTKWb_marc-andreessen-reference-8s6.mp3"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 6724.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 2628.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "estimated_cents": 61.256953125,
+    "reserved_cents": 78,
+    "buffer": "10% plus $0.10"
+  },
+  "reserved_cents": 78,
+  "created_at": "2026-09-05T01:55:13.962Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Photorealistic black-and-white dramatic boardroom scene with synchronized audible English dialogue and quiet room tone. Image 1 specifies the exact camera angle, framing, room, clothing, faces and subject positions. Maintain this single shot throughout. Natural restrained acting and small gestures. No cuts, camera orbit, music, narration, subtitles, text or logos. Image 2 is Marc Andreessen, the large bald executive without glasses; preserve his facial likeness. Audio 1 guides only the speaker's vocal timbre and cadence; never repeat its words. Marc is at right. He first says Sir with an uncertain questioning inflection, pauses for one second, then says Certainly and makes a small open-hand indication toward the analyst offscreen left. Daniel at left stays silent. Finish the words by second six. Speak exactly: \"Sir? Certainly. That would be Sam Altman right here.\"",
+    "duration": 7,
+    "resolution": "768P",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "aspect_ratio": "16:9",
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa92573/koI3UB_WZW8tkA555S41O_pair-later-wide.png",
+      "https://v3b.fal.media/files/b/0aa92573/8_BG7jZKQrP2WZ8VWokTv_marc.jpeg"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa92573/zpFfEc3gq4OF02FmzTKWb_marc-andreessen-reference-8s6.mp3"
+    ]
+  },
+  "submit_started_at": "2026-09-05T01:55:18.941Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f46-ffa9-7403-9189-760d2c1a341a",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-ffa9-7403-9189-760d2c1a341a",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-ffa9-7403-9189-760d2c1a341a/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-ffa9-7403-9189-760d2c1a341a/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 1
+  },
+  "request_id": "01a06f46-ffa9-7403-9189-760d2c1a341a",
+  "submitted_at": "2026-09-05T01:55:19.119Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f46-ffa9-7403-9189-760d2c1a341a",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-ffa9-7403-9189-760d2c1a341a",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-ffa9-7403-9189-760d2c1a341a/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f46-ffa9-7403-9189-760d2c1a341a/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 19.384000062942505
+    }
+  },
+  "last_checked_at": "2026-09-05T01:57:12.296Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa9258b/7VSma0CIA8XKxqN2atj21_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "7VSma0CIA8XKxqN2atj21_minimax-h3.mp4",
+        "file_size": 5386027
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is the executive on the right in <Picture 1>, retaining the facial features of Marc Andreessen from <Picture 2>, wearing a dark suit and light tie.\n<Subject 2> is the executive on the left in <Picture 1>, bald with glasses and a beard, wearing a dark suit and dark tie.\n<Subject 3> is the black-and-white corporate boardroom setting in <Picture 1>, with a dark wooden table, leather armchairs, and minimalist wall art.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1).\n\nsummary:\n[keyframe completion + reference generation + audio reference] A photorealistic black-and-white medium shot in <Subject 3> shows <Subject 1> delivering dialogue with vocal characteristics from <Audio 1> and gesturing offscreen, while <Subject 2> sits quietly beside him.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - Pose, attire, and placement from <Picture 1> with facial likeness from <Picture 2>.\n<Subject 2> (appears in [Shot 1]): fully_preserved - Appearance, clothing, and seated position from <Picture 1>.\n<Subject 3> (appears in [Shot 1]): fully_preserved - Conference room architecture, table accessories, and lighting from <Picture 1>.\n<Picture 1> (appears in [Shot 1]): fully_preserved - Precise camera framing, monochrome palette, and character arrangement.\n<Picture 2> (appears in [Shot 1]): attribute_transfer - Facial structure transferred onto <Subject 1>.\n<Audio 1>: reference - Vocal tone and pacing applied to <Subject 1> (S1).\n\ndetailed_description:\nPhotorealistic black-and-white dramatic tone with high dynamic range and subtle ambient room light.\n\n[Shot 1] The camera holds a Static Shot duplicating the composition of <Picture 1>. Seated at the table in <Subject 3>, <Subject 1> (S1) adopts an inquisitive expression and delivers dialogue matching the timbre of <Audio 1>: <d>[English] Sir?</d>. He holds still for a one-second pause, then nods slightly, continuing: <d>[English] Certainly.</d>. He extends his right hand outward in a restrained open-palm gesture directed toward the left, finishing his line before the six-second mark: <d>[English] That would be Sam Altman right here.</d>. Seated to his right, <Subject 2> remains motionless and silent throughout the sequence. The scene holds until the seven-second mark without cuts or camera movement.\n\noverall_soundscape:\nQuiet, balanced boardroom ambience featuring minimal air handling hum and soft room reverberation.\n\nnon_diegetic_music:\nN/A",
+      "seed": 1256578168,
+      "timings": {
+        "inference": 6.944820012999116
+      }
+    },
+    "requestId": "01a06f46-ffa9-7403-9189-760d2c1a341a"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/runtime/outputs/s08-introduction.mp4",
+  "output_sha256": "48f096753a2dbaa91ba1f633d14e3ab5947e373812b423bb225cbb02e033e27a",
+  "output_bytes": 5386027,
+  "downloaded_at": "2026-09-05T01:57:13.808Z"
+}

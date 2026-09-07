@@ -1,0 +1,8 @@
+{
+  "shot_id": "s09-pair-reaction",
+  "model": "minimax/h3-max/image-to-video",
+  "prompt": "Photoreal black and white film, single locked camera angle precisely preserving the supplied firstframe. Daniel Ek at left and Marc Andreessen at right look down at a report, then look up toward the offscreen chairman at screen left. Both remain silent with closed mouths, reserved slightly tense expressions and subtle blinks. Quiet boardroom room tone only. No speech, no music, no cuts, no pan, no zoom, no subtitles, no text. Preserve all facial identities, clothing and spacing.",
+  "image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/pair-close.png",
+  "duration": 7,
+  "resolution": "768P"
+}

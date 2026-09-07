@@ -1,0 +1,15 @@
+{
+  "shot_id": "s01b-continuous-opening",
+  "model": "minimax/h3-max/reference-to-video",
+  "duration": 15,
+  "resolution": "768P",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/entrance-16x9.png",
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-shotmatch-v2/frames/chair-standing-16x9.png",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+  ],
+  "prompt": "A single continuous 15-second tracking shot in a photorealistic black-and-white dramatic boardroom. Image 1 is the OPENING composition, Image 2 is the ENDING camera framing and location, and Image 3 is Doug Leone's exact facial identity. Audio 1 supplies only Doug's mature authoritative vocal timbre, not its words. At 0-3 seconds Doug, the older bald man with thin rectangular glasses in the center background, enters while the suited executives in the foreground sit in chairs. At 3-8 seconds the camera tracks smoothly right and closer as Doug walks right behind the seated executives. Foreground heads briefly pass across the lens. At 8 seconds he stops at the head of the table, remains STANDING, and turns to face the executives slightly screen left. From 8-15 seconds hold the chest-up framing from Image 2, with his WHOLE head and shoulders visible against the plain office wall. He stays standing throughout; do not sit down. Match the continuous cinematic blocking and camera path, no hard cuts. Serious composed expression, understated gestures. Doug says at second 5: 'Please sit down.' At second 8.5 he begins 'Welcome everyone. I must apologize for dragging you all here at such an uncommon hour.' Finish by 14.7 seconds in a brisk natural conversational cadence. No further dialogue. Synchronized speech, faint chair and fabric sounds, quiet room ambience, no music. Preserve Doug's glasses and face and the surrounding people. No text, subtitles, logos, or new characters."
+}

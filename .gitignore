@@ -19,6 +19,7 @@ node_modules/
 
 # production
 /build
+/.output/
 
 # generated teaser assets
 /teaser-video/headshots/

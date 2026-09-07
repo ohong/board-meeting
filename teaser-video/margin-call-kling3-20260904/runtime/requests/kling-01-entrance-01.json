@@ -1,0 +1,96 @@
+{
+  "project_id": "margin-call-kling3-20260904",
+  "model": "fal-ai/kling-video/v3/pro/image-to-video",
+  "shot_id": "kling-01-entrance-01",
+  "config": {
+    "shot_id": "kling-01-entrance-01",
+    "start_image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/01-glass-doors.png",
+    "duration": 3,
+    "generate_audio": false,
+    "elements": [],
+    "cfg_scale": 0.6,
+    "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+    "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. The glass doors open a little further as the SIX executives from the start image walk two measured steps into the boardroom. The bald man in the foreground carries the report, the younger dark-haired man follows; the remaining four follow behind. Expressions turn serious. The camera makes a slow short backward dolly alongside the table, keeping all existing faces and glass reflections physically consistent. The head chair stays empty. Silent purposeful arrival, normal speed, no dialogue."
+  },
+  "config_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/configs/kling-01-entrance-01.json",
+  "config_file_sha256": "dd6e7337db022abcbce227350eedeeb387d2cb7077c5cf7b1089bad356eb7878",
+  "config_sha256": "1031c6d9810e5558cdc66158fadae25468f1f5d5bf8d448f38aad12d6f66090d",
+  "assets": [
+    {
+      "slot": "start_image_url",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/01-glass-doors.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/01-glass-doors.png",
+      "sha256": "c117ea3eda1e6db0ddb5d8b3cc8fdd5e3d017422a695fa557f5edfa683cd0fe3",
+      "bytes": 1926475,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": 1.7768331562167907,
+      "url": "https://v3b.fal.media/files/b/0aa9256c/n7os9ki9lZK8P2c5NuUYK_01-glass-doors.png"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 11.2,
+    "estimated_cents": 33.599999999999994,
+    "reserved_cents": 47,
+    "buffer": "10% plus $0.10",
+    "source": "https://fal.ai/learn/tools/how-to-use-kling-3-0-pro",
+    "pricing_basis": "base rate"
+  },
+  "reserved_cents": 47,
+  "created_at": "2026-09-05T01:54:08.884Z",
+  "state": "downloaded",
+  "input": {
+    "start_image_url": "https://v3b.fal.media/files/b/0aa9256c/n7os9ki9lZK8P2c5NuUYK_01-glass-doors.png",
+    "duration": "3",
+    "generate_audio": false,
+    "shot_type": "customize",
+    "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. The glass doors open a little further as the SIX executives from the start image walk two measured steps into the boardroom. The bald man in the foreground carries the report, the younger dark-haired man follows; the remaining four follow behind. Expressions turn serious. The camera makes a slow short backward dolly alongside the table, keeping all existing faces and glass reflections physically consistent. The head chair stays empty. Silent purposeful arrival, normal speed, no dialogue.",
+    "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+    "cfg_scale": 0.6
+  },
+  "input_sha256": "2d45f5e8489e94d697168a1baf0cfd076aca3daa6525b0e66136be8461fc53db",
+  "submit_started_at": "2026-09-05T01:54:10.618Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f45-f4f1-79a0-8864-ae7649269399",
+    "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f45-f4f1-79a0-8864-ae7649269399",
+    "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f45-f4f1-79a0-8864-ae7649269399/status",
+    "cancel_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f45-f4f1-79a0-8864-ae7649269399/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 1
+  },
+  "request_id": "01a06f45-f4f1-79a0-8864-ae7649269399",
+  "submitted_at": "2026-09-05T01:54:10.841Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f45-f4f1-79a0-8864-ae7649269399",
+    "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f45-f4f1-79a0-8864-ae7649269399",
+    "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f45-f4f1-79a0-8864-ae7649269399/status",
+    "cancel_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f45-f4f1-79a0-8864-ae7649269399/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 198.76900005340576
+    }
+  },
+  "last_checked_at": "2026-09-05T01:59:44.696Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa92581/gAZf7wcfT_7n-tJyHfUcL_output.mp4",
+        "content_type": "video/mp4",
+        "file_name": "output.mp4",
+        "file_size": 5818286
+      }
+    },
+    "requestId": "01a06f45-f4f1-79a0-8864-ae7649269399"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-01-entrance-01.mp4",
+  "output_sha256": "cc2cceabb148a92b0a2a0b5915b43f8bfd383a2b5a9122ddd5e312673d9c4974",
+  "output_bytes": 5818286,
+  "downloaded_at": "2026-09-05T01:59:58.661Z"
+}

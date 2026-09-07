@@ -1,0 +1,122 @@
+{
+  "project_id": "margin-call-kling3-20260904",
+  "model": "fal-ai/kling-video/v3/pro/image-to-video",
+  "shot_id": "kling-05-report-01",
+  "config": {
+    "shot_id": "kling-05-report-01",
+    "start_image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/05-the-report.png",
+    "duration": 6,
+    "generate_audio": true,
+    "elements": [
+      {
+        "video_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/voice-reference/marc-andreessen-h3-report-element-5s.mp4",
+        "voice_id": "925030049777057837"
+      }
+    ],
+    "cfg_scale": 0.6,
+    "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+    "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. @Element1 is Marc, the bald executive in charcoal suit, blue shirt and blue tie. The foreground shoulder is only the seated chair's shoulder. Marc starts while looking down at the printout, then lifts his eyes toward Doug OFFSCREEN LEFT. In his bound voice he says EXACTLY: \"Well, Mr. Leone, if you look here at the top page of this printout...\" Begin at 0.2 seconds and finish the word printout by 5.4 seconds. He lightly points once to the top page. The sentence trails because the chair is about to interrupt, but there is no other voice within this shot. Keep the film's restrained tension. Camera remains fixed. Clean close dialogue with accurate synchronized mouth movement and faint air-conditioning room tone; no music, no subtitles, no added words or other voices."
+  },
+  "config_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/configs/kling-05-report-01.json",
+  "config_file_sha256": "0e2cbbf59304a097a523c059cd793d2db80e26365563f4674b1432ff18d0e16e",
+  "config_sha256": "c66aa97571bc3494cef5d9798f34cd8c6f7583dc3d22c48eedc63703fadfe7eb",
+  "assets": [
+    {
+      "slot": "start_image_url",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/05-the-report.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/05-the-report.png",
+      "sha256": "04cb31962a6d1d53ac5eb1a7a3816b7bf485421f8e952f0beb65fced9e3202ed",
+      "bytes": 1851809,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": 1.7768331562167907,
+      "url": "https://v3b.fal.media/files/b/0aa93849/val-X5iI8hOm6GlpoSltm_05-the-report.png"
+    },
+    {
+      "slot": "elements.0.video_url",
+      "kind": "video",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/voice-reference/marc-andreessen-h3-report-element-5s.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/voice-reference/marc-andreessen-h3-report-element-5s.mp4",
+      "sha256": "a3d291c075398fb6f08ce66a9e3c9920b1ad140d93218277cf567d795ff1962f",
+      "bytes": 1557719,
+      "content_type": "video/mp4",
+      "width": 1344,
+      "height": 768,
+      "aspect_ratio": 1.75,
+      "duration_seconds": 5,
+      "fps": 24,
+      "url": "https://v3b.fal.media/files/b/0aa93832/hkYJfTDzOXE0JvckljYcs_marc-andreessen-h3-report-element-5s.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 39.2,
+    "estimated_cents": 235.20000000000002,
+    "reserved_cents": 269,
+    "buffer": "10% plus $0.10",
+    "source": "https://fal.ai/learn/tools/how-to-use-kling-3-0-pro",
+    "pricing_basis": "conservative element voice plus audio bound"
+  },
+  "reserved_cents": 269,
+  "created_at": "2026-09-05T15:14:58.773Z",
+  "state": "downloaded",
+  "input": {
+    "start_image_url": "https://v3b.fal.media/files/b/0aa93849/val-X5iI8hOm6GlpoSltm_05-the-report.png",
+    "duration": "6",
+    "generate_audio": true,
+    "shot_type": "customize",
+    "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. @Element1 is Marc, the bald executive in charcoal suit, blue shirt and blue tie. The foreground shoulder is only the seated chair's shoulder. Marc starts while looking down at the printout, then lifts his eyes toward Doug OFFSCREEN LEFT. In his bound voice he says EXACTLY: \"Well, Mr. Leone, if you look here at the top page of this printout...\" Begin at 0.2 seconds and finish the word printout by 5.4 seconds. He lightly points once to the top page. The sentence trails because the chair is about to interrupt, but there is no other voice within this shot. Keep the film's restrained tension. Camera remains fixed. Clean close dialogue with accurate synchronized mouth movement and faint air-conditioning room tone; no music, no subtitles, no added words or other voices.",
+    "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+    "cfg_scale": 0.6,
+    "elements": [
+      {
+        "video_url": "https://v3b.fal.media/files/b/0aa93832/hkYJfTDzOXE0JvckljYcs_marc-andreessen-h3-report-element-5s.mp4",
+        "voice_id": "925030049777057837"
+      }
+    ]
+  },
+  "input_sha256": "6e1a9ca9ecac4e50882832a7dec23a0d4df153662e72b03e5f81e7d99305d990",
+  "submit_started_at": "2026-09-05T15:15:02.475Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07223-2b6d-7cd1-87df-1d23248c5893",
+    "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-2b6d-7cd1-87df-1d23248c5893",
+    "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-2b6d-7cd1-87df-1d23248c5893/status",
+    "cancel_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-2b6d-7cd1-87df-1d23248c5893/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07223-2b6d-7cd1-87df-1d23248c5893",
+  "submitted_at": "2026-09-05T15:15:02.734Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a07223-2b6d-7cd1-87df-1d23248c5893",
+    "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-2b6d-7cd1-87df-1d23248c5893",
+    "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-2b6d-7cd1-87df-1d23248c5893/status",
+    "cancel_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-2b6d-7cd1-87df-1d23248c5893/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 349.7300000190735
+    }
+  },
+  "last_checked_at": "2026-09-05T15:27:12.330Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa9386c/XT6g5W2hIuqeB2pZzoN4u_output.mp4",
+        "content_type": "video/mp4",
+        "file_name": "output.mp4",
+        "file_size": 4909628
+      }
+    },
+    "requestId": "01a07223-2b6d-7cd1-87df-1d23248c5893"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-05-report-01.mp4",
+  "output_sha256": "cd2573648f57516bdbed78f5e5b392aba541ca088757e9cb1350f3239e84882f",
+  "output_bytes": 4909628,
+  "downloaded_at": "2026-09-05T15:27:47.324Z"
+}

@@ -1,0 +1,81 @@
+{
+  "title": "Please Sit Down — a fictional AI homage to Margin Call (2011)",
+  "fps": 24,
+  "notes": "Eleven Kling shots, twelve timeline segments. Listener cutaway carries uninterrupted welcome audio. Trimmed only silent handles; no speech time stretching.",
+  "clips": [
+    {
+      "path": "runtime/outputs/kling-01-entrance-01.mp4",
+      "in": 0,
+      "out": 3,
+      "gain_db": 0
+    },
+    {
+      "path": "runtime/outputs/kling-02-chair-01.mp4",
+      "in": 0,
+      "out": 5,
+      "gain_db": 7.7
+    },
+    {
+      "path": "runtime/outputs/kling-03-welcome-01.mp4",
+      "in": 0,
+      "out": 3.25,
+      "gain_db": 2.3
+    },
+    {
+      "path": "runtime/outputs/kling-04-listeners-02.mp4",
+      "in": 0,
+      "out": 3,
+      "gain_db": 2.3,
+      "audio_path": "runtime/outputs/kling-03-welcome-01.mp4",
+      "audio_in": 3.25
+    },
+    {
+      "path": "runtime/outputs/kling-03-welcome-01.mp4",
+      "in": 6.25,
+      "out": 13,
+      "gain_db": 2.3
+    },
+    {
+      "path": "runtime/outputs/kling-05-report-01.mp4",
+      "in": 2,
+      "out": 6.041666666666667,
+      "gain_db": 3.74
+    },
+    {
+      "path": "runtime/outputs/kling-06-english-01.mp4",
+      "in": 0.4166666666666667,
+      "out": 9.875,
+      "gain_db": 5.27
+    },
+    {
+      "path": "runtime/outputs/kling-07-introduce-01.mp4",
+      "in": 0,
+      "out": 2.75,
+      "gain_db": 2.58
+    },
+    {
+      "path": "runtime/outputs/kling-08-sir-01.mp4",
+      "in": 1.9583333333333333,
+      "out": 3.0416666666666665,
+      "gain_db": 6.64
+    },
+    {
+      "path": "runtime/outputs/kling-09-simple-01.mp4",
+      "in": 0.4583333333333333,
+      "out": 11.083333333333334,
+      "gain_db": 4.6
+    },
+    {
+      "path": "runtime/outputs/kling-10-reaction-01.mp4",
+      "in": 0,
+      "out": 1.25,
+      "gain_db": 0
+    },
+    {
+      "path": "runtime/outputs/kling-11-closing-01.mp4",
+      "in": 0,
+      "out": 4.75,
+      "gain_db": 3.76
+    }
+  ]
+}

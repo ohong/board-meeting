@@ -1,0 +1,122 @@
+{
+  "project_id": "margin-call-kling3-20260904",
+  "model": "fal-ai/kling-video/v3/pro/image-to-video",
+  "shot_id": "kling-11-closing-01",
+  "config": {
+    "shot_id": "kling-11-closing-01",
+    "start_image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/11-not-my-brains.png",
+    "duration": 6,
+    "generate_audio": true,
+    "elements": [
+      {
+        "video_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/voice-reference/doug-leone-h3-closing-element-8s.mp4",
+        "voice_id": "925030045880553521"
+      }
+    ],
+    "cfg_scale": 0.6,
+    "negative_prompt": "subtitles, captions, music, extra dialogue, new people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouth",
+    "prompt": "One continuous cinematic dialogue shot, 6 seconds. Use the start image's exact composition, room, color, clothes and pose. @Element1 is Doug, the SAME bald older man with thin rectangular glasses seated at the head of this boardroom; the video element is only his identity and performance reference. Maintain the supplied start-frame camera setup. He looks toward Sam just offscreen right. Using his bound voice, he says clearly in English, starting at 0.2 seconds: \"I didn't get here on my brains I can assure you of that.\" Speak the complete exact sentence once, dryly and conversationally, finishing by 5.3 seconds. Gentle self-deprecating humor with calm authority. Natural lip sync, small mouth and brow movement, a tiny palm-opening gesture and a faint half-smile at the end, then silent expression hold. Subtle breathing and blinks, almost locked camera with a very small slow push-in. Sound: close clean male dialogue, faint air-conditioning room tone only. All other people remain offscreen. Restrained natural film performance in the predawn financial boardroom."
+  },
+  "config_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/configs/kling-11-closing-01.json",
+  "config_file_sha256": "eabb3f674408e9fdf42ce8ee6628543e2f75bbbee9390038d4a14cc1ebc0b7f1",
+  "config_sha256": "3f5ba4ff59320bc2377d81916acd66446fa61a7664fea90733adde6121725664",
+  "assets": [
+    {
+      "slot": "start_image_url",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/11-not-my-brains.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/11-not-my-brains.png",
+      "sha256": "dfc1c6863b5a913f3cb7062e9ea0c94b3fbf70b530c0c4dd9e1b5d462c042345",
+      "bytes": 1822310,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": 1.7768331562167907,
+      "url": "https://v3b.fal.media/files/b/0aa9254e/HaPC6ZIIQ-2iLfTsrBAJd_11-not-my-brains.png"
+    },
+    {
+      "slot": "elements.0.video_url",
+      "kind": "video",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/voice-reference/doug-leone-h3-closing-element-8s.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/voice-reference/doug-leone-h3-closing-element-8s.mp4",
+      "sha256": "74d8bb313fde1a03d0db884843ee01839537eb0f0c2c62b6b6f106ddd0d5774d",
+      "bytes": 2264909,
+      "content_type": "video/mp4",
+      "width": 1344,
+      "height": 768,
+      "aspect_ratio": 1.75,
+      "duration_seconds": 8,
+      "fps": 24,
+      "url": "https://v3b.fal.media/files/b/0aa9254e/ALz23aCbky45L5-0hFfLT_doug-leone-h3-closing-element-8s.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 39.2,
+    "estimated_cents": 235.20000000000002,
+    "reserved_cents": 269,
+    "buffer": "10% plus $0.10",
+    "source": "https://fal.ai/learn/tools/how-to-use-kling-3-0-pro",
+    "pricing_basis": "conservative element voice plus audio bound"
+  },
+  "reserved_cents": 269,
+  "created_at": "2026-09-05T01:49:02.738Z",
+  "state": "downloaded",
+  "input": {
+    "start_image_url": "https://v3b.fal.media/files/b/0aa9254e/HaPC6ZIIQ-2iLfTsrBAJd_11-not-my-brains.png",
+    "duration": "6",
+    "generate_audio": true,
+    "shot_type": "customize",
+    "prompt": "One continuous cinematic dialogue shot, 6 seconds. Use the start image's exact composition, room, color, clothes and pose. @Element1 is Doug, the SAME bald older man with thin rectangular glasses seated at the head of this boardroom; the video element is only his identity and performance reference. Maintain the supplied start-frame camera setup. He looks toward Sam just offscreen right. Using his bound voice, he says clearly in English, starting at 0.2 seconds: \"I didn't get here on my brains I can assure you of that.\" Speak the complete exact sentence once, dryly and conversationally, finishing by 5.3 seconds. Gentle self-deprecating humor with calm authority. Natural lip sync, small mouth and brow movement, a tiny palm-opening gesture and a faint half-smile at the end, then silent expression hold. Subtle breathing and blinks, almost locked camera with a very small slow push-in. Sound: close clean male dialogue, faint air-conditioning room tone only. All other people remain offscreen. Restrained natural film performance in the predawn financial boardroom.",
+    "negative_prompt": "subtitles, captions, music, extra dialogue, new people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouth",
+    "cfg_scale": 0.6,
+    "elements": [
+      {
+        "video_url": "https://v3b.fal.media/files/b/0aa9254e/ALz23aCbky45L5-0hFfLT_doug-leone-h3-closing-element-8s.mp4",
+        "voice_id": "925030045880553521"
+      }
+    ]
+  },
+  "input_sha256": "acbaf79d6d0ae1a6617ea7b7c23baa8ccb5fbf1a00d70f118d8931eafe36699c",
+  "submit_started_at": "2026-09-05T01:49:05.853Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f41-4e51-75b0-9b11-b0152e3c7541",
+    "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f41-4e51-75b0-9b11-b0152e3c7541",
+    "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f41-4e51-75b0-9b11-b0152e3c7541/status",
+    "cancel_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f41-4e51-75b0-9b11-b0152e3c7541/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f41-4e51-75b0-9b11-b0152e3c7541",
+  "submitted_at": "2026-09-05T01:49:06.110Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f41-4e51-75b0-9b11-b0152e3c7541",
+    "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f41-4e51-75b0-9b11-b0152e3c7541",
+    "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f41-4e51-75b0-9b11-b0152e3c7541/status",
+    "cancel_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f41-4e51-75b0-9b11-b0152e3c7541/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 630.7420001029968
+    }
+  },
+  "last_checked_at": "2026-09-05T01:59:44.376Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa9258d/6c0i8jYnvq3s9MiE_-MMf_output.mp4",
+        "content_type": "video/mp4",
+        "file_name": "output.mp4",
+        "file_size": 5664493
+      }
+    },
+    "requestId": "01a06f41-4e51-75b0-9b11-b0152e3c7541"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-11-closing-01.mp4",
+  "output_sha256": "d132901f5cc2a133e37b2072215007d3f46499ae5b941b7d008f6cce799c6deb",
+  "output_bytes": 5664493,
+  "downloaded_at": "2026-09-05T01:59:56.042Z"
+}

@@ -1,0 +1,41 @@
+{
+  "status": "complete",
+  "date": "2026-09-05",
+  "output": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/margin-call-tech-kling3-55s.mp4",
+  "bytes": 26160574,
+  "sha256": "b56e366fe6c1c42cbfae5b7d511f7c4abb4b4d724991c1900ee0ea8e4108c5a9",
+  "duration_seconds": 54.958333333333336,
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frames": 1319,
+    "codec": "h264"
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -17.99,
+    "true_peak_dbtp": -1.82
+  },
+  "fictional_ai_homage": true,
+  "model": "fal-ai/kling-video/v3/pro/image-to-video",
+  "storyboard_mode": "built-in imagegen",
+  "storyboard_gallery": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/index.html",
+  "storyboard_prompts": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/prompts.md",
+  "video_prompts": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/video-prompts.md",
+  "budget": {
+    "cap_cents": 3000,
+    "reserved_cents": 2832,
+    "remaining_cents": 168,
+    "actual_billing_verified": false
+  },
+  "verification": {
+    "technical_report": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/review/final/verification.md",
+    "picture_report": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/review/final/picture-review.md",
+    "full_video_audio_decode_passed": true,
+    "approved_dialogue_words_in_order": 118,
+    "continuous_human_audiovisual_review_performed": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "shot_id": "kling-08-sir-01",
+  "start_image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/08-sir.png",
+  "duration": 3,
+  "generate_audio": true,
+  "elements": [
+    {
+      "frontal_image_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+      "reference_image_paths": [
+        "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg"
+      ]
+    }
+  ],
+  "cfg_scale": 0.6,
+  "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+  "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. @Element1 is Sam, the younger analyst seated in the charcoal suit and black tie. He looks OFFSCREEN LEFT toward the chair, straightens his spine slightly and says ONLY: \"Sir.\" at about 0.4 seconds, finishing by 0.8 seconds. Use a quiet adult male American voice, mid register, lightly nasal and measured, slight nervousness. Thereafter his mouth closes and he holds an attentive silent reaction with one natural blink for the remainder. Keep the camera still and eyes off lens. Clean close dialogue with accurate synchronized mouth movement and faint air-conditioning room tone; no music, no subtitles, no added words or other voices."
+}

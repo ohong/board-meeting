@@ -1,0 +1,122 @@
+{
+  "clips": [
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-01-entrance-01.mp4",
+      "in": 0,
+      "out": 3,
+      "frames": 72,
+      "duration": 3,
+      "has_audio": false,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-02-chair-01.mp4",
+      "in": 0,
+      "out": 5,
+      "frames": 120,
+      "duration": 5,
+      "has_audio": true,
+      "gain_db": 7.7
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-03-welcome-01.mp4",
+      "in": 0,
+      "out": 3.25,
+      "frames": 78,
+      "duration": 3.25,
+      "has_audio": true,
+      "gain_db": 2.3
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-04-listeners-02.mp4",
+      "in": 0,
+      "out": 3,
+      "frames": 72,
+      "duration": 3,
+      "has_audio": false,
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-03-welcome-01.mp4",
+      "audio_in": 3.25,
+      "gain_db": 2.3
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-03-welcome-01.mp4",
+      "in": 6.25,
+      "out": 13,
+      "frames": 162,
+      "duration": 6.75,
+      "has_audio": true,
+      "gain_db": 2.3
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-05-report-01.mp4",
+      "in": 2,
+      "out": 6.041666666666667,
+      "frames": 97,
+      "duration": 4.041666666666667,
+      "has_audio": true,
+      "gain_db": 3.74
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-06-english-01.mp4",
+      "in": 0.4166666666666667,
+      "out": 9.875,
+      "frames": 227,
+      "duration": 9.458333333333334,
+      "has_audio": true,
+      "gain_db": 5.27
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-07-introduce-01.mp4",
+      "in": 0,
+      "out": 2.75,
+      "frames": 66,
+      "duration": 2.75,
+      "has_audio": true,
+      "gain_db": 2.58
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-08-sir-01.mp4",
+      "in": 1.9583333333333333,
+      "out": 3.0416666666666665,
+      "frames": 26,
+      "duration": 1.0833333333333333,
+      "has_audio": true,
+      "gain_db": 6.64
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-09-simple-01.mp4",
+      "in": 0.4583333333333333,
+      "out": 11.083333333333334,
+      "frames": 255,
+      "duration": 10.625,
+      "has_audio": true,
+      "gain_db": 4.6
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-10-reaction-01.mp4",
+      "in": 0,
+      "out": 1.25,
+      "frames": 30,
+      "duration": 1.25,
+      "has_audio": false,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-11-closing-01.mp4",
+      "in": 0,
+      "out": 4.75,
+      "frames": 114,
+      "duration": 4.75,
+      "has_audio": true,
+      "gain_db": 3.76
+    }
+  ],
+  "frames": 1319,
+  "duration": 54.958333333333336,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "interpolation": false,
+  "output": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/rough-01.mp4",
+  "actual_duration": 54.958333
+}

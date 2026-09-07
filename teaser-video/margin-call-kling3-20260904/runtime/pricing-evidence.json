@@ -1,0 +1,38 @@
+{
+  "checked_at_utc": "2026-09-05T01:33:09.603765+00:00",
+  "model": "fal-ai/kling-video/v3/pro/image-to-video",
+  "sources": [
+    {
+      "url": "https://fal.ai/models/fal-ai/kling-video/v3/pro/image-to-video",
+      "note": "Live model page presents base rates and does not state the element multiplier.",
+      "usd_per_second": {
+        "audio_off": 0.112,
+        "audio_on": 0.168,
+        "audio_voice_control": 0.196
+      }
+    },
+    {
+      "url": "https://fal.ai/learn/tools/how-to-use-kling-3-0-pro",
+      "note": "Official fal guide explicitly states the higher rates when elements are active.",
+      "usd_per_second_with_elements": {
+        "audio_off": 0.224,
+        "audio_on": 0.336,
+        "audio_voice_control": 0.392
+      }
+    }
+  ],
+  "reservation_policy": "Use the higher explicit element rates whenever elements are present; add 10 percent plus 0.10 USD and round upward to whole cents. This is a conservative local reservation, not a provider invoice.",
+  "schema_url": "https://fal.ai/api/openapi/queue/openapi.json?endpoint_id=fal-ai/kling-video/v3/pro/image-to-video",
+  "voice_binding": "KlingV3ComboElementInput.voice_id is in the live schema. The v3 model page restricts voice_id to video elements; this runner rejects voice_id on still-image elements and requires audio enabled.",
+  "voice_creation": {
+    "model": "fal-ai/kling-video/create-voice",
+    "source": "https://fal.ai/models/fal-ai/kling-video/create-voice",
+    "usd_per_generation": 0.007,
+    "reserved_cents_per_generation": 2,
+    "input_schema": "KlingVideoCreateVoiceInput.voice_url",
+    "output_schema": "KlingVideoCreateVoiceOutput.voice_id",
+    "local_inputs": "MP3 or WAV audio, 5\u201330 seconds; schema has no stated size cap",
+    "schema_file": "kling-voice-openapi.json",
+    "reservation_policy": "Fixed conservative 2 cents per voice generation, charged to the same project ledger before upload; all retries remain blocked."
+  }
+}

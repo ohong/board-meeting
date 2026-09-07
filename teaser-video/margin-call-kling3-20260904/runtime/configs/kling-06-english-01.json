@@ -1,0 +1,15 @@
+{
+  "shot_id": "kling-06-english-01",
+  "start_image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/06-in-english.png",
+  "duration": 10,
+  "generate_audio": true,
+  "elements": [
+    {
+      "video_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/voice-reference/doug-leone-h3-closing-element-8s.mp4",
+      "voice_id": "925030045880553521"
+    }
+  ],
+  "cfg_scale": 0.6,
+  "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+  "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. @Element1 is Doug. In the bound voice, he interrupts with quiet authority, starting at 0.15 seconds: \"Marc, it's a little early for all that. How about in English? Actually I'd like to hear from the guy who put this thing together.\" Say exactly those words once, fluently, finishing by 9.6 seconds. His low palm gesture briefly stops Marc, then the hand relaxes. His eyes shift down the table toward Sam OFFSCREEN RIGHT during the last sentence. Dry restrained performance; no raised voice or big smile. Extremely slow short push-in with face staying consistent. Clean close dialogue with accurate synchronized mouth movement and faint air-conditioning room tone; no music, no subtitles, no added words or other voices."
+}

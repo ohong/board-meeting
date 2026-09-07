@@ -1,0 +1,75 @@
+{
+  "project_id": "margin-call-kling3-20260904",
+  "model": "fal-ai/kling-video/create-voice",
+  "shot_id": "voice-doug-01",
+  "config": {
+    "shot_id": "voice-doug-01",
+    "model": "fal-ai/kling-video/create-voice",
+    "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+  },
+  "config_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/configs/voice-doug-01.json",
+  "config_file_sha256": "71987483c0d274d09443518f5ab4b60157cf6a6665ef8854129d78824926981d",
+  "config_sha256": "78c7c64c429cc897779498063d5002a8f7655dfd94ffc5a66fe78e12c19a55a2",
+  "assets": [
+    {
+      "slot": "voice_url",
+      "kind": "audio",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "sha256": "cfccd4aa6ccb7a868a605052bee07e32823a80ed532564253a397efe0f9bdb18",
+      "bytes": 241415,
+      "content_type": "audio/mpeg",
+      "duration_seconds": 10,
+      "url": "https://v3b.fal.media/files/b/0aa92545/UpnUFJkk6s5Wg_UgxWMOR_doug-leone-reference-10s.mp3"
+    }
+  ],
+  "pricing": {
+    "estimated_cents": 0.7,
+    "reserved_cents": 2,
+    "buffer": "Conservative fixed two-cent reservation",
+    "source": "https://fal.ai/models/fal-ai/kling-video/create-voice",
+    "pricing_basis": "$0.007 per voice generation"
+  },
+  "reserved_cents": 2,
+  "created_at": "2026-09-05T01:47:30.477Z",
+  "state": "voice_created",
+  "input": {
+    "voice_url": "https://v3b.fal.media/files/b/0aa92545/UpnUFJkk6s5Wg_UgxWMOR_doug-leone-reference-10s.mp3"
+  },
+  "input_sha256": "70b259bc61b7877aeb5beddd718786dc4d3856f3d5cb5b0036060fa161a86624",
+  "submit_started_at": "2026-09-05T01:47:31.470Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f3f-dda1-7331-b452-9def1ade86b2",
+    "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f3f-dda1-7331-b452-9def1ade86b2",
+    "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f3f-dda1-7331-b452-9def1ade86b2/status",
+    "cancel_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f3f-dda1-7331-b452-9def1ade86b2/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f3f-dda1-7331-b452-9def1ade86b2",
+  "submitted_at": "2026-09-05T01:47:31.657Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f3f-dda1-7331-b452-9def1ade86b2",
+    "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f3f-dda1-7331-b452-9def1ade86b2",
+    "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f3f-dda1-7331-b452-9def1ade86b2/status",
+    "cancel_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f3f-dda1-7331-b452-9def1ade86b2/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 17.019999980926514
+    }
+  },
+  "last_checked_at": "2026-09-05T01:47:59.595Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "voice_id": "925030045880553521"
+    },
+    "requestId": "01a06f3f-dda1-7331-b452-9def1ade86b2"
+  },
+  "voice_id": "925030045880553521",
+  "completed_at": "2026-09-05T01:48:21.086Z"
+}

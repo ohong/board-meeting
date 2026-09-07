@@ -1,0 +1,29 @@
+{
+  "shot_id": "kling-04-listeners-02",
+  "start_image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/04-executives-listen.png",
+  "duration": 3,
+  "generate_audio": false,
+  "elements": [
+    {
+      "frontal_image_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "reference_image_paths": [
+        "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg"
+      ]
+    },
+    {
+      "frontal_image_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "reference_image_paths": [
+        "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg"
+      ]
+    },
+    {
+      "frontal_image_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "reference_image_paths": [
+        "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg"
+      ]
+    }
+  ],
+  "cfg_scale": 0.6,
+  "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+  "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. Silent reaction shot. The FOUR seated men appear left to right exactly as @Element1 Daniel, @Element2 Brian, @Element3 Tobi, Dana, the broad bald man without glasses at the far right of the supplied start image. They listen to the chair OFFSCREEN LEFT, with distinct natural reactions: Daniel blinks, Brian keeps his jaw still, Tobi lifts his eyes from the report toward the chair, Dana shifts his gaze a few degrees. All mouths remain closed, hands remain on the table or in laps. Almost locked-off camera with a barely perceptible lateral drift. No one speaks or stands."
+}

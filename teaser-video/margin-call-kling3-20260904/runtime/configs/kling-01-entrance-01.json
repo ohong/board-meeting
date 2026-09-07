@@ -1,0 +1,10 @@
+{
+  "shot_id": "kling-01-entrance-01",
+  "start_image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/01-glass-doors.png",
+  "duration": 3,
+  "generate_audio": false,
+  "elements": [],
+  "cfg_scale": 0.6,
+  "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+  "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. The glass doors open a little further as the SIX executives from the start image walk two measured steps into the boardroom. The bald man in the foreground carries the report, the younger dark-haired man follows; the remaining four follow behind. Expressions turn serious. The camera makes a slow short backward dolly alongside the table, keeping all existing faces and glass reflections physically consistent. The head chair stays empty. Silent purposeful arrival, normal speed, no dialogue."
+}

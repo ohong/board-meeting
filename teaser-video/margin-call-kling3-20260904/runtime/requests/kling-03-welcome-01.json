@@ -1,0 +1,122 @@
+{
+  "project_id": "margin-call-kling3-20260904",
+  "model": "fal-ai/kling-video/v3/pro/image-to-video",
+  "shot_id": "kling-03-welcome-01",
+  "config": {
+    "shot_id": "kling-03-welcome-01",
+    "start_image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/03-welcome.png",
+    "duration": 13,
+    "generate_audio": true,
+    "elements": [
+      {
+        "video_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/voice-reference/doug-leone-h3-closing-element-8s.mp4",
+        "voice_id": "925030045880553521"
+      }
+    ],
+    "cfg_scale": 0.6,
+    "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+    "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. @Element1 is Doug seated at the head of the table. He speaks to the executives slightly offscreen right, calm, dry and authoritative. Use his bound voice. Start speaking at 0.2 seconds and deliver this exact dialogue once in fluent conversational English: \"Welcome everyone. I must apologize for dragging you all here at such an uncommon hour. So why doesn't someone please try to explain to me what's the problem here?\" Complete the last question by 12.6 seconds. Small natural blinks and subtle hand movement near the report; he scans the table with his eyes without turning toward camera. Very slow short push-in, about five percent. Clean close dialogue with accurate synchronized mouth movement and faint air-conditioning room tone; no music, no subtitles, no added words or other voices."
+  },
+  "config_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/configs/kling-03-welcome-01.json",
+  "config_file_sha256": "e34c065f808d57be9f7434f89c08aacbc39e376a8f55953b4bf72ae59b1c6bce",
+  "config_sha256": "1fe88c96e5a2b475d60eb183cbb490be4e4cb322a087d82ae85c9b73fadd1b84",
+  "assets": [
+    {
+      "slot": "start_image_url",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/03-welcome.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/03-welcome.png",
+      "sha256": "3a6827f08a668e8598b4bb315cd9d5eeee0af13a405b5ef7fe44efbe6556a119",
+      "bytes": 1900473,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": 1.7768331562167907,
+      "url": "https://v3b.fal.media/files/b/0aa93848/mYTYvdZvtBNAJDPBSJOAi_03-welcome.png"
+    },
+    {
+      "slot": "elements.0.video_url",
+      "kind": "video",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/voice-reference/doug-leone-h3-closing-element-8s.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/voice-reference/doug-leone-h3-closing-element-8s.mp4",
+      "sha256": "74d8bb313fde1a03d0db884843ee01839537eb0f0c2c62b6b6f106ddd0d5774d",
+      "bytes": 2264909,
+      "content_type": "video/mp4",
+      "width": 1344,
+      "height": 768,
+      "aspect_ratio": 1.75,
+      "duration_seconds": 8,
+      "fps": 24,
+      "url": "https://v3b.fal.media/files/b/0aa93831/pJTOVUqz3KKeZ0-QucZPM_doug-leone-h3-closing-element-8s.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 39.2,
+    "estimated_cents": 509.6,
+    "reserved_cents": 571,
+    "buffer": "10% plus $0.10",
+    "source": "https://fal.ai/learn/tools/how-to-use-kling-3-0-pro",
+    "pricing_basis": "conservative element voice plus audio bound"
+  },
+  "reserved_cents": 571,
+  "created_at": "2026-09-05T15:14:53.422Z",
+  "state": "downloaded",
+  "input": {
+    "start_image_url": "https://v3b.fal.media/files/b/0aa93848/mYTYvdZvtBNAJDPBSJOAi_03-welcome.png",
+    "duration": "13",
+    "generate_audio": true,
+    "shot_type": "customize",
+    "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. @Element1 is Doug seated at the head of the table. He speaks to the executives slightly offscreen right, calm, dry and authoritative. Use his bound voice. Start speaking at 0.2 seconds and deliver this exact dialogue once in fluent conversational English: \"Welcome everyone. I must apologize for dragging you all here at such an uncommon hour. So why doesn't someone please try to explain to me what's the problem here?\" Complete the last question by 12.6 seconds. Small natural blinks and subtle hand movement near the report; he scans the table with his eyes without turning toward camera. Very slow short push-in, about five percent. Clean close dialogue with accurate synchronized mouth movement and faint air-conditioning room tone; no music, no subtitles, no added words or other voices.",
+    "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+    "cfg_scale": 0.6,
+    "elements": [
+      {
+        "video_url": "https://v3b.fal.media/files/b/0aa93831/pJTOVUqz3KKeZ0-QucZPM_doug-leone-h3-closing-element-8s.mp4",
+        "voice_id": "925030045880553521"
+      }
+    ]
+  },
+  "input_sha256": "98f137be081adfe311445ea3218a4fd17ad743f889efa6248446c6615d840c5e",
+  "submit_started_at": "2026-09-05T15:14:58.299Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07223-1b25-77c0-a85c-d11356e8ba4f",
+    "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-1b25-77c0-a85c-d11356e8ba4f",
+    "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-1b25-77c0-a85c-d11356e8ba4f/status",
+    "cancel_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-1b25-77c0-a85c-d11356e8ba4f/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07223-1b25-77c0-a85c-d11356e8ba4f",
+  "submitted_at": "2026-09-05T15:14:58.537Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a07223-1b25-77c0-a85c-d11356e8ba4f",
+    "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-1b25-77c0-a85c-d11356e8ba4f",
+    "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-1b25-77c0-a85c-d11356e8ba4f/status",
+    "cancel_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-1b25-77c0-a85c-d11356e8ba4f/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 350.99500012397766
+    }
+  },
+  "last_checked_at": "2026-09-05T15:27:12.330Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa93854/rj-bzBMgMhrjPH7Yf7Flm_output.mp4",
+        "content_type": "video/mp4",
+        "file_name": "output.mp4",
+        "file_size": 11748405
+      }
+    },
+    "requestId": "01a07223-1b25-77c0-a85c-d11356e8ba4f"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-03-welcome-01.mp4",
+  "output_sha256": "892d736d2c33b2a60b06a405df0e6275f106d5b24cc5e7c1c2552aa8e284312d",
+  "output_bytes": 11748405,
+  "downloaded_at": "2026-09-05T15:27:48.891Z"
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "cut": 1,
+    "frame": 72,
+    "seconds": 3.0,
+    "from": "kling-01-entrance-01",
+    "to": "kling-02-chair-01"
+  },
+  {
+    "cut": 2,
+    "frame": 192,
+    "seconds": 8.0,
+    "from": "kling-02-chair-01",
+    "to": "kling-03-welcome-01"
+  },
+  {
+    "cut": 3,
+    "frame": 270,
+    "seconds": 11.25,
+    "from": "kling-03-welcome-01",
+    "to": "kling-04-listeners-02"
+  },
+  {
+    "cut": 4,
+    "frame": 342,
+    "seconds": 14.25,
+    "from": "kling-04-listeners-02",
+    "to": "kling-03-welcome-01"
+  },
+  {
+    "cut": 5,
+    "frame": 504,
+    "seconds": 21.0,
+    "from": "kling-03-welcome-01",
+    "to": "kling-05-report-01"
+  },
+  {
+    "cut": 6,
+    "frame": 601,
+    "seconds": 25.041666666666668,
+    "from": "kling-05-report-01",
+    "to": "kling-06-english-01"
+  },
+  {
+    "cut": 7,
+    "frame": 828,
+    "seconds": 34.5,
+    "from": "kling-06-english-01",
+    "to": "kling-07-introduce-01"
+  },
+  {
+    "cut": 8,
+    "frame": 894,
+    "seconds": 37.25,
+    "from": "kling-07-introduce-01",
+    "to": "kling-08-sir-01"
+  },
+  {
+    "cut": 9,
+    "frame": 920,
+    "seconds": 38.333333333333336,
+    "from": "kling-08-sir-01",
+    "to": "kling-09-simple-01"
+  },
+  {
+    "cut": 10,
+    "frame": 1175,
+    "seconds": 48.958333333333336,
+    "from": "kling-09-simple-01",
+    "to": "kling-10-reaction-01"
+  },
+  {
+    "cut": 11,
+    "frame": 1205,
+    "seconds": 50.208333333333336,
+    "from": "kling-10-reaction-01",
+    "to": "kling-11-closing-01"
+  }
+]

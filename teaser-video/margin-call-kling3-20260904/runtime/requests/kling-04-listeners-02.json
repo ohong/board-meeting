@@ -1,0 +1,213 @@
+{
+  "project_id": "margin-call-kling3-20260904",
+  "model": "fal-ai/kling-video/v3/pro/image-to-video",
+  "shot_id": "kling-04-listeners-02",
+  "config": {
+    "shot_id": "kling-04-listeners-02",
+    "start_image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/04-executives-listen.png",
+    "duration": 3,
+    "generate_audio": false,
+    "elements": [
+      {
+        "frontal_image_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+        "reference_image_paths": [
+          "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg"
+        ]
+      },
+      {
+        "frontal_image_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+        "reference_image_paths": [
+          "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg"
+        ]
+      },
+      {
+        "frontal_image_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+        "reference_image_paths": [
+          "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg"
+        ]
+      }
+    ],
+    "cfg_scale": 0.6,
+    "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+    "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. Silent reaction shot. The FOUR seated men appear left to right exactly as @Element1 Daniel, @Element2 Brian, @Element3 Tobi, Dana, the broad bald man without glasses at the far right of the supplied start image. They listen to the chair OFFSCREEN LEFT, with distinct natural reactions: Daniel blinks, Brian keeps his jaw still, Tobi lifts his eyes from the report toward the chair, Dana shifts his gaze a few degrees. All mouths remain closed, hands remain on the table or in laps. Almost locked-off camera with a barely perceptible lateral drift. No one speaks or stands."
+  },
+  "config_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/configs/kling-04-listeners-02.json",
+  "config_file_sha256": "018758f7b2cb5eb3caf5070f770b64ea1a83f03eaca5b9944c60203a4dd6bd3f",
+  "config_sha256": "61da7c9edce0cbded3ff44536beb6254ab3b1c40f10340cbfb896f6296161c61",
+  "assets": [
+    {
+      "slot": "start_image_url",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/04-executives-listen.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/04-executives-listen.png",
+      "sha256": "0ce53822089a604d8e7611c017ff6339895cba478957eed859af6d89c1ff0963",
+      "bytes": 1911388,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": 1.7768331562167907,
+      "url": "https://v3b.fal.media/files/b/0aa92590/ko6NPuMpQOX-RRZPCxrfN_04-executives-listen.png"
+    },
+    {
+      "slot": "elements.0.frontal_image_url",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "sha256": "40b0d574a0d285daf2a7d50d31fa707636d7b8a299fd5dae8de8dea769f8a2de",
+      "bytes": 212312,
+      "content_type": "image/jpeg",
+      "width": 1826,
+      "height": 1620,
+      "aspect_ratio": 1.1271604938271604,
+      "url": "https://v3b.fal.media/files/b/0aa92590/O969504BeUCnwne15sysG_daniel.jpeg"
+    },
+    {
+      "slot": "elements.0.reference_image_urls.0",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "sha256": "40b0d574a0d285daf2a7d50d31fa707636d7b8a299fd5dae8de8dea769f8a2de",
+      "bytes": 212312,
+      "content_type": "image/jpeg",
+      "width": 1826,
+      "height": 1620,
+      "aspect_ratio": 1.1271604938271604,
+      "url": "https://v3b.fal.media/files/b/0aa92590/O969504BeUCnwne15sysG_daniel.jpeg"
+    },
+    {
+      "slot": "elements.1.frontal_image_url",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "sha256": "9b5176ba52b5e57c47d93ab378008ae3eb96edf45cec03cdeecec36fb626f546",
+      "bytes": 1147403,
+      "content_type": "image/jpeg",
+      "width": 3200,
+      "height": 4000,
+      "aspect_ratio": 0.8,
+      "url": "https://v3b.fal.media/files/b/0aa925a7/dQwH0sDi2IAAxbtf0b7oz_brian.jpeg"
+    },
+    {
+      "slot": "elements.1.reference_image_urls.0",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "sha256": "9b5176ba52b5e57c47d93ab378008ae3eb96edf45cec03cdeecec36fb626f546",
+      "bytes": 1147403,
+      "content_type": "image/jpeg",
+      "width": 3200,
+      "height": 4000,
+      "aspect_ratio": 0.8,
+      "url": "https://v3b.fal.media/files/b/0aa925a7/dQwH0sDi2IAAxbtf0b7oz_brian.jpeg"
+    },
+    {
+      "slot": "elements.2.frontal_image_url",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "sha256": "10590c997ce8517ed35b67e9a9077a366d66c47d39e5780bf4fe83eef30ad1fc",
+      "bytes": 1262510,
+      "content_type": "image/jpeg",
+      "width": 1920,
+      "height": 2400,
+      "aspect_ratio": 0.8,
+      "url": "https://v3b.fal.media/files/b/0aa92590/yIoauNCy3HObvKhnWA1jC_tobi.jpeg"
+    },
+    {
+      "slot": "elements.2.reference_image_urls.0",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "sha256": "10590c997ce8517ed35b67e9a9077a366d66c47d39e5780bf4fe83eef30ad1fc",
+      "bytes": 1262510,
+      "content_type": "image/jpeg",
+      "width": 1920,
+      "height": 2400,
+      "aspect_ratio": 0.8,
+      "url": "https://v3b.fal.media/files/b/0aa92590/yIoauNCy3HObvKhnWA1jC_tobi.jpeg"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 22.4,
+    "estimated_cents": 67.19999999999999,
+    "reserved_cents": 84,
+    "buffer": "10% plus $0.10",
+    "source": "https://fal.ai/learn/tools/how-to-use-kling-3-0-pro",
+    "pricing_basis": "conservative double base rate with elements"
+  },
+  "reserved_cents": 84,
+  "created_at": "2026-09-05T02:00:05.803Z",
+  "state": "downloaded",
+  "input": {
+    "start_image_url": "https://v3b.fal.media/files/b/0aa92590/ko6NPuMpQOX-RRZPCxrfN_04-executives-listen.png",
+    "duration": "3",
+    "generate_audio": false,
+    "shot_type": "customize",
+    "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. Silent reaction shot. The FOUR seated men appear left to right exactly as @Element1 Daniel, @Element2 Brian, @Element3 Tobi, Dana, the broad bald man without glasses at the far right of the supplied start image. They listen to the chair OFFSCREEN LEFT, with distinct natural reactions: Daniel blinks, Brian keeps his jaw still, Tobi lifts his eyes from the report toward the chair, Dana shifts his gaze a few degrees. All mouths remain closed, hands remain on the table or in laps. Almost locked-off camera with a barely perceptible lateral drift. No one speaks or stands.",
+    "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+    "cfg_scale": 0.6,
+    "elements": [
+      {
+        "frontal_image_url": "https://v3b.fal.media/files/b/0aa92590/O969504BeUCnwne15sysG_daniel.jpeg",
+        "reference_image_urls": [
+          "https://v3b.fal.media/files/b/0aa92590/O969504BeUCnwne15sysG_daniel.jpeg"
+        ]
+      },
+      {
+        "frontal_image_url": "https://v3b.fal.media/files/b/0aa925a7/dQwH0sDi2IAAxbtf0b7oz_brian.jpeg",
+        "reference_image_urls": [
+          "https://v3b.fal.media/files/b/0aa925a7/dQwH0sDi2IAAxbtf0b7oz_brian.jpeg"
+        ]
+      },
+      {
+        "frontal_image_url": "https://v3b.fal.media/files/b/0aa92590/yIoauNCy3HObvKhnWA1jC_tobi.jpeg",
+        "reference_image_urls": [
+          "https://v3b.fal.media/files/b/0aa92590/yIoauNCy3HObvKhnWA1jC_tobi.jpeg"
+        ]
+      }
+    ]
+  },
+  "input_sha256": "8d7a93137ac5d5b7bd91caf030ec29b1402a72c3d4abb0cb3f50e7d5e06e5272",
+  "submit_started_at": "2026-09-05T02:00:10.451Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f4b-7265-7d71-bdb2-3ff1cd556a4f",
+    "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f4b-7265-7d71-bdb2-3ff1cd556a4f",
+    "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f4b-7265-7d71-bdb2-3ff1cd556a4f/status",
+    "cancel_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f4b-7265-7d71-bdb2-3ff1cd556a4f/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f4b-7265-7d71-bdb2-3ff1cd556a4f",
+  "submitted_at": "2026-09-05T02:00:10.636Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f4b-7265-7d71-bdb2-3ff1cd556a4f",
+    "response_url": null,
+    "status_url": null,
+    "cancel_url": null,
+    "logs": [],
+    "metrics": {
+      "inference_time": 142.99399995803833
+    }
+  },
+  "last_checked_at": "2026-09-05T15:19:19.834Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa9259f/7Igh1tEWeyYxv_rmsEA6e_output.mp4",
+        "content_type": "video/mp4",
+        "file_name": "output.mp4",
+        "file_size": 2779985
+      }
+    },
+    "requestId": "01a06f4b-7265-7d71-bdb2-3ff1cd556a4f"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-04-listeners-02.mp4",
+  "output_sha256": "fda21368885b466edb83934f46fccfa1745e069632245ea6dbb9c97e219099b2",
+  "output_bytes": 2779985,
+  "downloaded_at": "2026-09-05T15:19:29.175Z"
+}

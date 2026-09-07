@@ -1,0 +1,1 @@
+{"text": " Sir.", "segments": [{"id": 0, "seek": 0, "start": 0.0, "end": 2.0, "text": " Sir.", "tokens": [50363, 7361, 13, 50463], "temperature": 0.0, "avg_logprob": -0.8958884239196777, "compression_ratio": 0.3333333333333333, "no_speech_prob": 0.0572645477950573, "words": [{"word": " Sir.", "start": 0.0, "end": 2.0, "probability": 0.5692028999328613}]}], "language": "en"}

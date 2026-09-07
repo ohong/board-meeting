@@ -1,0 +1,137 @@
+{
+  "project_id": "margin-call-kling3-20260904",
+  "model": "fal-ai/kling-video/v3/pro/image-to-video",
+  "shot_id": "kling-08-sir-01",
+  "config": {
+    "shot_id": "kling-08-sir-01",
+    "start_image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/08-sir.png",
+    "duration": 3,
+    "generate_audio": true,
+    "elements": [
+      {
+        "frontal_image_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+        "reference_image_paths": [
+          "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg"
+        ]
+      }
+    ],
+    "cfg_scale": 0.6,
+    "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+    "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. @Element1 is Sam, the younger analyst seated in the charcoal suit and black tie. He looks OFFSCREEN LEFT toward the chair, straightens his spine slightly and says ONLY: \"Sir.\" at about 0.4 seconds, finishing by 0.8 seconds. Use a quiet adult male American voice, mid register, lightly nasal and measured, slight nervousness. Thereafter his mouth closes and he holds an attentive silent reaction with one natural blink for the remainder. Keep the camera still and eyes off lens. Clean close dialogue with accurate synchronized mouth movement and faint air-conditioning room tone; no music, no subtitles, no added words or other voices."
+  },
+  "config_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/configs/kling-08-sir-01.json",
+  "config_file_sha256": "eac6ea412a5590d5bf35307d099030521b7755f874845169d5d88e40f2f90a1b",
+  "config_sha256": "92206aac757ba85340b0d958315d26cff749f1be9fa4b2b0621b5bcee79072d1",
+  "assets": [
+    {
+      "slot": "start_image_url",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/08-sir.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/08-sir.png",
+      "sha256": "ac4405871bde392255520f835ebde2ebef29485a8f16d75dde128195656d7969",
+      "bytes": 1901519,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": 1.7768331562167907,
+      "url": "https://v3b.fal.media/files/b/0aa92584/unQLgfiBp4oc9MLF-aVlW_08-sir.png"
+    },
+    {
+      "slot": "elements.0.frontal_image_url",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+      "sha256": "50da3d804cb70821fb15969b5fead7fa2092a96a6c01a922720831720448fd1f",
+      "bytes": 763816,
+      "content_type": "image/jpeg",
+      "width": 2400,
+      "height": 1920,
+      "aspect_ratio": 1.25,
+      "url": "https://v3b.fal.media/files/b/0aa9256d/wzMT026FHIMz7F_K8md0I_sam.jpeg"
+    },
+    {
+      "slot": "elements.0.reference_image_urls.0",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+      "sha256": "50da3d804cb70821fb15969b5fead7fa2092a96a6c01a922720831720448fd1f",
+      "bytes": 763816,
+      "content_type": "image/jpeg",
+      "width": 2400,
+      "height": 1920,
+      "aspect_ratio": 1.25,
+      "url": "https://v3b.fal.media/files/b/0aa9256d/wzMT026FHIMz7F_K8md0I_sam.jpeg"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 33.6,
+    "estimated_cents": 100.80000000000001,
+    "reserved_cents": 121,
+    "buffer": "10% plus $0.10",
+    "source": "https://fal.ai/learn/tools/how-to-use-kling-3-0-pro",
+    "pricing_basis": "conservative double base rate with elements"
+  },
+  "reserved_cents": 121,
+  "created_at": "2026-09-05T01:54:17.689Z",
+  "state": "downloaded",
+  "input": {
+    "start_image_url": "https://v3b.fal.media/files/b/0aa92584/unQLgfiBp4oc9MLF-aVlW_08-sir.png",
+    "duration": "3",
+    "generate_audio": true,
+    "shot_type": "customize",
+    "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. @Element1 is Sam, the younger analyst seated in the charcoal suit and black tie. He looks OFFSCREEN LEFT toward the chair, straightens his spine slightly and says ONLY: \"Sir.\" at about 0.4 seconds, finishing by 0.8 seconds. Use a quiet adult male American voice, mid register, lightly nasal and measured, slight nervousness. Thereafter his mouth closes and he holds an attentive silent reaction with one natural blink for the remainder. Keep the camera still and eyes off lens. Clean close dialogue with accurate synchronized mouth movement and faint air-conditioning room tone; no music, no subtitles, no added words or other voices.",
+    "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+    "cfg_scale": 0.6,
+    "elements": [
+      {
+        "frontal_image_url": "https://v3b.fal.media/files/b/0aa9256d/wzMT026FHIMz7F_K8md0I_sam.jpeg",
+        "reference_image_urls": [
+          "https://v3b.fal.media/files/b/0aa9256d/wzMT026FHIMz7F_K8md0I_sam.jpeg"
+        ]
+      }
+    ]
+  },
+  "input_sha256": "c6fe79a79ece568f687a695352ec69759a195d21d57e7354a072ade115760f45",
+  "submit_started_at": "2026-09-05T01:54:20.035Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f46-19d2-7ee0-ba45-0232409e97bb",
+    "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f46-19d2-7ee0-ba45-0232409e97bb",
+    "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f46-19d2-7ee0-ba45-0232409e97bb/status",
+    "cancel_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f46-19d2-7ee0-ba45-0232409e97bb/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f46-19d2-7ee0-ba45-0232409e97bb",
+  "submitted_at": "2026-09-05T01:54:20.281Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f46-19d2-7ee0-ba45-0232409e97bb",
+    "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f46-19d2-7ee0-ba45-0232409e97bb",
+    "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f46-19d2-7ee0-ba45-0232409e97bb/status",
+    "cancel_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f46-19d2-7ee0-ba45-0232409e97bb/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 313.3699998855591
+    }
+  },
+  "last_checked_at": "2026-09-05T01:59:45.291Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa9258d/vH5frb_kZKwCfza8KlGt3_output.mp4",
+        "content_type": "video/mp4",
+        "file_name": "output.mp4",
+        "file_size": 2135136
+      }
+    },
+    "requestId": "01a06f46-19d2-7ee0-ba45-0232409e97bb"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-08-sir-01.mp4",
+  "output_sha256": "8313021dbe9a76935efc4d7e7249a8d1e3897338e425763d862b2716bec9d4fa",
+  "output_bytes": 2135136,
+  "downloaded_at": "2026-09-05T01:59:59.906Z"
+}

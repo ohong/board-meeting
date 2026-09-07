@@ -1,0 +1,378 @@
+{
+  "created_at": "2026-09-05T15:57:00.123Z",
+  "input": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/rough-01.mp4",
+  "output": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/margin-call-tech-kling3-55s.mp4",
+  "edit_record": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/rough-01.mp4.edit.json",
+  "input_sha256": "f99ff73917070532d9ce68d0d9298e707bdd32629c5ce098e72dca29a415c4c7",
+  "edit_sha256": "4ae0946c7cc341c9dde41b217c8135c008d516ee1284f91cd27a3319d93ea06c",
+  "output_sha256": "b56e366fe6c1c42cbfae5b7d511f7c4abb4b4d724991c1900ee0ea8e4108c5a9",
+  "ffmpeg_version": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "frames": 1319,
+  "duration_seconds": 54.958333333333336,
+  "room_bed": {
+    "generator": "ffmpeg anoisesrc",
+    "color": "pink",
+    "amplitude": 0.002,
+    "seed": 20260905,
+    "highpass_hz": 70,
+    "lowpass_hz": 1200,
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  "whole_cut_fades_seconds": 0.02,
+  "amix_normalize": false,
+  "dynamic_normalization": false,
+  "static_gain_db": -0.14000000000000057,
+  "mixed_loudnorm": {
+    "input_i": "-17.86",
+    "input_tp": "-1.68",
+    "input_lra": "6.80",
+    "input_thresh": "-29.68",
+    "output_i": "-17.33",
+    "output_tp": "-1.50",
+    "output_lra": "7.60",
+    "output_thresh": "-29.14",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.67"
+  },
+  "encoded_attempts": [
+    {
+      "gain_db": -0.14000000000000057,
+      "loudnorm": {
+        "input_i": "-17.99",
+        "input_tp": "-1.82",
+        "input_lra": "6.70",
+        "input_thresh": "-29.82",
+        "output_i": "-17.37",
+        "output_tp": "-1.50",
+        "output_lra": "7.50",
+        "output_thresh": "-29.15",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.63"
+      }
+    }
+  ],
+  "final_loudnorm": {
+    "input_i": "-17.99",
+    "input_tp": "-1.82",
+    "input_lra": "6.70",
+    "input_thresh": "-29.82",
+    "output_i": "-17.37",
+    "output_tp": "-1.50",
+    "output_lra": "7.50",
+    "output_thresh": "-29.15",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.63"
+  },
+  "source_video_payload_sha256": "SHA256=864cdb64c45653e5161e689fd62f9bfc0e1992493b9dce5577e8d98028603f5c",
+  "final_video_payload_sha256": "SHA256=864cdb64c45653e5161e689fd62f9bfc0e1992493b9dce5577e8d98028603f5c",
+  "metadata": {
+    "title": "Please Sit Down — Margin Call tech homage",
+    "comment": "Fictional AI-generated homage to Margin Call (2011). Public figures did not perform or participate. Visuals: Kling 3 Pro; storyboard: built-in imagegen."
+  },
+  "final_probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "has_b_frames": 2,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "16:9",
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 675328,
+        "duration": "54.958333",
+        "bit_rate": "3609810",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "1319",
+        "extradata_size": 48,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 2637984,
+        "duration": "54.958000",
+        "bit_rate": "192396",
+        "nb_frames": "2578",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler"
+        }
+      }
+    ],
+    "format": {
+      "filename": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/.finalize-tp7b3r/final-1.mp4",
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "54.958333",
+      "size": "26160574",
+      "bit_rate": "3808059",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "Please Sit Down — Margin Call tech homage",
+        "encoder": "Lavf62.12.102",
+        "comment": "Fictional AI-generated homage to Margin Call (2011). Public figures did not perform or participate. Visuals: Kling 3 Pro; storyboard: built-in imagegen."
+      }
+    }
+  },
+  "commands": [
+    {
+      "executable": "ffprobe",
+      "args": [
+        "-v",
+        "error",
+        "-show_format",
+        "-show_streams",
+        "-of",
+        "json",
+        "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/rough-01.mp4"
+      ]
+    },
+    {
+      "executable": "ffmpeg",
+      "args": [
+        "-version"
+      ]
+    },
+    {
+      "executable": "ffmpeg",
+      "args": [
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-nostdin",
+        "-n",
+        "-i",
+        "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/rough-01.mp4",
+        "-filter_complex",
+        "[0:a:0]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo[rough];anoisesrc=color=pink:amplitude=0.002:sample_rate=48000:duration=54.958333333333336:seed=20260905,highpass=f=70,lowpass=f=1200,aformat=sample_fmts=fltp:channel_layouts=stereo[room];[rough][room]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,atrim=duration=54.958333333333336,afade=t=in:st=0:d=0.02,afade=t=out:st=54.93833333333333:d=0.02[a]",
+        "-map",
+        "[a]",
+        "-c:a",
+        "pcm_f32le",
+        "-ar",
+        "48000",
+        "-ac",
+        "2",
+        "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/.finalize-tp7b3r/mixed.wav"
+      ]
+    },
+    {
+      "executable": "ffmpeg",
+      "args": [
+        "-hide_banner",
+        "-nostdin",
+        "-i",
+        "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/.finalize-tp7b3r/mixed.wav",
+        "-map",
+        "0:a:0",
+        "-af",
+        "loudnorm=I=-18:TP=-1.5:LRA=11:print_format=json",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    {
+      "executable": "ffmpeg",
+      "args": [
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-nostdin",
+        "-n",
+        "-i",
+        "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/rough-01.mp4",
+        "-i",
+        "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/.finalize-tp7b3r/mixed.wav",
+        "-map",
+        "0:v:0",
+        "-map",
+        "1:a:0",
+        "-map_metadata",
+        "-1",
+        "-c:v",
+        "copy",
+        "-af",
+        "volume=-0.14000000000000057dB",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "192k",
+        "-ar",
+        "48000",
+        "-ac",
+        "2",
+        "-t",
+        "54.958333333333336",
+        "-metadata",
+        "title=Please Sit Down — Margin Call tech homage",
+        "-metadata",
+        "comment=Fictional AI-generated homage to Margin Call (2011). Public figures did not perform or participate. Visuals: Kling 3 Pro; storyboard: built-in imagegen.",
+        "-movflags",
+        "+faststart",
+        "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/.finalize-tp7b3r/final-1.mp4"
+      ]
+    },
+    {
+      "executable": "ffmpeg",
+      "args": [
+        "-hide_banner",
+        "-nostdin",
+        "-i",
+        "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/.finalize-tp7b3r/final-1.mp4",
+        "-map",
+        "0:a:0",
+        "-af",
+        "loudnorm=I=-18:TP=-1.5:LRA=11:print_format=json",
+        "-f",
+        "null",
+        "-"
+      ]
+    },
+    {
+      "executable": "ffprobe",
+      "args": [
+        "-v",
+        "error",
+        "-show_format",
+        "-show_streams",
+        "-of",
+        "json",
+        "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/.finalize-tp7b3r/final-1.mp4"
+      ]
+    },
+    {
+      "executable": "ffmpeg",
+      "args": [
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-nostdin",
+        "-i",
+        "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/rough-01.mp4",
+        "-map",
+        "0:v:0",
+        "-c:v",
+        "copy",
+        "-f",
+        "hash",
+        "-hash",
+        "sha256",
+        "-"
+      ]
+    },
+    {
+      "executable": "ffmpeg",
+      "args": [
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-nostdin",
+        "-i",
+        "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/.finalize-tp7b3r/final-1.mp4",
+        "-map",
+        "0:v:0",
+        "-c:v",
+        "copy",
+        "-f",
+        "hash",
+        "-hash",
+        "sha256",
+        "-"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "project_id": "margin-call-kling3-20260904",
+  "measured_at": "2026-09-05",
+  "target_integrated_lufs": -18,
+  "max_recommended_gain_db": 12,
+  "gain_basis": "loudnorm.input_i_lufs; recommended gain is target minus measured input loudness, capped at +/-12 dB",
+  "measurement": {
+    "source_only": true,
+    "output_written": false,
+    "ebur128_command": "ffmpeg -hide_banner -nostats -loglevel info -i INPUT -map 0:a:0 -vn -af 'WINDOW,ebur128=peak=true:framelog=verbose' -f null -",
+    "loudnorm_command": "ffmpeg -hide_banner -nostats -loglevel info -i INPUT -map 0:a:0 -vn -af 'WINDOW,loudnorm=I=-18:TP=-1.5:LRA=11:print_format=json' -f null -",
+    "note": "ebur128 and loudnorm use independent EBU R128 measurements. The loudnorm input values drive gain recommendations. Differences can occur on silence-heavy windows because of gating."
+  },
+  "table": [
+    {
+      "shot_id": "kling-02-chair-01",
+      "scope": "full_source",
+      "source_duration_s": 5.041667,
+      "window_s": [0, 5.041667],
+      "ebur128_i_lufs": -25.6,
+      "ebur128_true_peak_dbfs": -9.7,
+      "loudnorm_i_lufs": -27.67,
+      "loudnorm_true_peak_dbtp": -9.71,
+      "recommended_gain_db": 9.67,
+      "predicted_true_peak_after_gain_dbtp": -0.04,
+      "true_peak_over_minus_1_5_dbtp": true
+    },
+    {
+      "shot_id": "kling-03-welcome-01",
+      "scope": "full_source",
+      "source_duration_s": 13.041667,
+      "window_s": [0, 13.041667],
+      "ebur128_i_lufs": -20.2,
+      "ebur128_true_peak_dbfs": -4,
+      "loudnorm_i_lufs": -20.61,
+      "loudnorm_true_peak_dbtp": -3.97,
+      "recommended_gain_db": 2.61,
+      "predicted_true_peak_after_gain_dbtp": -1.36,
+      "true_peak_over_minus_1_5_dbtp": true
+    },
+    {
+      "shot_id": "kling-05-report-01",
+      "scope": "dialogue_trim",
+      "source_duration_s": 6.041667,
+      "window_s": [2, 6.041667],
+      "ebur128_i_lufs": -21.5,
+      "ebur128_true_peak_dbfs": -6.9,
+      "loudnorm_i_lufs": -21.74,
+      "loudnorm_true_peak_dbtp": -6.92,
+      "recommended_gain_db": 3.74,
+      "predicted_true_peak_after_gain_dbtp": -3.18,
+      "true_peak_over_minus_1_5_dbtp": false
+    },
+    {
+      "shot_id": "kling-06-english-01",
+      "scope": "full_source",
+      "source_duration_s": 10.041667,
+      "window_s": [0, 10.041667],
+      "ebur128_i_lufs": -23,
+      "ebur128_true_peak_dbfs": -9.1,
+      "loudnorm_i_lufs": -23.27,
+      "loudnorm_true_peak_dbtp": -9.09,
+      "recommended_gain_db": 5.27,
+      "predicted_true_peak_after_gain_dbtp": -3.82,
+      "true_peak_over_minus_1_5_dbtp": false
+    },
+    {
+      "shot_id": "kling-07-introduce-01",
+      "scope": "full_source",
+      "source_duration_s": 3.041667,
+      "window_s": [0, 3.041667],
+      "ebur128_i_lufs": -20.6,
+      "ebur128_true_peak_dbfs": -6.1,
+      "loudnorm_i_lufs": -20.58,
+      "loudnorm_true_peak_dbtp": -6.07,
+      "recommended_gain_db": 2.58,
+      "predicted_true_peak_after_gain_dbtp": -3.49,
+      "true_peak_over_minus_1_5_dbtp": false
+    },
+    {
+      "shot_id": "kling-08-sir-01",
+      "scope": "dialogue_trim",
+      "source_duration_s": 3.041995,
+      "window_s": [1.958333, 3.041667],
+      "ebur128_i_lufs": -24.6,
+      "ebur128_true_peak_dbfs": -11.2,
+      "loudnorm_i_lufs": -24.64,
+      "loudnorm_true_peak_dbtp": -11.2,
+      "recommended_gain_db": 6.64,
+      "predicted_true_peak_after_gain_dbtp": -4.56,
+      "true_peak_over_minus_1_5_dbtp": false
+    },
+    {
+      "shot_id": "kling-09-simple-01",
+      "scope": "full_source",
+      "source_duration_s": 12.041667,
+      "window_s": [0, 12.041667],
+      "ebur128_i_lufs": -22.3,
+      "ebur128_true_peak_dbfs": -6.9,
+      "loudnorm_i_lufs": -22.89,
+      "loudnorm_true_peak_dbtp": -6.93,
+      "recommended_gain_db": 4.89,
+      "predicted_true_peak_after_gain_dbtp": -2.04,
+      "true_peak_over_minus_1_5_dbtp": false
+    },
+    {
+      "shot_id": "kling-11-closing-01",
+      "scope": "dialogue_trim",
+      "source_duration_s": 6.041667,
+      "window_s": [0, 4.75],
+      "ebur128_i_lufs": -20.5,
+      "ebur128_true_peak_dbfs": -6.8,
+      "loudnorm_i_lufs": -21.76,
+      "loudnorm_true_peak_dbtp": -6.78,
+      "recommended_gain_db": 3.76,
+      "predicted_true_peak_after_gain_dbtp": -3.02,
+      "true_peak_over_minus_1_5_dbtp": false
+    }
+  ]
+}

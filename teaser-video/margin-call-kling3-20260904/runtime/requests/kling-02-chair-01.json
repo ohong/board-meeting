@@ -1,0 +1,122 @@
+{
+  "project_id": "margin-call-kling3-20260904",
+  "model": "fal-ai/kling-video/v3/pro/image-to-video",
+  "shot_id": "kling-02-chair-01",
+  "config": {
+    "shot_id": "kling-02-chair-01",
+    "start_image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/02-chair-arrives.png",
+    "duration": 5,
+    "generate_audio": true,
+    "elements": [
+      {
+        "video_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/voice-reference/doug-leone-h3-closing-element-8s.mp4",
+        "voice_id": "925030045880553521"
+      }
+    ],
+    "cfg_scale": 0.6,
+    "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+    "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. @Element1 is Doug, the older bald man in the navy suit and burgundy tie beside the EMPTY head chair. The other six are already half-standing in their existing places. Doug makes one small palm-down gesture and says, using his bound voice, \"Please sit down.\" from 0.3 to 1.5 seconds. The six lower themselves back into their OWN chairs. Doug takes one step right, places a hand on the head chair, then sits in it by 4.5 seconds. Natural efficient movements, quiet authority. Camera holds the table axis and everyone stays distinct. Clean close dialogue with accurate synchronized mouth movement and faint air-conditioning room tone; no music, no subtitles, no added words or other voices."
+  },
+  "config_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/configs/kling-02-chair-01.json",
+  "config_file_sha256": "c117847c86b57f936a646e0b1a0d60f514d85e5f6a9a5a4aec309b13be6cb178",
+  "config_sha256": "d268a276748a05cbaaf5228241c4e9e07cea22f1271cd1bcd4b082a826b874e9",
+  "assets": [
+    {
+      "slot": "start_image_url",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/02-chair-arrives.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/02-chair-arrives.png",
+      "sha256": "53fda724f085c1cac78975a3dc42376e4e910924bb47a83984f2f744f73b6ac3",
+      "bytes": 1796989,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": 1.7768331562167907,
+      "url": "https://v3b.fal.media/files/b/0aa93830/ld5MtvBe7lD1O9i2cfvi__02-chair-arrives.png"
+    },
+    {
+      "slot": "elements.0.video_url",
+      "kind": "video",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/voice-reference/doug-leone-h3-closing-element-8s.mp4",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/voice-reference/doug-leone-h3-closing-element-8s.mp4",
+      "sha256": "74d8bb313fde1a03d0db884843ee01839537eb0f0c2c62b6b6f106ddd0d5774d",
+      "bytes": 2264909,
+      "content_type": "video/mp4",
+      "width": 1344,
+      "height": 768,
+      "aspect_ratio": 1.75,
+      "duration_seconds": 8,
+      "fps": 24,
+      "url": "https://v3b.fal.media/files/b/0aa93830/oQjmbi7XQSdMJtMBL3JJE_doug-leone-h3-closing-element-8s.mp4"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 39.2,
+    "estimated_cents": 196,
+    "reserved_cents": 226,
+    "buffer": "10% plus $0.10",
+    "source": "https://fal.ai/learn/tools/how-to-use-kling-3-0-pro",
+    "pricing_basis": "conservative element voice plus audio bound"
+  },
+  "reserved_cents": 226,
+  "created_at": "2026-09-05T15:14:46.947Z",
+  "state": "downloaded",
+  "input": {
+    "start_image_url": "https://v3b.fal.media/files/b/0aa93830/ld5MtvBe7lD1O9i2cfvi__02-chair-arrives.png",
+    "duration": "5",
+    "generate_audio": true,
+    "shot_type": "customize",
+    "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. @Element1 is Doug, the older bald man in the navy suit and burgundy tie beside the EMPTY head chair. The other six are already half-standing in their existing places. Doug makes one small palm-down gesture and says, using his bound voice, \"Please sit down.\" from 0.3 to 1.5 seconds. The six lower themselves back into their OWN chairs. Doug takes one step right, places a hand on the head chair, then sits in it by 4.5 seconds. Natural efficient movements, quiet authority. Camera holds the table axis and everyone stays distinct. Clean close dialogue with accurate synchronized mouth movement and faint air-conditioning room tone; no music, no subtitles, no added words or other voices.",
+    "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+    "cfg_scale": 0.6,
+    "elements": [
+      {
+        "video_url": "https://v3b.fal.media/files/b/0aa93830/oQjmbi7XQSdMJtMBL3JJE_doug-leone-h3-closing-element-8s.mp4",
+        "voice_id": "925030045880553521"
+      }
+    ]
+  },
+  "input_sha256": "01a211e6c422c103498ccb799ddf55201a0e158528cf963562a59fb9aaed8e52",
+  "submit_started_at": "2026-09-05T15:14:52.984Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a07223-0664-7f61-adf3-04905264d55d",
+    "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-0664-7f61-adf3-04905264d55d",
+    "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-0664-7f61-adf3-04905264d55d/status",
+    "cancel_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-0664-7f61-adf3-04905264d55d/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a07223-0664-7f61-adf3-04905264d55d",
+  "submitted_at": "2026-09-05T15:14:53.199Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a07223-0664-7f61-adf3-04905264d55d",
+    "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-0664-7f61-adf3-04905264d55d",
+    "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-0664-7f61-adf3-04905264d55d/status",
+    "cancel_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a07223-0664-7f61-adf3-04905264d55d/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 170.59899997711182
+    }
+  },
+  "last_checked_at": "2026-09-05T15:19:19.841Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa93842/vA3Jue1ylJsgEh71e7Mdz_output.mp4",
+        "content_type": "video/mp4",
+        "file_name": "output.mp4",
+        "file_size": 5345311
+      }
+    },
+    "requestId": "01a07223-0664-7f61-adf3-04905264d55d"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-02-chair-01.mp4",
+  "output_sha256": "f72cb2d9a528953e9930b639c312c93780be637297c7ce990cbc1334621060a9",
+  "output_bytes": 5345311,
+  "downloaded_at": "2026-09-05T15:19:29.761Z"
+}

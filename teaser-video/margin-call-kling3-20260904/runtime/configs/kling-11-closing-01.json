@@ -1,0 +1,15 @@
+{
+  "shot_id": "kling-11-closing-01",
+  "start_image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/11-not-my-brains.png",
+  "duration": 6,
+  "generate_audio": true,
+  "elements": [
+    {
+      "video_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/voice-reference/doug-leone-h3-closing-element-8s.mp4",
+      "voice_id": "925030045880553521"
+    }
+  ],
+  "cfg_scale": 0.6,
+  "negative_prompt": "subtitles, captions, music, extra dialogue, new people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouth",
+  "prompt": "One continuous cinematic dialogue shot, 6 seconds. Use the start image's exact composition, room, color, clothes and pose. @Element1 is Doug, the SAME bald older man with thin rectangular glasses seated at the head of this boardroom; the video element is only his identity and performance reference. Maintain the supplied start-frame camera setup. He looks toward Sam just offscreen right. Using his bound voice, he says clearly in English, starting at 0.2 seconds: \"I didn't get here on my brains I can assure you of that.\" Speak the complete exact sentence once, dryly and conversationally, finishing by 5.3 seconds. Gentle self-deprecating humor with calm authority. Natural lip sync, small mouth and brow movement, a tiny palm-opening gesture and a faint half-smile at the end, then silent expression hold. Subtle breathing and blinks, almost locked camera with a very small slow push-in. Sound: close clean male dialogue, faint air-conditioning room tone only. All other people remain offscreen. Restrained natural film performance in the predawn financial boardroom."
+}

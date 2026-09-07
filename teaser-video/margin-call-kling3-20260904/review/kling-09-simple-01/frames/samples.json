@@ -1,0 +1,42 @@
+{
+  "input": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/outputs/kling-09-simple-01.mp4",
+  "duration": 12.041995,
+  "samples": [
+    {
+      "seek_seconds": 0
+    },
+    {
+      "seek_seconds": 1.0811
+    },
+    {
+      "seek_seconds": 2.1622
+    },
+    {
+      "seek_seconds": 3.2433
+    },
+    {
+      "seek_seconds": 4.3244
+    },
+    {
+      "seek_seconds": 5.4055
+    },
+    {
+      "seek_seconds": 6.4865
+    },
+    {
+      "seek_seconds": 7.5676
+    },
+    {
+      "seek_seconds": 8.6487
+    },
+    {
+      "seek_seconds": 9.7298
+    },
+    {
+      "seek_seconds": 10.8109
+    },
+    {
+      "seek_seconds": 11.892
+    }
+  ]
+}

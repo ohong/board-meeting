@@ -1,0 +1,350 @@
+{
+  "project_id": "margin-call-kling3-20260904",
+  "model": "fal-ai/kling-video/v3/pro/image-to-video",
+  "shot_id": "kling-04-listeners-01",
+  "config": {
+    "shot_id": "kling-04-listeners-01",
+    "start_image_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/04-executives-listen.png",
+    "duration": 3,
+    "generate_audio": false,
+    "elements": [
+      {
+        "frontal_image_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+        "reference_image_paths": [
+          "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg"
+        ]
+      },
+      {
+        "frontal_image_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+        "reference_image_paths": [
+          "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg"
+        ]
+      },
+      {
+        "frontal_image_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+        "reference_image_paths": [
+          "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg"
+        ]
+      },
+      {
+        "frontal_image_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+        "reference_image_paths": [
+          "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg"
+        ]
+      }
+    ],
+    "cfg_scale": 0.6,
+    "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+    "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. Silent reaction shot. The FOUR seated men appear left to right exactly as @Element1 Daniel, @Element2 Brian, @Element3 Tobi, @Element4 Dana. They listen to the chair OFFSCREEN LEFT, with distinct natural reactions: Daniel blinks, Brian keeps his jaw still, Tobi lifts his eyes from the report toward the chair, Dana shifts his gaze a few degrees. All mouths remain closed, hands remain on the table or in laps. Almost locked-off camera with a barely perceptible lateral drift. No one speaks or stands."
+  },
+  "config_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/runtime/configs/kling-04-listeners-01.json",
+  "config_file_sha256": "dae50a92de5d247e6fa0fd4827e08e5dfb3f0b860e2c9e721aad8d786c97be54",
+  "config_sha256": "e7cc8431a6cbef9c4ef5b5c5a298a4da2d25aacc0fa38a42fdf5f38e2e1a4731",
+  "assets": [
+    {
+      "slot": "start_image_url",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/04-executives-listen.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/storyboard/04-executives-listen.png",
+      "sha256": "0ce53822089a604d8e7611c017ff6339895cba478957eed859af6d89c1ff0963",
+      "bytes": 1911388,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": 1.7768331562167907,
+      "url": "https://v3b.fal.media/files/b/0aa9256d/9Ip3V6rvWDWKNBkwQhLUU_04-executives-listen.png"
+    },
+    {
+      "slot": "elements.0.frontal_image_url",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "sha256": "40b0d574a0d285daf2a7d50d31fa707636d7b8a299fd5dae8de8dea769f8a2de",
+      "bytes": 212312,
+      "content_type": "image/jpeg",
+      "width": 1826,
+      "height": 1620,
+      "aspect_ratio": 1.1271604938271604,
+      "url": "https://v3b.fal.media/files/b/0aa9256d/G1SL1YqGnqY--I_MUNVSf_daniel.jpeg"
+    },
+    {
+      "slot": "elements.0.reference_image_urls.0",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "sha256": "40b0d574a0d285daf2a7d50d31fa707636d7b8a299fd5dae8de8dea769f8a2de",
+      "bytes": 212312,
+      "content_type": "image/jpeg",
+      "width": 1826,
+      "height": 1620,
+      "aspect_ratio": 1.1271604938271604,
+      "url": "https://v3b.fal.media/files/b/0aa9256d/G1SL1YqGnqY--I_MUNVSf_daniel.jpeg"
+    },
+    {
+      "slot": "elements.1.frontal_image_url",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "sha256": "9b5176ba52b5e57c47d93ab378008ae3eb96edf45cec03cdeecec36fb626f546",
+      "bytes": 1147403,
+      "content_type": "image/jpeg",
+      "width": 3200,
+      "height": 4000,
+      "aspect_ratio": 0.8,
+      "url": "https://v3b.fal.media/files/b/0aa9256d/sD4MYasvD49mQquTA2XmP_brian.jpeg"
+    },
+    {
+      "slot": "elements.1.reference_image_urls.0",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "sha256": "9b5176ba52b5e57c47d93ab378008ae3eb96edf45cec03cdeecec36fb626f546",
+      "bytes": 1147403,
+      "content_type": "image/jpeg",
+      "width": 3200,
+      "height": 4000,
+      "aspect_ratio": 0.8,
+      "url": "https://v3b.fal.media/files/b/0aa9256d/sD4MYasvD49mQquTA2XmP_brian.jpeg"
+    },
+    {
+      "slot": "elements.2.frontal_image_url",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "sha256": "10590c997ce8517ed35b67e9a9077a366d66c47d39e5780bf4fe83eef30ad1fc",
+      "bytes": 1262510,
+      "content_type": "image/jpeg",
+      "width": 1920,
+      "height": 2400,
+      "aspect_ratio": 0.8,
+      "url": "https://v3b.fal.media/files/b/0aa9256d/x066cISRK1Vj2Vmm9F7Yz_tobi.jpeg"
+    },
+    {
+      "slot": "elements.2.reference_image_urls.0",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "sha256": "10590c997ce8517ed35b67e9a9077a366d66c47d39e5780bf4fe83eef30ad1fc",
+      "bytes": 1262510,
+      "content_type": "image/jpeg",
+      "width": 1920,
+      "height": 2400,
+      "aspect_ratio": 0.8,
+      "url": "https://v3b.fal.media/files/b/0aa9256d/x066cISRK1Vj2Vmm9F7Yz_tobi.jpeg"
+    },
+    {
+      "slot": "elements.3.frontal_image_url",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "sha256": "13428c977401523e256ef63160a0850f1c455ab959f2aaebe25f173f49ca28de",
+      "bytes": 587826,
+      "content_type": "image/jpeg",
+      "width": 1600,
+      "height": 2000,
+      "aspect_ratio": 0.8,
+      "url": "https://v3b.fal.media/files/b/0aa9256d/xHbvdhJgWiJnDZet08xhj_dana.jpeg"
+    },
+    {
+      "slot": "elements.3.reference_image_urls.0",
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "sha256": "13428c977401523e256ef63160a0850f1c455ab959f2aaebe25f173f49ca28de",
+      "bytes": 587826,
+      "content_type": "image/jpeg",
+      "width": 1600,
+      "height": 2000,
+      "aspect_ratio": 0.8,
+      "url": "https://v3b.fal.media/files/b/0aa9256d/xHbvdhJgWiJnDZet08xhj_dana.jpeg"
+    }
+  ],
+  "pricing": {
+    "rate_cents_per_second": 22.4,
+    "estimated_cents": 67.19999999999999,
+    "reserved_cents": 84,
+    "buffer": "10% plus $0.10",
+    "source": "https://fal.ai/learn/tools/how-to-use-kling-3-0-pro",
+    "pricing_basis": "conservative double base rate with elements"
+  },
+  "reserved_cents": 84,
+  "created_at": "2026-09-05T01:54:11.221Z",
+  "state": "generation_failed",
+  "input": {
+    "start_image_url": "https://v3b.fal.media/files/b/0aa9256d/9Ip3V6rvWDWKNBkwQhLUU_04-executives-listen.png",
+    "duration": "3",
+    "generate_audio": false,
+    "shot_type": "customize",
+    "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. Silent reaction shot. The FOUR seated men appear left to right exactly as @Element1 Daniel, @Element2 Brian, @Element3 Tobi, @Element4 Dana. They listen to the chair OFFSCREEN LEFT, with distinct natural reactions: Daniel blinks, Brian keeps his jaw still, Tobi lifts his eyes from the report toward the chair, Dana shifts his gaze a few degrees. All mouths remain closed, hands remain on the table or in laps. Almost locked-off camera with a barely perceptible lateral drift. No one speaks or stands.",
+    "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+    "cfg_scale": 0.6,
+    "elements": [
+      {
+        "frontal_image_url": "https://v3b.fal.media/files/b/0aa9256d/G1SL1YqGnqY--I_MUNVSf_daniel.jpeg",
+        "reference_image_urls": [
+          "https://v3b.fal.media/files/b/0aa9256d/G1SL1YqGnqY--I_MUNVSf_daniel.jpeg"
+        ]
+      },
+      {
+        "frontal_image_url": "https://v3b.fal.media/files/b/0aa9256d/sD4MYasvD49mQquTA2XmP_brian.jpeg",
+        "reference_image_urls": [
+          "https://v3b.fal.media/files/b/0aa9256d/sD4MYasvD49mQquTA2XmP_brian.jpeg"
+        ]
+      },
+      {
+        "frontal_image_url": "https://v3b.fal.media/files/b/0aa9256d/x066cISRK1Vj2Vmm9F7Yz_tobi.jpeg",
+        "reference_image_urls": [
+          "https://v3b.fal.media/files/b/0aa9256d/x066cISRK1Vj2Vmm9F7Yz_tobi.jpeg"
+        ]
+      },
+      {
+        "frontal_image_url": "https://v3b.fal.media/files/b/0aa9256d/xHbvdhJgWiJnDZet08xhj_dana.jpeg",
+        "reference_image_urls": [
+          "https://v3b.fal.media/files/b/0aa9256d/xHbvdhJgWiJnDZet08xhj_dana.jpeg"
+        ]
+      }
+    ]
+  },
+  "input_sha256": "a5601447d2e582a8a9eee84b41425ceaf3f2ee0dcb5b8fd3f01f2b3da9e7732e",
+  "submit_started_at": "2026-09-05T01:54:17.082Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f46-0eb4-7720-80cf-3e45e25c82bb",
+    "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f46-0eb4-7720-80cf-3e45e25c82bb",
+    "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f46-0eb4-7720-80cf-3e45e25c82bb/status",
+    "cancel_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f46-0eb4-7720-80cf-3e45e25c82bb/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f46-0eb4-7720-80cf-3e45e25c82bb",
+  "submitted_at": "2026-09-05T01:54:17.457Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f46-0eb4-7720-80cf-3e45e25c82bb",
+    "response_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f46-0eb4-7720-80cf-3e45e25c82bb",
+    "status_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f46-0eb4-7720-80cf-3e45e25c82bb/status",
+    "cancel_url": "https://queue.fal.run/fal-ai/kling-video/requests/01a06f46-0eb4-7720-80cf-3e45e25c82bb/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 0.07599997520446777
+    }
+  },
+  "last_checked_at": "2026-09-05T01:59:44.973Z",
+  "generation_outcome": "failed",
+  "last_error": {
+    "operation": "result",
+    "at": "2026-09-05T01:59:01.001Z",
+    "http_status": 422,
+    "error_name": "ValidationError",
+    "body": {
+      "detail": [
+        {
+          "type": "value_error",
+          "loc": [
+            "body"
+          ],
+          "msg": "Value error, Maximum three image elements are allowed.",
+          "input": {
+            "start_image_url": "https://v3b.fal.media/files/b/0aa9256d/9Ip3V6rvWDWKNBkwQhLUU_04-executives-listen.png",
+            "duration": "3",
+            "generate_audio": false,
+            "shot_type": "customize",
+            "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. Silent reaction shot. The FOUR seated men appear left to right exactly as @Element1 Daniel, @Element2 Brian, @Element3 Tobi, @Element4 Dana. They listen to the chair OFFSCREEN LEFT, with distinct natural reactions: Daniel blinks, Brian keeps his jaw still, Tobi lifts his eyes from the report toward the chair, Dana shifts his gaze a few degrees. All mouths remain closed, hands remain on the table or in laps. Almost locked-off camera with a barely perceptible lateral drift. No one speaks or stands.",
+            "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+            "cfg_scale": 0.6,
+            "elements": [
+              {
+                "frontal_image_url": "https://v3b.fal.media/files/b/0aa9256d/G1SL1YqGnqY--I_MUNVSf_daniel.jpeg",
+                "reference_image_urls": [
+                  "https://v3b.fal.media/files/b/0aa9256d/G1SL1YqGnqY--I_MUNVSf_daniel.jpeg"
+                ]
+              },
+              {
+                "frontal_image_url": "https://v3b.fal.media/files/b/0aa9256d/sD4MYasvD49mQquTA2XmP_brian.jpeg",
+                "reference_image_urls": [
+                  "https://v3b.fal.media/files/b/0aa9256d/sD4MYasvD49mQquTA2XmP_brian.jpeg"
+                ]
+              },
+              {
+                "frontal_image_url": "https://v3b.fal.media/files/b/0aa9256d/x066cISRK1Vj2Vmm9F7Yz_tobi.jpeg",
+                "reference_image_urls": [
+                  "https://v3b.fal.media/files/b/0aa9256d/x066cISRK1Vj2Vmm9F7Yz_tobi.jpeg"
+                ]
+              },
+              {
+                "frontal_image_url": "https://v3b.fal.media/files/b/0aa9256d/xHbvdhJgWiJnDZet08xhj_dana.jpeg",
+                "reference_image_urls": [
+                  "https://v3b.fal.media/files/b/0aa9256d/xHbvdhJgWiJnDZet08xhj_dana.jpeg"
+                ]
+              }
+            ]
+          },
+          "ctx": {
+            "error": "Maximum three image elements are allowed."
+          }
+        }
+      ]
+    },
+    "message": "result failed (HTTP 422): [{\"type\":\"value_error\",\"loc\":[\"body\"],\"msg\":\"Value error, Maximum three image elements are allowed.\",\"input\":{\"start_image_url\":\"https://v3b.fal.media/files/b/0aa9256d/9Ip3V6rvWDWKNBkwQhLUU_04-executives-listen.png\",\"duration\":\"3\",\"generate_audio\":false,\"shot_type\":\"customize\",\"prompt\":\"Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. Silent reaction shot. The FOUR seated men appear left to right exactly as @Element1 Daniel, @Element2 Brian, @Element3 Tobi, @Element4 Dana. They listen to the chair OFFSCREEN LEFT, with distinct natural reactions: Daniel blinks, Brian keeps his jaw still, Tobi lifts his eyes from the report toward the chair, Dana shifts his gaze a few degrees. All mouths remain closed, hands remain on the table or in laps. Almost locked-off camera with a barely perceptible lateral drift. No one speaks or stands.\",\"negative_prompt\":\"subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands\",\"cfg_scale\":0.6,\"elements\":[{\"frontal_image_url\":\"https://v3b.fal.media/files/b/0aa9256d/G1SL1YqGnqY--I_MUNVSf_daniel.jpeg\",\"reference_image_urls\":[\"https://v3b.fal.media/files/b/0aa9256d/G1SL1YqGnqY--I_MUNVSf_daniel.jpeg\""
+  },
+  "errors": [
+    {
+      "operation": "result",
+      "at": "2026-09-05T01:59:01.001Z",
+      "http_status": 422,
+      "error_name": "ValidationError",
+      "body": {
+        "detail": [
+          {
+            "type": "value_error",
+            "loc": [
+              "body"
+            ],
+            "msg": "Value error, Maximum three image elements are allowed.",
+            "input": {
+              "start_image_url": "https://v3b.fal.media/files/b/0aa9256d/9Ip3V6rvWDWKNBkwQhLUU_04-executives-listen.png",
+              "duration": "3",
+              "generate_audio": false,
+              "shot_type": "customize",
+              "prompt": "Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. Silent reaction shot. The FOUR seated men appear left to right exactly as @Element1 Daniel, @Element2 Brian, @Element3 Tobi, @Element4 Dana. They listen to the chair OFFSCREEN LEFT, with distinct natural reactions: Daniel blinks, Brian keeps his jaw still, Tobi lifts his eyes from the report toward the chair, Dana shifts his gaze a few degrees. All mouths remain closed, hands remain on the table or in laps. Almost locked-off camera with a barely perceptible lateral drift. No one speaks or stands.",
+              "negative_prompt": "subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands",
+              "cfg_scale": 0.6,
+              "elements": [
+                {
+                  "frontal_image_url": "https://v3b.fal.media/files/b/0aa9256d/G1SL1YqGnqY--I_MUNVSf_daniel.jpeg",
+                  "reference_image_urls": [
+                    "https://v3b.fal.media/files/b/0aa9256d/G1SL1YqGnqY--I_MUNVSf_daniel.jpeg"
+                  ]
+                },
+                {
+                  "frontal_image_url": "https://v3b.fal.media/files/b/0aa9256d/sD4MYasvD49mQquTA2XmP_brian.jpeg",
+                  "reference_image_urls": [
+                    "https://v3b.fal.media/files/b/0aa9256d/sD4MYasvD49mQquTA2XmP_brian.jpeg"
+                  ]
+                },
+                {
+                  "frontal_image_url": "https://v3b.fal.media/files/b/0aa9256d/x066cISRK1Vj2Vmm9F7Yz_tobi.jpeg",
+                  "reference_image_urls": [
+                    "https://v3b.fal.media/files/b/0aa9256d/x066cISRK1Vj2Vmm9F7Yz_tobi.jpeg"
+                  ]
+                },
+                {
+                  "frontal_image_url": "https://v3b.fal.media/files/b/0aa9256d/xHbvdhJgWiJnDZet08xhj_dana.jpeg",
+                  "reference_image_urls": [
+                    "https://v3b.fal.media/files/b/0aa9256d/xHbvdhJgWiJnDZet08xhj_dana.jpeg"
+                  ]
+                }
+              ]
+            },
+            "ctx": {
+              "error": "Maximum three image elements are allowed."
+            }
+          }
+        ]
+      },
+      "message": "result failed (HTTP 422): [{\"type\":\"value_error\",\"loc\":[\"body\"],\"msg\":\"Value error, Maximum three image elements are allowed.\",\"input\":{\"start_image_url\":\"https://v3b.fal.media/files/b/0aa9256d/9Ip3V6rvWDWKNBkwQhLUU_04-executives-listen.png\",\"duration\":\"3\",\"generate_audio\":false,\"shot_type\":\"customize\",\"prompt\":\"Preserve the exact starting image composition, cast identities, wardrobe, glasses, furniture, predawn lighting and muted color. One continuous restrained 2011 financial thriller shot with natural human movement. The room stays consistent. No cuts inside the shot. Silent reaction shot. The FOUR seated men appear left to right exactly as @Element1 Daniel, @Element2 Brian, @Element3 Tobi, @Element4 Dana. They listen to the chair OFFSCREEN LEFT, with distinct natural reactions: Daniel blinks, Brian keeps his jaw still, Tobi lifts his eyes from the report toward the chair, Dana shifts his gaze a few degrees. All mouths remain closed, hands remain on the table or in laps. Almost locked-off camera with a barely perceptible lateral drift. No one speaks or stands.\",\"negative_prompt\":\"subtitles, captions, music, extra dialogue, extra people, duplicated people, face morphing, changing glasses, changing suit, camera cuts, exaggerated expression, overacting, frozen mouths, melting hands\",\"cfg_scale\":0.6,\"elements\":[{\"frontal_image_url\":\"https://v3b.fal.media/files/b/0aa9256d/G1SL1YqGnqY--I_MUNVSf_daniel.jpeg\",\"reference_image_urls\":[\"https://v3b.fal.media/files/b/0aa9256d/G1SL1YqGnqY--I_MUNVSf_daniel.jpeg\""
+    }
+  ]
+}

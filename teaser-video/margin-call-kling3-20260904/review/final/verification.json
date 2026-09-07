@@ -1,0 +1,177 @@
+{
+  "project_id": "margin-call-kling3-20260904",
+  "verified_at": "2026-09-05T16:01:04Z",
+  "final": {
+    "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/margin-call-tech-kling3-55s.mp4",
+    "finalization_record": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/exports/margin-call-tech-kling3-55s.mp4.finalization.json",
+    "finalization_record_sha256": "05c553ba76e56e86c0c55ad4f48459de2f671edecdfbcbc1971ca136d5ece88e",
+    "output_sha256": "b56e366fe6c1c42cbfae5b7d511f7c4abb4b4d724991c1900ee0ea8e4108c5a9",
+    "record_output_sha256_matches": true,
+    "timeline_segments": 12,
+    "duration_s": 54.958333,
+    "video_frames": 1319
+  },
+  "decode": {
+    "full_video_audio_decode": {
+      "command": "ffmpeg -hide_banner -loglevel error -nostdin -i FINAL.mp4 -map 0:v:0 -map 0:a:0 -f null -",
+      "exit_code": 0
+    },
+    "ffprobe": {
+      "video": {
+        "codec": "h264",
+        "profile": "High",
+        "size": [1920, 1080],
+        "pixel_format": "yuv420p",
+        "fps": "24/1",
+        "time_base": "1/12288",
+        "start_pts": 0,
+        "duration_s": 54.958333,
+        "frame_count": 1319,
+        "first_pts_s": 0,
+        "last_pts_s": 54.916667,
+        "pts_monotonic": true,
+        "min_step_s": 0.041666,
+        "max_step_s": 0.041667
+      },
+      "audio": {
+        "codec": "aac",
+        "profile": "LC",
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "layout": "stereo",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "duration_s": 54.958,
+        "metadata_frame_count": 2578,
+        "decoded_frame_count": 2577,
+        "first_pts_s": 0,
+        "last_pts_s": 54.954667,
+        "pts_monotonic": true,
+        "min_step_s": 0.021333,
+        "max_step_s": 0.021334
+      }
+    }
+  },
+  "asr": {
+    "engine": "Whisper base.en",
+    "device": "cpu",
+    "language": "en",
+    "word_timestamps": true,
+    "json_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/review/final/asr/margin-call-tech-kling3-55s.json",
+    "text_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-kling3-20260904/review/final/asr/margin-call-tech-kling3-55s.txt",
+    "segment_count": 14,
+    "word_count": 118
+  },
+  "script_compare": {
+    "expected_line_count": 8,
+    "normalization": "case and punctuation ignored; Marc/Mark and Leone/Leon accepted as spelling variants",
+    "order_preserved": true,
+    "missing_words": [],
+    "extra_words": [],
+    "closing_sentence_exact_words": true,
+    "status": "PASS",
+    "table": [
+      {
+        "shot_id": "kling-02-chair-01",
+        "start_s": 2.98,
+        "end_s": 4.0,
+        "expected": "Please sit down.",
+        "asr": "Please sit down.",
+        "expected_words": 3,
+        "observed_words": 3,
+        "status": "MATCH"
+      },
+      {
+        "shot_id": "kling-03-welcome-01",
+        "start_s": 8.32,
+        "end_s": 20.36,
+        "expected": "Welcome everyone. I must apologize for dragging you all here at such an uncommon hour. So why doesn't someone please try to explain to me what's the problem here?",
+        "asr": "Welcome everyone. I must apologize for dragging you all here at such an uncommon hour. So why doesn't someone please try to explain to me what's the problem here?",
+        "expected_words": 29,
+        "observed_words": 29,
+        "status": "MATCH"
+      },
+      {
+        "shot_id": "kling-05-report-01",
+        "start_s": 21.16,
+        "end_s": 24.72,
+        "expected": "Well, Mr. Leone, if you look here at the top page of this printout...",
+        "asr": "Well, Mr. Leon, if you look here at the top page of this printout.",
+        "expected_words": 14,
+        "observed_words": 14,
+        "status": "MATCH_NAME_SPELLING_VARIANT",
+        "note": "Leon/Leone is treated as a spelling uncertainty, not a missing or extra word."
+      },
+      {
+        "shot_id": "kling-06-english-01",
+        "start_s": 25.36,
+        "end_s": 33.88,
+        "expected": "Marc, it's a little early for all that. How about in English? Actually I'd like to hear from the guy who put this thing together.",
+        "asr": "Mark, it's a little early for all that. How about in English? Actually, I'd like to hear from the guy who put this thing together.",
+        "expected_words": 25,
+        "observed_words": 25,
+        "status": "MATCH_NAME_SPELLING_VARIANT",
+        "note": "Mark/Marc is treated as a spelling uncertainty, not a missing or extra word."
+      },
+      {
+        "shot_id": "kling-07-introduce-01",
+        "start_s": 34.66,
+        "end_s": 36.76,
+        "expected": "Well, that's Sam Altman here.",
+        "asr": "Well, that's Sam Altman here.",
+        "expected_words": 5,
+        "observed_words": 5,
+        "status": "MATCH"
+      },
+      {
+        "shot_id": "kling-08-sir-01",
+        "start_s": 37.44,
+        "end_s": 37.84,
+        "expected": "Sir.",
+        "asr": "Sir.",
+        "expected_words": 1,
+        "observed_words": 1,
+        "status": "MATCH"
+      },
+      {
+        "shot_id": "kling-09-simple-01",
+        "start_s": 38.42,
+        "end_s": 48.36,
+        "expected": "So Sam, why don't you tell me what you think is going on here, and please speak as you might to a young child or a golden retriever.",
+        "asr": "So Sam, why don't you tell me what you think is going on here? And please speak as you might to a young child or a golden retriever.",
+        "expected_words": 28,
+        "observed_words": 28,
+        "status": "MATCH"
+      },
+      {
+        "shot_id": "kling-11-closing-01",
+        "start_s": 50.4,
+        "end_s": 53.58,
+        "expected": "I didn't get here on my brains I can assure you of that.",
+        "asr": "I didn't get here on my brains. I can assure you of that.",
+        "expected_words": 13,
+        "observed_words": 13,
+        "status": "MATCH_EXACT_CLOSING_WORDS"
+      }
+    ]
+  },
+  "loudnorm": {
+    "command": "ffmpeg -hide_banner -nostats -i FINAL.mp4 -map 0:a:0 -vn -af 'loudnorm=I=-18:TP=-1.5:LRA=11:print_format=json' -f null -",
+    "exit_code": 0,
+    "target_i_lufs": -18,
+    "target_tp_dbtp": -1.5,
+    "input_i_lufs": -17.99,
+    "input_tp_dbtp": -1.82,
+    "input_lra_lu": 6.7,
+    "input_thresh_lufs": -29.82,
+    "output_i_lufs": -17.37,
+    "output_tp_dbtp": -1.5,
+    "normalization_type": "dynamic",
+    "matches_finalization_record": true
+  },
+  "limitations": [
+    "ASR checks spoken words and order only.",
+    "ASR does not establish fine lip sync, voice authenticity, or subjective listening quality.",
+    "Picture samples and joins are reviewed separately by the root agent."
+  ]
+}

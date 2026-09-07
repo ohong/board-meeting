@@ -1,0 +1,110 @@
+Browser tab: 476728645, Title: "The Best Board Meeting You've Ever Had", URL: "https://boardmeet.ing/".
+0 AXWebArea The Best Board Meeting You've Ever Had, URL: boardmeet.ing/
+	1 container
+		2 heading The Best Board Meeting You’ve Ever Had., Value: 1
+			3 text The Best Board Meeting You’ve Ever Had.
+		4 text AI boardroom. Smarter decisions. Better outcomes.
+		5 content list Progress
+			6 container
+				7 text Board Setup Curate the right mix of expertise.
+			8 container
+				9 text Live Boardroom Chair the discussion in real time.
+			10 container
+				11 text Executive Memo Concise recommendation. Clear next steps.
+		12 container
+			13 heading Board Setup, Value: 2
+				14 text Board Setup
+			15 text Choose  3 – 6  advisers to seat around your table. Each one argues from their own record. Step 1 of 3 SELECT BOARD MEMBERS 16  of  16  advisers Search advisers by name, company, or expertise
+			16 search text field (settable) Search advisers by name, company, or expertise
+			17 content list
+				18 checkbox Value: 1, 1 Doug Leone Sequoia partner · founder judgment, enduring firms judging founders and hunger company building after product-market fit
+					19 text 1
+					20 text Doug Leone
+					21 text Sequoia partner · founder judgment, enduring firms
+					22 text judging founders and hunger
+					23 text company building after product-market fit
+				24 checkbox Value: 0, Sam Altman OpenAI CEO · frontier AI, compute at scale non-consensus bets ruthless focus and killing good ideas
+					25 text Sam Altman
+					26 text OpenAI CEO · frontier AI, compute at scale
+					27 text non-consensus bets
+					28 text ruthless focus and killing good ideas
+				29 checkbox Value: 0, Travis Kalanick Uber founder · markets, playbooks, will marketplace efficiency versus subsidy city playbooks and the order/chaos line
+					30 text Travis Kalanick
+					31 text Uber founder · markets, playbooks, will
+					32 text marketplace efficiency versus subsidy
+					33 text city playbooks and the order/chaos line
+				34 checkbox Value: 1, 2 Lulu Cheng Meservey Rostra founder · going direct, narrative offense going direct announcing unpopular changes
+					35 text 2
+					36 text Lulu Cheng Meservey
+					37 text Rostra founder · going direct, narrative offense
+					38 text going direct
+					39 text announcing unpopular changes
+				40 checkbox Value: 1, 3 David Heinemeier Hansson 37signals co-founder · small teams, staying independent pricing and packaging cutting scope and saying no
+					41 text 3
+					42 text David Heinemeier Hansson
+					43 text 37signals co-founder · small teams, staying independent
+					44 text pricing and packaging
+					45 text cutting scope and saying no
+				46 checkbox Value: 0, Eric Glyman Ramp co-CEO · fintech, efficiency as product inverting an industry's default assumption measuring dollars and hours saved
+					47 text Eric Glyman
+					48 text Ramp co-CEO · fintech, efficiency as product
+					49 text inverting an industry's default assumption
+					50 text measuring dollars and hours saved
+				51 checkbox Value: 0, Ed Catmull Pixar co-founder · creative culture, candor systems candor as a designed mechanism what the organization cannot see
+					52 text Ed Catmull
+					53 text Pixar co-founder · creative culture, candor systems
+					54 text candor as a designed mechanism
+					55 text what the organization cannot see
+				56 checkbox Value: 0, Rick Rubin Record producer · taste, reduction, creative process reduction and the ruthless edit constraints as a palette
+					57 text Rick Rubin
+					58 text Record producer · taste, reduction, creative process
+					59 text reduction and the ruthless edit
+					60 text constraints as a palette
+				61 checkbox Value: 0, Evan Spiegel Snap founder · product taste, independence product feel and youth culture ephemerality as design, not a gimmick
+					62 text Evan Spiegel
+					63 text Snap founder · product taste, independence
+					64 text product feel and youth culture
+					65 text ephemerality as design, not a gimmick
+				66 checkbox Value: 0, Tony Xu DoorDash CEO · logistics, operational intensity doing the work yourself marketplace and unit economics
+					67 text Tony Xu
+					68 text DoorDash CEO · logistics, operational intensity
+					69 text doing the work yourself
+					70 text marketplace and unit economics
+				71 checkbox Value: 0, Marc Andreessen a16z co-founder · technology history, market timing market timing and being too early industry structure and the barbell
+					72 text Marc Andreessen
+					73 text a16z co-founder · technology history, market timing
+					74 text market timing and being too early
+					75 text industry structure and the barbell
+				76 checkbox Brian Armstrong Coinbase founder · mission, focus, going direct mission first and focus going direct, Value: 0
+					77 text Brian Armstrong
+					78 text Coinbase founder · mission, focus, going direct
+					79 text mission first and focus
+					80 text going direct
+				81 checkbox Value: 0, Tobi Lütke Shopify CEO · systems thinking, developer-founder company design as an engineering problem differentiation from first axioms
+					82 text Tobi Lütke
+					83 text Shopify CEO · systems thinking, developer-founder
+					84 text company design as an engineering problem
+					85 text differentiation from first axioms
+				86 checkbox Value: 0, James Dyson Dyson founder · stubborn invention, iteration stubborn iteration, one change at a time owning the product end to end
+					87 text James Dyson
+					88 text Dyson founder · stubborn invention, iteration
+					89 text stubborn iteration, one change at a time
+					90 text owning the product end to end
+				91 checkbox Value: 0, Michael Dell Dell founder · direct model, reinvention direct-to-customer demand signal cash conversion and inventory velocity
+					92 text Michael Dell
+					93 text Dell founder · direct model, reinvention
+					94 text direct-to-customer demand signal
+					95 text cash conversion and inventory velocity
+				96 checkbox Value: 0, Daniel Ek Spotify founder · consumer freemium at scale freemium economics and funnel design negotiating with gatekeepers who own your supply
+					97 text Daniel Ek
+					98 text Spotify founder · consumer freemium at scale
+					99 text freemium economics and funnel design
+					100 text negotiating with gatekeepers who own your supply
+			101 image Doug Leone
+			102 image Lulu Cheng Meservey
+			103 image David Heinemeier Hansson
+			104 container
+				105 text 3  of  6 selected · You can still swap anyone out.
+			106 button Continue
+
+The focused UI element is 0 AXWebArea The Best Board Meeting You've Ever Had, URL: boardmeet.ing/

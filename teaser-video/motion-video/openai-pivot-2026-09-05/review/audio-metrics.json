@@ -1,0 +1,248 @@
+{
+  "10": {
+    "normalization_input": {
+      "input_i": "-23.52",
+      "input_tp": "-12.00",
+      "input_lra": "3.20",
+      "input_thresh": "-33.80",
+      "output_i": "-16.46",
+      "output_tp": "-5.53",
+      "output_lra": "1.10",
+      "output_thresh": "-26.64",
+      "normalization_type": "dynamic",
+      "target_offset": "0.46"
+    },
+    "probe": {
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "pcm_s24le",
+          "codec_long_name": "PCM signed 24-bit little-endian",
+          "codec_type": "audio",
+          "codec_tag_string": "[1][0][0][0]",
+          "codec_tag": "0x0001",
+          "sample_fmt": "s32",
+          "sample_rate": "48000",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "bits_per_sample": 24,
+          "initial_padding": 0,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "duration_ts": 480000,
+          "duration": "10.000000",
+          "bit_rate": "2304000",
+          "bits_per_raw_sample": "24",
+          "disposition": {
+            "default": 0,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          }
+        }
+      ],
+      "format": {
+        "filename": "/Users/ohong/dev/board-meeting/teaser-video/motion-video/openai-pivot-2026-09-05/public/audio/mix-10.wav",
+        "nb_streams": 1,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "wav",
+        "format_long_name": "WAV / WAVE (Waveform Audio)",
+        "duration": "10.000000",
+        "size": "2880102",
+        "bit_rate": "2304081",
+        "probe_score": 99,
+        "tags": {
+          "encoder": "Lavf62.12.102"
+        }
+      }
+    },
+    "samples_per_channel": 480000,
+    "sample_peak_dbfs": -4.476781845092773,
+    "clipped_samples": 0,
+    "last_50ms_rms_dbfs": -60.90800857543945,
+    "stereo_correlation": 0.9433865338041336,
+    "mono_rms_dbfs": -18.315433502197266,
+    "ebur128_summary": "Summary:\n\n  Integrated loudness:\n    I:         -15.6 LUFS\n    Threshold: -25.8 LUFS\n\n  Loudness range:\n    LRA:         1.7 LU\n    Threshold: -35.6 LUFS\n    LRA low:   -16.7 LUFS\n    LRA high:  -15.0 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x7ca8c0c840] video:0KiB audio:1875KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:10.00 bitrate=N/A speed= 139x elapsed=0:00:00.07    \n"
+  },
+  "20": {
+    "normalization_input": {
+      "input_i": "-23.54",
+      "input_tp": "-11.53",
+      "input_lra": "3.30",
+      "input_thresh": "-33.75",
+      "output_i": "-16.12",
+      "output_tp": "-4.45",
+      "output_lra": "1.20",
+      "output_thresh": "-26.23",
+      "normalization_type": "dynamic",
+      "target_offset": "0.12"
+    },
+    "probe": {
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "pcm_s24le",
+          "codec_long_name": "PCM signed 24-bit little-endian",
+          "codec_type": "audio",
+          "codec_tag_string": "[1][0][0][0]",
+          "codec_tag": "0x0001",
+          "sample_fmt": "s32",
+          "sample_rate": "48000",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "bits_per_sample": 24,
+          "initial_padding": 0,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "duration_ts": 960000,
+          "duration": "20.000000",
+          "bit_rate": "2304000",
+          "bits_per_raw_sample": "24",
+          "disposition": {
+            "default": 0,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          }
+        }
+      ],
+      "format": {
+        "filename": "/Users/ohong/dev/board-meeting/teaser-video/motion-video/openai-pivot-2026-09-05/public/audio/mix-20.wav",
+        "nb_streams": 1,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "wav",
+        "format_long_name": "WAV / WAVE (Waveform Audio)",
+        "duration": "20.000000",
+        "size": "5760102",
+        "bit_rate": "2304040",
+        "probe_score": 99,
+        "tags": {
+          "encoder": "Lavf62.12.102"
+        }
+      }
+    },
+    "samples_per_channel": 960000,
+    "sample_peak_dbfs": -3.988603353500366,
+    "clipped_samples": 0,
+    "last_50ms_rms_dbfs": -66.81805419921875,
+    "stereo_correlation": 0.935657098823415,
+    "mono_rms_dbfs": -18.36168670654297,
+    "ebur128_summary": "Summary:\n\n  Integrated loudness:\n    I:         -15.8 LUFS\n    Threshold: -25.9 LUFS\n\n  Loudness range:\n    LRA:         1.4 LU\n    Threshold: -35.8 LUFS\n    LRA low:   -16.5 LUFS\n    LRA high:  -15.1 LUFS\n\n  True peak:\n    Peak:       -4.0 dBFS\n[out#0/null @ 0x79be83c180] video:0KiB audio:3750KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:20.00 bitrate=N/A speed= 113x elapsed=0:00:00.17    \n"
+  },
+  "30": {
+    "normalization_input": {
+      "input_i": "-23.56",
+      "input_tp": "-12.82",
+      "input_lra": "2.00",
+      "input_thresh": "-33.73",
+      "output_i": "-16.09",
+      "output_tp": "-5.50",
+      "output_lra": "1.40",
+      "output_thresh": "-26.19",
+      "normalization_type": "dynamic",
+      "target_offset": "0.09"
+    },
+    "probe": {
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "pcm_s24le",
+          "codec_long_name": "PCM signed 24-bit little-endian",
+          "codec_type": "audio",
+          "codec_tag_string": "[1][0][0][0]",
+          "codec_tag": "0x0001",
+          "sample_fmt": "s32",
+          "sample_rate": "48000",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "bits_per_sample": 24,
+          "initial_padding": 0,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "duration_ts": 1440000,
+          "duration": "30.000000",
+          "bit_rate": "2304000",
+          "bits_per_raw_sample": "24",
+          "disposition": {
+            "default": 0,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          }
+        }
+      ],
+      "format": {
+        "filename": "/Users/ohong/dev/board-meeting/teaser-video/motion-video/openai-pivot-2026-09-05/public/audio/mix-30.wav",
+        "nb_streams": 1,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "wav",
+        "format_long_name": "WAV / WAVE (Waveform Audio)",
+        "duration": "30.000000",
+        "size": "8640102",
+        "bit_rate": "2304027",
+        "probe_score": 99,
+        "tags": {
+          "encoder": "Lavf62.12.102"
+        }
+      }
+    },
+    "samples_per_channel": 1440000,
+    "sample_peak_dbfs": -5.261682510375977,
+    "clipped_samples": 0,
+    "last_50ms_rms_dbfs": -77.80001831054688,
+    "stereo_correlation": 0.935684664554889,
+    "mono_rms_dbfs": -18.415786743164062,
+    "ebur128_summary": "Summary:\n\n  Integrated loudness:\n    I:         -15.9 LUFS\n    Threshold: -26.0 LUFS\n\n  Loudness range:\n    LRA:         1.5 LU\n    Threshold: -35.9 LUFS\n    LRA low:   -16.7 LUFS\n    LRA high:  -15.2 LUFS\n\n  True peak:\n    Peak:       -5.3 dBFS\n[out#0/null @ 0x7976c50180] video:0KiB audio:5625KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:30.00 bitrate=N/A speed= 296x elapsed=0:00:00.10    \n"
+  }
+}

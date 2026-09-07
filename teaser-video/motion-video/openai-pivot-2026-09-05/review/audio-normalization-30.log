@@ -1,0 +1,28 @@
+[aist#0:0/pcm_s16le @ 0x7939008180] Guessed Channel Layout: stereo
+Input #0, wav, from '/Users/ohong/dev/board-meeting/teaser-video/motion-video/openai-pivot-2026-09-05/audio-source/premaster-30.wav':
+  Duration: 00:00:30.00, bitrate: 1536 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s16, 1536 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (pcm_s16le (native) -> pcm_s24le (native))
+Press [q] to stop, [?] for help
+Output #0, wav, to '/Users/ohong/dev/board-meeting/teaser-video/motion-video/openai-pivot-2026-09-05/public/audio/mix-30.wav':
+  Metadata:
+    ISFT            : Lavf62.12.102
+  Stream #0:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s
+    Metadata:
+      encoder         : Lavc62.28.102 pcm_s24le
+[Parsed_loudnorm_0 @ 0x7939018900] 
+{
+	"input_i" : "-23.42",
+	"input_tp" : "-12.82",
+	"input_lra" : "1.40",
+	"input_thresh" : "-33.53",
+	"output_i" : "-15.88",
+	"output_tp" : "-5.26",
+	"output_lra" : "1.40",
+	"output_thresh" : "-25.98",
+	"normalization_type" : "linear",
+	"target_offset" : "-0.12"
+}
+[out#0/wav @ 0x7939018180] video:0KiB audio:8438KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.001181%
+size=    8438KiB time=00:00:30.00 bitrate=2304.0kbits/s speed= 387x elapsed=0:00:00.07    

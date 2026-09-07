@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+.cache/
+.DS_Store
+renders/*.mp4
+renders/*.log
+public/audio/*.wav

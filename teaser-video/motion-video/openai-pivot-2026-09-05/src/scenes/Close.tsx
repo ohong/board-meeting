@@ -1,0 +1,3 @@
+import React from 'react';
+import {BrandMark,Reveal,blue} from '../design';
+export function Close(){return <><div style={{position:'absolute',left:0,right:0,top:296,display:'flex',flexDirection:'column',alignItems:'center'}}><div style={{display:'flex',alignItems:'center',gap:24,fontSize:156,letterSpacing:-8,fontWeight:500}}><BrandMark size={113}/><Reveal>Boardroom</Reveal></div><Reveal delay={4} style={{fontSize:58,letterSpacing:-1.9,marginTop:27}}>Your board. Your call.</Reveal><div style={{marginTop:66,fontSize:48,color:blue,letterSpacing:-.7}}>boardmeet.ing <span style={{marginLeft:14}}>↗</span></div></div></>}

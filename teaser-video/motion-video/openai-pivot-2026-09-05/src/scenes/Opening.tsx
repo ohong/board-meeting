@@ -1,0 +1,3 @@
+import React from 'react';
+import {CornerBrand,Disclosure,Reveal,blue} from '../design';
+export function Opening({short=false}:{short?:boolean}){return <><CornerBrand/><Disclosure opening/><div style={{position:'absolute',left:170,top:340,fontSize:short?139:143,letterSpacing:-8,lineHeight:1.08,fontWeight:500}}>{short?<><Reveal>OpenAI shipped</Reveal><Reveal delay={5}>your core feature.</Reveal></>:<><Reveal>OpenAI just shipped</Reveal><Reveal delay={5}><span style={{color:blue}}>80%</span> of your product.</Reveal></>}</div><div style={{position:'absolute',left:177,top:747,width:84,height:5,borderRadius:3,background:blue}}/></>}

@@ -1,0 +1,1 @@
+{"text": " a golden retrieter.", "segments": [{"id": 0, "seek": 0, "start": 0.0, "end": 3.4, "text": " a golden retrieter.", "tokens": [50363, 257, 10861, 37715, 2357, 13, 50533], "temperature": 0.2, "avg_logprob": -0.8110784292221069, "compression_ratio": 0.7037037037037037, "no_speech_prob": 0.1472867876291275}], "language": "en"}

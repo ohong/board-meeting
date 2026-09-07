@@ -1,0 +1,1 @@
+{"text": " Please sit down. Welcome everyone.", "segments": [{"id": 0, "seek": 0, "start": 0.0, "end": 11.88, "text": " Please sit down. Welcome everyone.", "tokens": [50363, 4222, 1650, 866, 13, 19134, 2506, 13, 50957], "temperature": 0.2, "avg_logprob": -0.5045619487762452, "compression_ratio": 0.8095238095238095, "no_speech_prob": 0.02288130298256874}], "language": "en"}

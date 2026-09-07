@@ -1,0 +1,39 @@
+{
+  "passed": false,
+  "durationSeconds": 68.587,
+  "expectedDirectorPlaybackSeconds": 69.625,
+  "streams": {
+    "audio": {
+      "codec": "opus",
+      "present": true,
+      "durationSeconds": 68.579
+    },
+    "video": {
+      "codec": "vp9",
+      "present": true,
+      "width": 1344,
+      "height": 768,
+      "firstPacketSeconds": 7.979,
+      "streamStartSeconds": 7.958,
+      "streamDurationSeconds": 60.667,
+      "contentDurationPassed": false
+    }
+  },
+  "generation": {
+    "chunkCount": 8,
+    "uniquePromptVersions": [1, 2, 3, 4, 5, 6, 7, 8],
+    "streamExhaustedReason": "stopped"
+  },
+  "checks": {
+    "ffmpegFullDecode": "passed",
+    "openingFrameDecoded": true,
+    "frameAt60SecondsDecoded": true,
+    "frameAt68SecondsDecoded": true,
+    "finalAudioSilenceSeconds": 0.508
+  },
+  "sha256": {
+    "raw": "6b79c53197c1c593426cece13161cbed572bf06fdc6c47b87b7e9b080eb4b6af",
+    "playable": "41ff0ec3d72ab78a45a572d3f7d23c866bd7c3cc245da7eee39c449de2341a07"
+  },
+  "failure": "Container duration included about eight seconds of initial audio before the first video packet. The actual video span was only 60.667 seconds, and ASR ended on cue 7; cue 8 was generated but stopped before playback completed."
+}

@@ -1,0 +1,12 @@
+{
+  "chunks": 73,
+  "mimeType": "video/webm;codecs=vp9,opus",
+  "reason": "all_tracks_ended",
+  "stoppedAt": "2026-09-05T00:52:15.557Z",
+  "bytes": 22855302,
+  "completedAt": "2026-09-05T00:52:15.612Z",
+  "rawPath": "director-boardroom.raw.webm",
+  "playablePath": "director-boardroom.webm",
+  "playableBytes": 22854838,
+  "remux": "ffmpeg stream copy"
+}

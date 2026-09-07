@@ -1,0 +1,83 @@
+{
+  "model": "minimax/h3-max/director",
+  "references": [
+    {
+      "person": "Doug Leone",
+      "path": "teaser-video/headshots/doug.jpeg",
+      "sha256": "c850ce3b0bce23a04ae1855f2e89aa822e46ad1ee821fe005c9eb2cfbf123f9f"
+    },
+    {
+      "person": "Daniel Ek",
+      "path": "teaser-video/headshots/daniel.jpeg",
+      "sha256": "40b0d574a0d285daf2a7d50d31fa707636d7b8a299fd5dae8de8dea769f8a2de"
+    },
+    {
+      "person": "Tobi Lutke",
+      "path": "teaser-video/headshots/tobi.jpeg",
+      "sha256": "10590c997ce8517ed35b67e9a9077a366d66c47d39e5780bf4fe83eef30ad1fc"
+    },
+    {
+      "person": "Brian Armstrong",
+      "path": "teaser-video/headshots/brian.jpeg",
+      "sha256": "9b5176ba52b5e57c47d93ab378008ae3eb96edf45cec03cdeecec36fb626f546"
+    },
+    {
+      "person": "Marc Andreessen",
+      "path": "teaser-video/headshots/marc.jpeg",
+      "sha256": "4e4adfdc325c757624e37d82831a45450e558a25e7ad766c656692c90c9424da"
+    },
+    {
+      "person": "Dana White",
+      "path": "teaser-video/headshots/dana.jpeg",
+      "sha256": "13428c977401523e256ef63160a0850f1c455ab959f2aaebe25f173f49ca28de"
+    },
+    {
+      "person": "Sam Altman",
+      "path": "teaser-video/headshots/sam.jpeg",
+      "sha256": "50da3d804cb70821fb15969b5fead7fa2092a96a6c01a922720831720448fd1f"
+    }
+  ],
+  "opening_frame": "starting-frame.png",
+  "opening_frame_sha256": "ea5e650e87553c8c20020cd97c73289e92b857f66171ec71a7ad2d61bd626e71",
+  "source_screenplay": "../margin-call-screenplay/screenplay.md",
+  "spoken_address": "Mr. Leone",
+  "cues_file": "cues-v2.json",
+  "cues_count": 8,
+  "target_generated_seconds": 69.5,
+  "resolution": "768p",
+  "aspect_ratio": "16:9",
+  "status": "complete; MP4 decoded, monochrome frames checked, all eight cues recovered by independent ASR",
+  "selected_run": "runs/2026-09-05T00-50-48.046Z",
+  "actual_cue_versions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "dialogue_cue_count": 8,
+  "silent_hold_cue_count": 1,
+  "final_file": "boardroom-mr-leone-director-final.mp4",
+  "final_duration_seconds": 71.508,
+  "final_video_seconds": 71.5,
+  "final_video_size": [
+    1344,
+    756
+  ],
+  "final_video_fps": 24,
+  "final_audio_codec": "AAC",
+  "final_audio_channels": 1,
+  "final_audio_sample_rate": 48000,
+  "raw_first_video_packet_seconds": 8.319,
+  "final_sha256": "3432f6dcbf6986c5c18d0ecc2c073287f6d3070f2b66e758057f38dcd08e7587",
+  "fal_sessions_attempted": 3,
+  "fal_sessions_with_generated_video": 2,
+  "known_visual_limitations": [
+    "Facial drift remains, notably Doug Leone losing glasses later in the take.",
+    "Exact lip sync and speaker-by-speaker attribution are not independently verified."
+  ]
+}

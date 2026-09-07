@@ -1,0 +1,35 @@
+[in#0/matroska,webm @ 0x7b3ec18000] Could not find codec parameters for stream 1 (Video: vp9, none, 1344x768): unspecified pixel format
+Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+Input #0, matroska,webm, from 'teaser-video/director-boardroom-v1/runs/2026-09-05T00-50-48.046Z/director-boardroom.webm':
+  Metadata:
+    ENCODER         : Lavf62.12.102
+  Duration: 00:01:20.06, start: 0.000000, bitrate: 2283 kb/s
+  Stream #0:0(eng): Audio: opus, 48000 Hz, mono, fltp (default)
+    Metadata:
+      DURATION        : 00:01:20.059000000
+  Stream #0:1(eng): Video: vp9, none, 1344x768, SAR 1:1 DAR 7:4, 1k fps, 1k tbr, 1k tbn (default)
+    Metadata:
+      ALPHA_MODE      : 1
+      DURATION        : 00:01:20.000000000
+[Parsed_volumedetect_0 @ 0x7b3f0146c0] n_samples: 0
+Stream mapping:
+  Stream #0:0 -> #0:0 (opus (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf62.12.102
+  Stream #0:0(eng): Audio: pcm_s16le, 48000 Hz, mono, s16, 768 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.28.102 pcm_s16le
+      DURATION        : 00:01:20.059000000
+[Parsed_volumedetect_0 @ 0x7b3f014b40] n_samples: 3841920
+[Parsed_volumedetect_0 @ 0x7b3f014b40] mean_volume: -28.6 dB
+[Parsed_volumedetect_0 @ 0x7b3f014b40] max_volume: -5.9 dB
+[Parsed_volumedetect_0 @ 0x7b3f014b40] histogram_5db: 4
+[Parsed_volumedetect_0 @ 0x7b3f014b40] histogram_6db: 57
+[Parsed_volumedetect_0 @ 0x7b3f014b40] histogram_7db: 275
+[Parsed_volumedetect_0 @ 0x7b3f014b40] histogram_8db: 908
+[Parsed_volumedetect_0 @ 0x7b3f014b40] histogram_9db: 1590
+[Parsed_volumedetect_0 @ 0x7b3f014b40] histogram_10db: 2708
+[out#0/null @ 0x7b3f014480] video:0KiB audio:7504KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:01:20.05 bitrate=N/A speed=1.15e+03x elapsed=0:00:00.06    

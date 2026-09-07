@@ -1,0 +1,19 @@
+{
+  "aspectRatio": "16:9",
+  "cueCount": 8,
+  "durationSafetyStopSeconds": 70,
+  "image": {
+    "bytes": 1976224,
+    "path": "/Users/ohong/dev/board-meeting/teaser-video/director-boardroom-v1/starting-frame.png",
+    "source": "local-file",
+    "type": "image/png"
+  },
+  "memory": 12,
+  "model": "minimax/h3-max/director",
+  "resolution": "768p",
+  "seed": null,
+  "startedAt": "2026-09-05T00:40:47.499Z",
+  "error": "page.evaluate: Error: control data channel closed or errored — SCTP died while ICE may still say connected\n    at Object.<anonymous> (http://127.0.0.1:55152/director-client.js:4852:35)\n    at Generator.next (<anonymous>)\n    at http://127.0.0.1:55152/director-client.js:3975:73\n    at new Promise (<anonymous>)\n    at __awaiter (http://127.0.0.1:55152/director-client.js:3957:16)\n    at Object.fail (http://127.0.0.1:55152/director-client.js:4847:46)\n    at RTCDataChannel.channelDied (http://127.0.0.1:55152/director-client.js:6237:30)",
+  "failedAt": "2026-09-05T00:41:39.015Z",
+  "status": "failed"
+}

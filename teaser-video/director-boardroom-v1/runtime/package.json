@@ -1,0 +1,16 @@
+{
+  "name": "boardroom-director-capture-runtime",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "capture": "node ./run-director.mjs",
+    "check": "node --check ./run-director.mjs && node --check ./server.mjs && node --check ./public/director-client.js && node ./run-director.mjs --self-test"
+  },
+  "dependencies": {
+    "@fal-ai/client": "1.11.0-alpha.2",
+    "@fal-ai/server-proxy": "1.3.0-alpha.0",
+    "esbuild": "0.25.9",
+    "playwright-core": "1.58.2"
+  }
+}

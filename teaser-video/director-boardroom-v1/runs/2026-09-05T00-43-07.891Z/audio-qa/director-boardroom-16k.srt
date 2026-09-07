@@ -1,0 +1,24 @@
+1
+00:00:00,000 --> 00:00:12,680
+Please sit down.
+
+2
+00:00:12,680 --> 00:00:19,680
+Welcome, everyone.
+
+3
+00:00:19,680 --> 00:00:26,920
+I must apologize for bringing you all here at such an uncommon hour.
+
+4
+00:00:26,920 --> 00:00:30,120
+But from what I've been told,
+
+5
+00:00:57,920 --> 00:01:03,920
+That's Sam Altman right here.
+
+6
+00:01:03,920 --> 00:01:07,920
+Sam, tell me what you think is going on here.
+

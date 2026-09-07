@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Boardroom Director Capture</title>
+    <style>
+      html, body { height: 100%; margin: 0; background: #0a0a0a; color: #eee; font: 14px system-ui, sans-serif; }
+      body { display: grid; grid-template-rows: 1fr auto; }
+      video { width: 100%; height: 100%; object-fit: contain; background: #000; }
+      #status { padding: 10px 14px; border-top: 1px solid #333; }
+    </style>
+  </head>
+  <body>
+    <video id="output" autoplay playsinline></video>
+    <div id="status">Waiting for the local runner.</div>
+    <script src="/director-client.js"></script>
+  </body>
+</html>

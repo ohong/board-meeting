@@ -1,0 +1,27 @@
+{
+  "aspectRatio": "16:9",
+  "cueCount": 8,
+  "durationSafetyStopSeconds": 70,
+  "image": {
+    "bytes": 1976224,
+    "path": "/Users/ohong/dev/board-meeting/teaser-video/director-boardroom-v1/starting-frame.png",
+    "source": "local-file",
+    "type": "image/png"
+  },
+  "memory": 12,
+  "model": "minimax/h3-max/director",
+  "resolution": "768p",
+  "seed": null,
+  "startedAt": "2026-09-05T00:43:09.531Z",
+  "status": "failed_final_cue_timing",
+  "completedAt": "2026-09-05T00:46:10Z",
+  "result": {
+    "chunks": 8,
+    "uniquePromptVersions": 8,
+    "streamExhaustedReason": "stopped",
+    "terminalTransportCloseElapsedMs": 72705
+  },
+  "recording": "director-boardroom.webm",
+  "rawRecording": "director-boardroom.partial.webm",
+  "verification": "verification.json"
+}

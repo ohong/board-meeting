@@ -1,0 +1,73 @@
+[in#0/matroska,webm @ 0x7582c18000] Could not find codec parameters for stream 1 (Video: vp9, none, 1344x768): unspecified pixel format
+Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+Input #0, matroska,webm, from 'teaser-video/director-boardroom-v1/runs/2026-09-05T00-43-07.891Z/director-boardroom.webm':
+  Metadata:
+    ENCODER         : Lavf62.12.102
+  Duration: 00:01:08.59, start: 0.000000, bitrate: 2203 kb/s
+  Stream #0:0(eng): Audio: opus, 48000 Hz, mono, fltp (default)
+    Metadata:
+      DURATION        : 00:01:08.579000000
+  Stream #0:1(eng): Video: vp9, none, 1344x768, SAR 1:1 DAR 7:4, 1k fps, 1k tbr, 1k tbn (default)
+    Metadata:
+      ALPHA_MODE      : 1
+      DURATION        : 00:01:08.587000000
+Stream mapping:
+  Stream #0:1 -> #0:0 (vp9 (native) -> wrapped_avframe (native))
+  Stream #0:0 -> #0:1 (opus (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: -0.0005
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf62.12.102
+  Stream #0:0(eng): Video: wrapped_avframe, yuv420p(tv, smpte170m/unknown/unknown, progressive), 1344x768 [SAR 1:1 DAR 7:4], q=2-31, 200 kb/s, 1k fps, 1k tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.102 wrapped_avframe
+      ALPHA_MODE      : 1
+      DURATION        : 00:01:08.587000000
+  Stream #0:1(eng): Audio: pcm_s16le, 48000 Hz, mono, s16, 768 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.28.102 pcm_s16le
+      DURATION        : 00:01:08.579000000
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 9.354729 | silence_duration: 9.355229
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 9.360583
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 9.814125 | silence_duration: 0.453542
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 10.330979
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 16.569854 | silence_duration: 6.238875
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 17.434188
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 19.700708 | silence_duration: 2.266521
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 20.977562
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 21.366958 | silence_duration: 0.389396
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 24.679125
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 26.766187 | silence_duration: 2.087063
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 28.637271
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 30.053604 | silence_duration: 1.416333
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 32.345458
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 35.313396 | silence_duration: 2.967938
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 38.8295
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 40.318042 | silence_duration: 1.488542
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 40.605
+frame=  768 fps=0.0 q=-0.0 size=N/A time=00:00:40.28 bitrate=N/A speed=79.7x elapsed=0:00:00.50    [Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 42.419271 | silence_duration: 1.814271
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 43.163604
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 44.003646 | silence_duration: 0.840042
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 47.811354
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 48.441812 | silence_duration: 0.630458
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 48.80375
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 50.516083 | silence_duration: 1.712333
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 51.503187
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 52.277771 | silence_duration: 0.774583
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 52.327958
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 53.348958 | silence_duration: 1.021
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 55.364604
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 58.163375 | silence_duration: 2.798771
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 59.505729
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 60.818604 | silence_duration: 1.312875
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 60.822167
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 62.097083 | silence_duration: 1.274917
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 62.636917
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 64.304312 | silence_duration: 1.667396
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 64.724563
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 66.280354 | silence_duration: 1.555792
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_start: 68.041438
+[Parsed_silencedetect_0 @ 0x7582c0d800] silence_end: 68.579 | silence_duration: 0.537562
+[out#0/null @ 0x7582c0cb40] video:600KiB audio:6429KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 1448 fps=0.0 q=-0.0 Lsize=N/A time=00:01:08.57 bitrate=N/A speed=69.5x elapsed=0:00:00.98    

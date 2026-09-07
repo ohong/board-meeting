@@ -1,0 +1,26 @@
+[in#0/matroska,webm @ 0x7cb2c18000] Could not find codec parameters for stream 1 (Video: vp9, none, 1344x768): unspecified pixel format
+Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options
+Input #0, matroska,webm, from 'teaser-video/director-boardroom-v1/runs/2026-09-05T00-43-07.891Z/director-boardroom.webm':
+  Metadata:
+    ENCODER         : Lavf62.12.102
+  Duration: 00:01:08.59, start: 0.000000, bitrate: 2203 kb/s
+  Stream #0:0(eng): Audio: opus, 48000 Hz, mono, fltp (default)
+    Metadata:
+      DURATION        : 00:01:08.579000000
+  Stream #0:1(eng): Video: vp9, none, 1344x768, SAR 1:1 DAR 7:4, 1k fps, 1k tbr, 1k tbn (default)
+    Metadata:
+      ALPHA_MODE      : 1
+      DURATION        : 00:01:08.587000000
+Stream mapping:
+  Stream #0:1 -> #0:0 (vp9 (native) -> wrapped_avframe (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf62.12.102
+  Stream #0:0(eng): Video: wrapped_avframe, yuv420p(tv, smpte170m/unknown/unknown, progressive), 1344x768 [SAR 1:1 DAR 7:4], q=2-31, 200 kb/s, 1k fps, 1k tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.102 wrapped_avframe
+      ALPHA_MODE      : 1
+      DURATION        : 00:01:08.587000000
+frame=  825 fps=0.0 q=-0.0 size=N/A time=00:00:42.61 bitrate=N/A speed=84.7x elapsed=0:00:00.50    [out#0/null @ 0x7cb2c0cb40] video:600KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 1448 fps=0.0 q=-0.0 Lsize=N/A time=00:01:08.58 bitrate=N/A speed=  73x elapsed=0:00:00.94    

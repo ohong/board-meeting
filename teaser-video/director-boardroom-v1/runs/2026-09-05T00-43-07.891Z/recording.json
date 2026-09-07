@@ -1,0 +1,11 @@
+{
+  "source": "Chrome MediaRecorder incremental WebM",
+  "rawPath": "director-boardroom.partial.webm",
+  "playablePath": "director-boardroom.webm",
+  "rawBytes": 18887836,
+  "playableBytes": 18887511,
+  "mimeType": "video/webm;codecs=vp9,opus",
+  "durationSeconds": 68.587,
+  "remux": "ffmpeg stream copy after fal closed SCTP immediately following stream_exhausted",
+  "recoveredAt": "2026-09-05T00:46:10Z"
+}

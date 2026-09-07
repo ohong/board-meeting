@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "durationSeconds": 80.059,
+  "firstVideoPacketSeconds": 8.319,
+  "videoContentSeconds": 71.74,
+  "checks": {
+    "audio": true,
+    "containerDuration": true,
+    "video": true,
+    "videoContentDuration": true,
+    "ffmpegFullDecode": true,
+    "frameAt69SecondsDecoded": true,
+    "frameAt76SecondsDecoded": true,
+    "cue8AsrPresent": true
+  },
+  "streams": {
+    "audioCodec": "opus",
+    "videoCodec": "vp9",
+    "width": 1344,
+    "height": 768
+  },
+  "generation": {
+    "dialogueCueCount": 8,
+    "holdPromptVersion": 9,
+    "chunkCount": 9,
+    "stopElapsedMs": 84039,
+    "streamExhaustedReason": "stopped"
+  },
+  "sha256": {
+    "raw": "7593908cc03e65e2f03bb968ff8f4dbd6b30d4214dd5ced02d58a1dd91eb3ae0",
+    "playable": "02c6e5b1a0b84c89636de03bd3234313bd5f5295033eb9d1880eb9726e2c74c5"
+  },
+  "tailAsr": {
+    "model": "Whisper base.en",
+    "source": "audio-qa/tail-58s.wav",
+    "result": "Cue 8 is present through the closing golden retriever phrase; ASR rendered retriever as retrieter."
+  },
+  "contentReviewBoundary": "Technical checks and ASR establish that cue 8 is present. Speaker identity, delivery quality, and exact visual continuity still require human review."
+}

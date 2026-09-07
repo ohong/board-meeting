@@ -1,0 +1,34 @@
+{
+  "requestId": "01a06e66-1bd6-7f83-b87f-81d6e50ca485",
+  "model": "minimax/h3-max/image-to-video",
+  "status": "COMPLETED",
+  "statusUrl": "https://queue.fal.run/minimax/h3-max/requests/01a06e66-1bd6-7f83-b87f-81d6e50ca485/status",
+  "responseUrl": "https://queue.fal.run/minimax/h3-max/requests/01a06e66-1bd6-7f83-b87f-81d6e50ca485",
+  "output": "/Users/ohong/dev/board-meeting/teaser-video/fal-boardroom-discussion/boardroom-discussion-raw.mp4",
+  "submittedAt": "2026-09-04T21:49:40.796Z",
+  "input": {
+    "image": {
+      "bytes": 2034430,
+      "contentType": "image/png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/fal-boardroom-discussion/starting-frame.png",
+      "source": "local-file"
+    },
+    "prompt": "A continuous ten-second cinematic shot of an ACTIVE board meeting, strictly FIRST-PERSON POV from the seated viewer at the near end of this conference table. Preserve all SEVEN distinct men from the starting image, their exact faces, glasses, hair, clothing, seating positions, and the room; never merge their similar faces. The viewer is the eighth participant. All seven stay in the shot. Pure neutral black-and-white cinematography, natural window light, realistic skin texture, intimate conversational distance.\n\nThe discussion is already underway. Use three distinct, natural adult male voices for this fictional dialogue, at normal conversational volume, clearly intelligible English, with visible mouth movements synchronized to the actual speaker. This is audible diegetic dialogue in the room, NOT a voice-over.\n\n0.2–3.3 seconds: the clean-shaven bald man in the light button-up shirt and thin rectangular glasses at the NEAR LEFT speaks with calm conviction: \"Let's test it with ten customers.\" He makes an open-palm gesture toward the group, then settles his hand beside his notebook.\n3.4–5.8 seconds: the younger man with short tousled dark hair and a dark crewneck sweater at the NEAR RIGHT leans forward and replies, curious but challenging: \"Only if they come back.\" He gives a small precise hand gesture to emphasize his point.\n6.0–9.1 seconds: the bald man with angular dark glasses and a black zip jacket at the FAR END CENTER adds, decisive and pragmatic: \"Then we measure retention first.\" He briefly raises one finger and looks between the first two speakers.\nFinish with a small natural beat of group agreement, a nod and a soft nonverbal murmur, never cutting off speech.\n\nThroughout, the other four board members turn toward the current speaker, react thoughtfully, nod or lean forward, and one quietly marks a note. Keep gestures staggered, confident, human and anatomically plausible. Give the viewer a gentle seated head turn following the discussion from left to right and back toward center, with slight natural parallax, preserving the wide view of all seven. No camera orbit, no third-person shot, no cuts, no sudden zoom or scene change.\n\nSOUND IS ESSENTIAL: three clear conversational voices with subtle boardroom reverberation and spatial placement corresponding to each speaker, quiet room tone, faint paper rustle and pen contact under the dialogue. Voice levels must remain well above room noise. No music, no narration, no subtitles, no captions, no logos, no on-screen text. Maintain black and white for the entire shot.",
+    "duration": 10,
+    "resolution": "768P",
+    "promptExpansionMode": "balanced",
+    "safetyChecker": true
+  },
+  "completedAt": "2026-09-04T21:49:59.654Z",
+  "bytes": 14219222,
+  "video": {
+    "url": "https://v3b.fal.media/files/b/0aa91fb2/DhaJJQSeRLx30_S_BO0Jb_minimax-h3.mp4",
+    "content_type": "video/mp4",
+    "file_name": "DhaJJQSeRLx30_S_BO0Jb_minimax-h3.mp4",
+    "file_size": 14219222
+  },
+  "expandedPrompt": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] This is a cinematic, live-action shot in pure neutral black-and-white cinematography. The scene opens as a first-person POV from a seated participant at the near end of a long, dark wood conference table, anchoring the composition on <Picture 1>. Seven distinct men are seated around the table: S1 (clean-shaven bald man, light button-up shirt, thin rectangular glasses) at the near left; S2 (bald man with a beard, black polo) to his right; S3 (bald man, light denim jacket, glasses) next to him; S4 (bald man, dark zip jacket, angular dark glasses) at the far end center; S5 (bald man, dark crewneck sweater over a white shirt) to the right of center; S6 (bald man, black polo) further right; and S7 (younger man, short tousled dark hair, dark crewneck sweater) at the near right. The room is illuminated by natural window light from the left, creating realistic skin textures and deep contrast. The camera remains a Static Shot in POV, but implements a gentle seated head turn, panning slowly from left to right and back to center with slight natural parallax. From 00:00.200 to 00:03.300, S1 speaks with calm conviction, his lips synchronized to the dialogue <d>[English] Let's test it with ten customers.</d> as he makes an open-palm gesture toward the group before settling his hand beside his notebook. From 00:03.400 to 00:05.800, the POV shifts toward S7, who leans forward with a curious, challenging expression, his lips synchronized to <d>[English] Only if they come back.</d> while giving a small, precise hand gesture. From 00:06.000 to 00:09.100, the POV turns toward S4 at the far end, who speaks decisively, his lips synchronized to <d>[English] Then we measure retention first.</d> as he briefly raises one finger and glances between S1 and S7. Throughout the ten seconds, the other board members react naturally: S2 and S3 nod thoughtfully, S5 leans forward, and S6 quietly marks a note in his notebook. The shot ends with a natural beat of group agreement, characterized by subtle nods and soft nonverbal murmurs.\n\noverall_soundscape: The soundscape features three distinct adult male voices with natural boardroom reverberation and spatial positioning relative to the POV viewer. Background elements include a quiet room tone, the faint rustle of paper, and the rhythmic clicking of a pen contacting the table surface. The dialogue is clear and prominent, well above the ambient noise.\n\nnon_diegetic_music: N/A",
+  "timings": {
+    "inference": 7.992987347010057
+  }
+}

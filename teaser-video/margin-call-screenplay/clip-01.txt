@@ -1,0 +1,27 @@
+Create a photorealistic fictional cinematic reenactment, using the supplied starting image as the authoritative source for faces, room geometry, wardrobe and seating. It depicts seven named people performing fictional screenplay roles, not an actual recorded meeting.
+
+Visual continuity: neutral BLACK AND WHITE, 16:9 landscape, before dawn in a large executive boardroom with city lights behind glass. A long straight-sided rectangular polished wood table, approximately six metres long and two metres wide. Individual leather executive chairs have generous elbow room and visible gaps, approximately 1.2 metres between adjacent chair centres. Keep this spacious geometry. Thin reports, pens and water glasses are placed separately in front of each person.
+
+The viewer is an unseen eighth participant at the near head of the table. Doug Leone occupies the far head. On the viewer's LEFT, from near to far: Daniel Ek, Dana White, Marc Andreessen. On the viewer's RIGHT, from near to far: Sam Altman, Tobi Lutke, Brian Armstrong. Exactly seven visible people; do not exchange their seats or faces. Keep their distinctive facial proportions, age, hair, beard and eyewear from the supplied image. Clothes match the portrait-derived starting image.
+
+Camera: stationary first-person POV at seated eye height, looking down the table. Only extremely subtle natural head movement. Preserve natural perspective and the original framing. Do not cut, orbit, zoom or cross the table within this segment. The viewer's report is just visible at the bottom edge.
+
+Performance: restrained, natural, serious. Small glances, breaths and pauses carry the tension. Listeners follow whoever is speaking; they do not all stare into the lens or gesture simultaneously. No caricature, broad smiles or melodramatic anger.
+
+Native audio: clearly intelligible English dialogue, natural synchronized lip movement, subtle room reverberation, faint ventilation, quiet paper and leather sounds. Doug has a measured, slightly gravelly lower male register; Marc a warm, rounded middle male register; Sam a lighter, thoughtful middle male register. These are consistent invented dramatic voices. No narration, music, subtitles, logos, watermarks or invented extra dialogue. Only the designated speaker moves his lips for each line. Finish each line inside its stated interval and preserve the pauses. Dialogue is specified below in quotation marks.
+
+Generate exactly 15 seconds. This is one continuous segment of the same meeting.
+
+SEGMENT 1 OF 4: THE ROOM SETTLES.
+The timing below is LOCAL to this 15-second segment.
+
+STARTING STATE: Doug is standing immediately behind his chair at the far head, having just reached it. The other six are seated but beginning to rise. The viewer remains seated.
+
+0.0-2.5 seconds: Doug reaches the far head chair and lifts a small open palm as the other six begin to rise.
+2.5-3.8: Doug says, "Please sit down."
+3.8-7.0: The other six settle as Doug sits. Marc squares his report; Dana eases back; Daniel puts his pen down; Brian watches Doug; Tobi glances toward Sam, whose hand remains on his report. Quiet leather creaks.
+7.0-14.4: Doug says, "Welcome, everyone. I must apologize for bringing you all here at such an uncommon hour." Calm, controlled delivery.
+14.4-15.0: Doug takes in the room. Hold the image, with no fade or cut.
+
+ENDING STATE: All seven seated. Doug's hands rest near his report. Daniel's pen is down. Every chair retains its original spacing.
+

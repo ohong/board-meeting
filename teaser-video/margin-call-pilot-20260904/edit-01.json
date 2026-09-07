@@ -1,0 +1,68 @@
+{
+  "title": "Please Sit Down",
+  "description": "AI-generated fictional homage to Margin Call (2011)",
+  "clips": [
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-doors-02.mp4",
+      "in": 0.1,
+      "out": 3.6,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-chair-01.mp4",
+      "in": 0,
+      "out": 5.8,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-welcome-01.mp4",
+      "in": 0.5,
+      "out": 13.5,
+      "gain_db": -0.9
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-report-01.mp4",
+      "in": 0.0,
+      "out": 4.7,
+      "gain_db": 0.4
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-interruption-01.mp4",
+      "in": 0.68,
+      "out": 11.35,
+      "gain_db": -1.2
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-analyst-01.mp4",
+      "in": 0,
+      "out": 2.1,
+      "gain_db": 1.0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-analyst-01.mp4",
+      "in": 3.65,
+      "out": 4.95,
+      "gain_db": 1.0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-simple-01.mp4",
+      "in": 0.25,
+      "out": 9.95,
+      "gain_db": 0.5
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-simple-01.mp4",
+      "in": 4.35,
+      "out": 5.15,
+      "gain_db": -0.2,
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-closing-01.mp4",
+      "audio_in": 5.6
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-closing-01.mp4",
+      "in": 0.3,
+      "out": 7.0,
+      "gain_db": -0.2
+    }
+  ]
+}

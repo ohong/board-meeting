@@ -1,0 +1,131 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "h3-closing-01",
+  "config": {
+    "shot_id": "h3-closing-01",
+    "prompt": "A fictional cinematic performance by Doug Leone in a homage to the boardroom scene from Margin Call (2011). Image 1 is the original identity photograph of Doug Leone: preserve his face, thin rectangular eyeglasses, bald head, age and facial proportions. Image 2 is the starting composition, wardrobe, lighting and room: use this frame as the visual anchor throughout. One continuous eight-second color shot, restrained slow push-in, no cuts. Doug sits at the head of the dark mahogany boardroom table in a navy suit, white shirt and muted burgundy tie. Other people stay outside the frame. His gaze stays just camera-right toward Sam, who is off screen. His right forearm rests beside the report. Cold predawn corporate stillness, natural muted colors, subtle film grain, realistic skin. Quietly commanding, almost friendly, with a dry smile beginning only at the end.\nA single male voice, belonging only to the on-screen Doug. Audio 1 is Doug's voice reference. Imitate the same vocal timbre, register and American accent, with measured understated authority and conversational dry delivery. Use Audio 1 only to guide how his voice sounds; do not copy its words, soundtrack or subject matter. Match the identity implied by the reference and keep this voice steady. At 0.5 seconds he says exactly and only: \"I didn't get here on my brains I can assure you of that.\" Natural spoken timing, one slight pause after \"brains\", finish by 7.1 seconds and hold his faint smile through the end. Precise synchronized lips, natural cheeks and breathing. Clean close-miked dialogue with quiet room tone. No music, no narrator, no other speech, no subtitles, no text, no laughter. Preserve his glasses and facial identity without morphing.",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png"
+    ],
+    "duration": 8,
+    "resolution": "768P",
+    "aspect_ratio": "16:9",
+    "model": "minimax/h3-max/reference-to-video",
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+    ]
+  },
+  "config_sha256": "96c7d21399c9b0e9ee5931ddedb66ccf89779074f0fd5feff2e6e627cf6b5c7a",
+  "assets": [
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "sha256": "c850ce3b0bce23a04ae1855f2e89aa822e46ad1ee821fe005c9eb2cfbf123f9f",
+      "bytes": 510806,
+      "content_type": "image/jpeg",
+      "width": 2400,
+      "height": 1920,
+      "url": "https://v3b.fal.media/files/b/0aa9240f/fCq7QuiKaSU5_8C4n4jAs_doug.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png",
+      "sha256": "1d68e4e06e51c4ee6e8e2ae18488e0dfc357e3486a6dd002608e5b5832816c28",
+      "bytes": 1887072,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa9240f/BjZuOI9twknC4HNxpen4g_doug-closeup.png"
+    },
+    {
+      "kind": "audio",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "sha256": "cfccd4aa6ccb7a868a605052bee07e32823a80ed532564253a397efe0f9bdb18",
+      "bytes": 241415,
+      "content_type": "audio/mpeg",
+      "duration_seconds": 10,
+      "url": "https://v3b.fal.media/files/b/0aa9240f/cywsWvor2ArRyZ8hpEIWo_doug-leone-reference-10s.mp3"
+    }
+  ],
+  "reserved_cents": 87,
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 6836.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 2740.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "video_tokens_per_second": 7459,
+    "audio_tokens_per_second": 80,
+    "estimated_cents": 69.480953125,
+    "reserved_cents": 87,
+    "buffer": "10% plus $0.10"
+  },
+  "created_at": "2026-09-05T00:55:54.444Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "A fictional cinematic performance by Doug Leone in a homage to the boardroom scene from Margin Call (2011). Image 1 is the original identity photograph of Doug Leone: preserve his face, thin rectangular eyeglasses, bald head, age and facial proportions. Image 2 is the starting composition, wardrobe, lighting and room: use this frame as the visual anchor throughout. One continuous eight-second color shot, restrained slow push-in, no cuts. Doug sits at the head of the dark mahogany boardroom table in a navy suit, white shirt and muted burgundy tie. Other people stay outside the frame. His gaze stays just camera-right toward Sam, who is off screen. His right forearm rests beside the report. Cold predawn corporate stillness, natural muted colors, subtle film grain, realistic skin. Quietly commanding, almost friendly, with a dry smile beginning only at the end.\nA single male voice, belonging only to the on-screen Doug. Audio 1 is Doug's voice reference. Imitate the same vocal timbre, register and American accent, with measured understated authority and conversational dry delivery. Use Audio 1 only to guide how his voice sounds; do not copy its words, soundtrack or subject matter. Match the identity implied by the reference and keep this voice steady. At 0.5 seconds he says exactly and only: \"I didn't get here on my brains I can assure you of that.\" Natural spoken timing, one slight pause after \"brains\", finish by 7.1 seconds and hold his faint smile through the end. Precise synchronized lips, natural cheeks and breathing. Clean close-miked dialogue with quiet room tone. No music, no narrator, no other speech, no subtitles, no text, no laughter. Preserve his glasses and facial identity without morphing.",
+    "duration": 8,
+    "resolution": "768P",
+    "aspect_ratio": "16:9",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa9240f/fCq7QuiKaSU5_8C4n4jAs_doug.jpeg",
+      "https://v3b.fal.media/files/b/0aa9240f/BjZuOI9twknC4HNxpen4g_doug-closeup.png"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa9240f/cywsWvor2ArRyZ8hpEIWo_doug-leone-reference-10s.mp3"
+    ]
+  },
+  "submit_started_at": "2026-09-05T00:55:57.316Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f10-a745-7ce0-8e60-8d98074bd528",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f10-a745-7ce0-8e60-8d98074bd528",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f10-a745-7ce0-8e60-8d98074bd528/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f10-a745-7ce0-8e60-8d98074bd528/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f10-a745-7ce0-8e60-8d98074bd528",
+  "submitted_at": "2026-09-05T00:55:57.547Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f10-a745-7ce0-8e60-8d98074bd528",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f10-a745-7ce0-8e60-8d98074bd528",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f10-a745-7ce0-8e60-8d98074bd528/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f10-a745-7ce0-8e60-8d98074bd528/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 18.45300006866455
+    }
+  },
+  "last_checked_at": "2026-09-05T00:56:50.410Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa92410/aiADryIqk_JdGLmTe7fs5_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "aiADryIqk_JdGLmTe7fs5_minimax-h3.mp4",
+        "file_size": 6545562
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is Doug Leone combining facial identity and eyeglasses from <Picture 1> with the wardrobe and boardroom appearance in <Picture 2>.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1).\n\nsummary:\n[reference generation + audio reference] The target video depicts <Subject 1> seated at a dark mahogany boardroom table speaking calmly toward an off-screen colleague using the vocal timbre from <Audio 1>.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - Bald head, thin glasses, facial likeness, and business attire are kept consistent.\n<Picture 1>: attribute_transfer - Facial structure, eyeglasses, and features transferred to <Subject 1>.\n<Picture 2>: fully_preserved - Composition, corporate environment, color palette, and wardrobe are preserved.\n<Audio 1>: reference - Guides vocal timbre, register, and cadence of (S1).\n\ndetailed_description:\nCinematic drama with cold predawn boardroom lighting, desaturated corporate tones, and subtle 35mm film grain.\n\n[Shot 1] Starting from the exact frame of <Picture 2>, <Subject 1> (S1) sits at the head of the dark mahogany boardroom table, wearing a navy suit, white shirt, and burgundy tie, with his right arm resting near a printed document. The camera executes a slow Push In with small amplitude at slow speed toward <Subject 1> (S1) across the full 8-second duration without cutting. <Subject 1> (S1) directs his gaze slightly camera-right. At 00:00.500, <Subject 1> (S1) speaks with lip synchronization using the vocal timbre of <Audio 1>: <d>[English] I didn't get here on my brains I can assure you of that.</d>. He inserts a brief pause after \"brains\", completing the sentence by 00:07.100. Over the final second, a subtle, dry smile emerges on his face as the slow push-in concludes.\n\noverall_soundscape:\nMuted corporate boardroom room tone with low-level HVAC hum, accompanied by clean, dry, close-miked dialogue.\n\nnon_diegetic_music:\nN/A",
+      "seed": 918559939,
+      "timings": {
+        "inference": 7.97137185199972
+      }
+    },
+    "requestId": "01a06f10-a745-7ce0-8e60-8d98074bd528"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-closing-01.mp4",
+  "output_sha256": "a4e7578f05ff498538d85cab320992147e1754f68fc993ca919b1b56678ae431",
+  "output_bytes": 6545562,
+  "downloaded_at": "2026-09-05T00:56:56.419Z"
+}

@@ -1,0 +1,157 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "h3-analyst-01",
+  "config": {
+    "shot_id": "h3-analyst-01",
+    "model": "minimax/h3-max/reference-to-video",
+    "prompt": "Fictional photorealistic homage to the predawn executive boardroom scene in Margin Call (2011), recast with the named tech figures. Color, muted cyan-gray executive office lighting, natural skin, dark polished mahogany table, printed reports and water glasses, black leather chairs, night-city windows, subtle film grain. Restrained financial-thriller acting and camera work. Preserve every identity from the original reference photographs. New suits and setting are intentional. Native synchronized English dialogue, quiet room tone only, no music, no captions, no text, no logos, no narrator. Image 1 is Marc Andreessen's original identity and Image 2 his exact blue-tie seated shot. Image 3 is Sam Altman's original identity and Image 4 Sam's dark-suit, black-tie analyst shot. Exactly two people appear in separate shots. Audio 1 is Marc Andreessen's voice reference. Match its register, timbre and American accent for Marc only, with a controlled slightly uneasy professional delivery. Do not copy the reference audio's words or subject. 0.0-2.8 seconds: medium close-up of Marc as he glances toward the far end of the table and says exactly \"Well, that's Sam Altman here.\" 2.8-5.0 seconds: direct cut to Sam in the framing of Image 4. Sam sits a little straighter, looks slightly camera-left toward Doug, and says only \"Sir.\" Sam has his own soft mid-register adult American male voice, slightly nasal and careful, appropriate to Sam Altman. Do not use Marc's voice for Sam. End in a short nervous silence. Natural separate turns and synchronized lips. No other dialogue, no additional person, no split screen or dissolve.",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/marc-closeup.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/sam-closeup.png"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3"
+    ],
+    "duration": 5,
+    "resolution": "768P",
+    "aspect_ratio": "16:9"
+  },
+  "config_sha256": "bb1a8f043a7119dbeebec7e8b5057ee0718b0c24e3864f5fc2d70e7ada2455e0",
+  "assets": [
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "sha256": "4e4adfdc325c757624e37d82831a45450e558a25e7ad766c656692c90c9424da",
+      "bytes": 482690,
+      "content_type": "image/jpeg",
+      "width": 1920,
+      "height": 2400,
+      "url": "https://v3b.fal.media/files/b/0aa92423/rYuQjdfQ3Xo_WUUwii5h__marc.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/marc-closeup.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/marc-closeup.png",
+      "sha256": "ac1bea252f98a4eb4eb254c869d7af2d3244da5249f744edf4bcf112abc28a25",
+      "bytes": 1945326,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92424/FsFK59rBEvsV4u7arquus_marc-closeup.png"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+      "sha256": "50da3d804cb70821fb15969b5fead7fa2092a96a6c01a922720831720448fd1f",
+      "bytes": 763816,
+      "content_type": "image/jpeg",
+      "width": 2400,
+      "height": 1920,
+      "url": "https://v3b.fal.media/files/b/0aa92424/AMIdA5PxDbt6fWduT-ck-_sam.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/sam-closeup.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/sam-closeup.png",
+      "sha256": "0cc133947dc0ce4e74209068376b43cd397dc53a422aa65560d3dfcd43f3add8",
+      "bytes": 1858220,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92424/Xjs_1W5h2TwTUSHvvJ2o0_sam-closeup.png"
+    },
+    {
+      "kind": "audio",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3",
+      "sha256": "16678ef86e2aeb44897cb57dd7cb8ed4b4e9f58c01e875f59f2498420b2b1b2c",
+      "bytes": 208187,
+      "content_type": "audio/mpeg",
+      "duration_seconds": 8.6,
+      "url": "https://v3b.fal.media/files/b/0aa92424/vkT5vdLBOUHSxFFmu_cKW_marc-andreessen-reference-8s6.mp3"
+    }
+  ],
+  "reserved_cents": 74,
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 12760.953125,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 8664.953125,
+    "reference_cents_per_1000_tokens": 2,
+    "video_tokens_per_second": 7459,
+    "audio_tokens_per_second": 80,
+    "estimated_cents": 57.32990625,
+    "reserved_cents": 74,
+    "buffer": "10% plus $0.10"
+  },
+  "created_at": "2026-09-05T00:59:18.997Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Fictional photorealistic homage to the predawn executive boardroom scene in Margin Call (2011), recast with the named tech figures. Color, muted cyan-gray executive office lighting, natural skin, dark polished mahogany table, printed reports and water glasses, black leather chairs, night-city windows, subtle film grain. Restrained financial-thriller acting and camera work. Preserve every identity from the original reference photographs. New suits and setting are intentional. Native synchronized English dialogue, quiet room tone only, no music, no captions, no text, no logos, no narrator. Image 1 is Marc Andreessen's original identity and Image 2 his exact blue-tie seated shot. Image 3 is Sam Altman's original identity and Image 4 Sam's dark-suit, black-tie analyst shot. Exactly two people appear in separate shots. Audio 1 is Marc Andreessen's voice reference. Match its register, timbre and American accent for Marc only, with a controlled slightly uneasy professional delivery. Do not copy the reference audio's words or subject. 0.0-2.8 seconds: medium close-up of Marc as he glances toward the far end of the table and says exactly \"Well, that's Sam Altman here.\" 2.8-5.0 seconds: direct cut to Sam in the framing of Image 4. Sam sits a little straighter, looks slightly camera-left toward Doug, and says only \"Sir.\" Sam has his own soft mid-register adult American male voice, slightly nasal and careful, appropriate to Sam Altman. Do not use Marc's voice for Sam. End in a short nervous silence. Natural separate turns and synchronized lips. No other dialogue, no additional person, no split screen or dissolve.",
+    "duration": 5,
+    "resolution": "768P",
+    "aspect_ratio": "16:9",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa92423/rYuQjdfQ3Xo_WUUwii5h__marc.jpeg",
+      "https://v3b.fal.media/files/b/0aa92424/FsFK59rBEvsV4u7arquus_marc-closeup.png",
+      "https://v3b.fal.media/files/b/0aa92424/AMIdA5PxDbt6fWduT-ck-_sam.jpeg",
+      "https://v3b.fal.media/files/b/0aa92424/Xjs_1W5h2TwTUSHvvJ2o0_sam-closeup.png"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa92424/vkT5vdLBOUHSxFFmu_cKW_marc-andreessen-reference-8s6.mp3"
+    ]
+  },
+  "submit_started_at": "2026-09-05T00:59:23.890Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f13-ce0b-7be2-92a8-943b5372e088",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-ce0b-7be2-92a8-943b5372e088",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-ce0b-7be2-92a8-943b5372e088/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-ce0b-7be2-92a8-943b5372e088/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f13-ce0b-7be2-92a8-943b5372e088",
+  "submitted_at": "2026-09-05T00:59:24.080Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f13-ce0b-7be2-92a8-943b5372e088",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-ce0b-7be2-92a8-943b5372e088",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-ce0b-7be2-92a8-943b5372e088/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-ce0b-7be2-92a8-943b5372e088/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 19.312000036239624
+    }
+  },
+  "last_checked_at": "2026-09-05T01:02:04.464Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa92425/VWTIbw8HsmmL5aXyHPOC4_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "VWTIbw8HsmmL5aXyHPOC4_minimax-h3.mp4",
+        "file_size": 4065357
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is Marc Andreessen, combining the facial identity from <Picture 1> with the executive blue-tie suit and seated posture from <Picture 2>. <Audio 1> is the voice-timbre reference for <Subject 1> (S1).\n<Subject 2> is Sam Altman, combining the facial identity from <Picture 3> with the dark suit, black tie, and seated analyst framing from <Picture 4>.\n<Subject 3> is the high-rise predawn executive boardroom setting from <Picture 2> and <Picture 4>, featuring a dark mahogany table, black leather chairs, and night-city windows.\n\nsummary:\n[reference generation + audio reference] The video depicts a tense executive exchange inside boardroom <Subject 3>, where <Subject 1> introduces <Subject 2> across two sequential, photorealistic shots.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - Retains facial identity from <Picture 1> and styling from <Picture 2>.\n<Subject 2> (appears in [Shot 2]): fully_preserved - Retains facial identity from <Picture 3> and styling from <Picture 4>.\n<Subject 3> (appears in [Shot 1], [Shot 2]): fully_preserved - Preserves the muted cyan-gray lighting and office background from <Picture 2> and <Picture 4>.\n<Picture 1>: attribute_transfer - Provides identity features for <Subject 1>.\n<Picture 2>: fully_preserved - Matches framing, wardrobe, and desk layout for [Shot 1].\n<Picture 3>: attribute_transfer - Provides identity features for <Subject 2>.\n<Picture 4>: fully_preserved - Matches framing, wardrobe, and desk layout for [Shot 2].\n<Audio 1>: reference - Guides the vocal timbre and cadence of <Subject 1> (S1).\n\ndetailed_description:\nThe scene captures a cold, predawn corporate aesthetic with cyan-gray tones, subtle 35mm film grain, and restrained thriller pacing.\n\n[Shot 1] Medium close-up of <Subject 1> (S1) seated at the polished desk in <Subject 3>, matching <Picture 2>. Push In with small amplitude at slow speed. <Subject 1> rests his hand near a printed report, glances down the length of the table with controlled unease, and speaks in the vocal register of <Audio 1>: <d>[English] Well, that's Sam Altman here.</d>\n\n[Shot 2] At 00:02.800, the shot cuts to a medium close-up of <Subject 2> (S2) seated against the window wall, framed exactly as in <Picture 4>. Static Shot. <Subject 2> sits slightly straighter, directs his eyes subtly camera-left, and responds in a soft, careful American voice: <d>[English] Sir.</d> The shot holds on his steady gaze in a brief, nervous silence through 00:05.000.\n\noverall_soundscape:\nQuiet executive room tone characterized by faint low-frequency HVAC hum and subtle rustle of suiting against leather.\n\nnon_diegetic_music:\nN/A",
+      "seed": 134609554,
+      "timings": {
+        "inference": 5.212317047000397
+      }
+    },
+    "requestId": "01a06f13-ce0b-7be2-92a8-943b5372e088"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-analyst-01.mp4",
+  "output_sha256": "d5d7f6f624b1a03d9ae967f7df54ef19430ea50071c8b8815f418590d8581b72",
+  "output_bytes": 4065357,
+  "downloaded_at": "2026-09-05T01:02:05.925Z"
+}

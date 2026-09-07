@@ -1,0 +1,21 @@
+{
+  "shot_id": "h3-chair-01",
+  "model": "minimax/h3-max/reference-to-video",
+  "prompt": "Fictional photorealistic homage to Margin Call (2011), early-morning executive boardroom, muted cool color palette, natural skin, dark polished mahogany table, black leather chairs, printed reports and water glasses, Manhattan windows before dawn, low office practical light, subtle 35mm film grain, serious restrained acting. No music, no captions, no text, no logo or narrator. Image 1 is Doug Leone; Image 2 Marc Andreessen; Image 3 Sam Altman; Image 4 Daniel Ek; Image 5 Brian Armstrong; Image 6 Tobi Lutke; Image 7 Dana White. These are strict original identity references. Image 8 is the exact starting wide boardroom composition, wardrobes and seating. Exactly seven men. Doug stands by the side doorway and the head chair; Marc and Sam sit on the left side, the other four on the right. Start by matching Image 8. For the first second the six seated executives begin to half stand in deference to Doug. He gives one small lowering-palm gesture and says exactly \"Please sit down.\" between 1.0 and 2.2 seconds. Everyone settles back into their original chairs. Doug walks naturally behind the head chair, pulls it back just enough, and sits by 5.5 seconds. Keep faces, chairs and tabletop solid and consistent, with believable body motion. No teleporting or morphing. Audio 1 is Doug's voice reference; imitate his vocal timbre and American accent for the three spoken words only, without copying any reference dialogue. Gentle chair movement, shoes on carpet and quiet room tone. Camera stays in the original wide position with a tiny slow push, no cuts or extra speech.",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/boardroom-wide.png"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+  ],
+  "duration": 6,
+  "resolution": "768P",
+  "aspect_ratio": "16:9"
+}

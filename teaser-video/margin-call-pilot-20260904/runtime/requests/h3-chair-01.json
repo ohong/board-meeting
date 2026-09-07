@@ -1,0 +1,209 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "h3-chair-01",
+  "config": {
+    "shot_id": "h3-chair-01",
+    "model": "minimax/h3-max/reference-to-video",
+    "prompt": "Fictional photorealistic homage to Margin Call (2011), early-morning executive boardroom, muted cool color palette, natural skin, dark polished mahogany table, black leather chairs, printed reports and water glasses, Manhattan windows before dawn, low office practical light, subtle 35mm film grain, serious restrained acting. No music, no captions, no text, no logo or narrator. Image 1 is Doug Leone; Image 2 Marc Andreessen; Image 3 Sam Altman; Image 4 Daniel Ek; Image 5 Brian Armstrong; Image 6 Tobi Lutke; Image 7 Dana White. These are strict original identity references. Image 8 is the exact starting wide boardroom composition, wardrobes and seating. Exactly seven men. Doug stands by the side doorway and the head chair; Marc and Sam sit on the left side, the other four on the right. Start by matching Image 8. For the first second the six seated executives begin to half stand in deference to Doug. He gives one small lowering-palm gesture and says exactly \"Please sit down.\" between 1.0 and 2.2 seconds. Everyone settles back into their original chairs. Doug walks naturally behind the head chair, pulls it back just enough, and sits by 5.5 seconds. Keep faces, chairs and tabletop solid and consistent, with believable body motion. No teleporting or morphing. Audio 1 is Doug's voice reference; imitate his vocal timbre and American accent for the three spoken words only, without copying any reference dialogue. Gentle chair movement, shoes on carpet and quiet room tone. Camera stays in the original wide position with a tiny slow push, no cuts or extra speech.",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/boardroom-wide.png"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+    ],
+    "duration": 6,
+    "resolution": "768P",
+    "aspect_ratio": "16:9"
+  },
+  "config_sha256": "029180ffda0da585349556b2fc4050d442f0e63bcf0aa711e6b3c2e93df28e8e",
+  "assets": [
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "sha256": "c850ce3b0bce23a04ae1855f2e89aa822e46ad1ee821fe005c9eb2cfbf123f9f",
+      "bytes": 510806,
+      "content_type": "image/jpeg",
+      "width": 2400,
+      "height": 1920,
+      "url": "https://v3b.fal.media/files/b/0aa92441/DeXUNaTWG2_sBsmj1m-HR_doug.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "sha256": "4e4adfdc325c757624e37d82831a45450e558a25e7ad766c656692c90c9424da",
+      "bytes": 482690,
+      "content_type": "image/jpeg",
+      "width": 1920,
+      "height": 2400,
+      "url": "https://v3b.fal.media/files/b/0aa92441/MBDOjPUjIVPEx7pK0SPBX_marc.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+      "sha256": "50da3d804cb70821fb15969b5fead7fa2092a96a6c01a922720831720448fd1f",
+      "bytes": 763816,
+      "content_type": "image/jpeg",
+      "width": 2400,
+      "height": 1920,
+      "url": "https://v3b.fal.media/files/b/0aa92441/tbKzu731RL5wkODw-4WxN_sam.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "sha256": "40b0d574a0d285daf2a7d50d31fa707636d7b8a299fd5dae8de8dea769f8a2de",
+      "bytes": 212312,
+      "content_type": "image/jpeg",
+      "width": 1826,
+      "height": 1620,
+      "url": "https://v3b.fal.media/files/b/0aa92441/dexR1hN_ygIF50ie-peFu_daniel.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "sha256": "9b5176ba52b5e57c47d93ab378008ae3eb96edf45cec03cdeecec36fb626f546",
+      "bytes": 1147403,
+      "content_type": "image/jpeg",
+      "width": 3200,
+      "height": 4000,
+      "url": "https://v3b.fal.media/files/b/0aa92441/Qs5Hqrm5BiOJC-OKuWAh7_brian.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "sha256": "10590c997ce8517ed35b67e9a9077a366d66c47d39e5780bf4fe83eef30ad1fc",
+      "bytes": 1262510,
+      "content_type": "image/jpeg",
+      "width": 1920,
+      "height": 2400,
+      "url": "https://v3b.fal.media/files/b/0aa92441/1wOzFEpa7QWJcZFo3k7pj_tobi.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "sha256": "13428c977401523e256ef63160a0850f1c455ab959f2aaebe25f173f49ca28de",
+      "bytes": 587826,
+      "content_type": "image/jpeg",
+      "width": 1600,
+      "height": 2000,
+      "url": "https://v3b.fal.media/files/b/0aa92442/G0GgS9aZbUGN0WpF7XFPT_dana.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/boardroom-wide.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/boardroom-wide.png",
+      "sha256": "c9cf0fa830bf04592066164e0ec233bf02c5ea69c71fc9307d54424fc0d90b9c",
+      "bytes": 1970013,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92442/4ro6xj6SYrUbmQ7elp8uy_boardroom-wide.png"
+    },
+    {
+      "kind": "audio",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "sha256": "cfccd4aa6ccb7a868a605052bee07e32823a80ed532564253a397efe0f9bdb18",
+      "bytes": 241415,
+      "content_type": "audio/mpeg",
+      "duration_seconds": 10,
+      "url": "https://v3b.fal.media/files/b/0aa92442/mMGnQcrLXOlgZzVpaxqgo_doug-leone-reference-10s.mp3"
+    }
+  ],
+  "reserved_cents": 140,
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 38850.265625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 34754.265625,
+    "reference_cents_per_1000_tokens": 2,
+    "video_tokens_per_second": 7459,
+    "audio_tokens_per_second": 80,
+    "estimated_cents": 117.50853125,
+    "reserved_cents": 140,
+    "buffer": "10% plus $0.10"
+  },
+  "created_at": "2026-09-05T01:04:15.086Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Fictional photorealistic homage to Margin Call (2011), early-morning executive boardroom, muted cool color palette, natural skin, dark polished mahogany table, black leather chairs, printed reports and water glasses, Manhattan windows before dawn, low office practical light, subtle 35mm film grain, serious restrained acting. No music, no captions, no text, no logo or narrator. Image 1 is Doug Leone; Image 2 Marc Andreessen; Image 3 Sam Altman; Image 4 Daniel Ek; Image 5 Brian Armstrong; Image 6 Tobi Lutke; Image 7 Dana White. These are strict original identity references. Image 8 is the exact starting wide boardroom composition, wardrobes and seating. Exactly seven men. Doug stands by the side doorway and the head chair; Marc and Sam sit on the left side, the other four on the right. Start by matching Image 8. For the first second the six seated executives begin to half stand in deference to Doug. He gives one small lowering-palm gesture and says exactly \"Please sit down.\" between 1.0 and 2.2 seconds. Everyone settles back into their original chairs. Doug walks naturally behind the head chair, pulls it back just enough, and sits by 5.5 seconds. Keep faces, chairs and tabletop solid and consistent, with believable body motion. No teleporting or morphing. Audio 1 is Doug's voice reference; imitate his vocal timbre and American accent for the three spoken words only, without copying any reference dialogue. Gentle chair movement, shoes on carpet and quiet room tone. Camera stays in the original wide position with a tiny slow push, no cuts or extra speech.",
+    "duration": 6,
+    "resolution": "768P",
+    "aspect_ratio": "16:9",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa92441/DeXUNaTWG2_sBsmj1m-HR_doug.jpeg",
+      "https://v3b.fal.media/files/b/0aa92441/MBDOjPUjIVPEx7pK0SPBX_marc.jpeg",
+      "https://v3b.fal.media/files/b/0aa92441/tbKzu731RL5wkODw-4WxN_sam.jpeg",
+      "https://v3b.fal.media/files/b/0aa92441/dexR1hN_ygIF50ie-peFu_daniel.jpeg",
+      "https://v3b.fal.media/files/b/0aa92441/Qs5Hqrm5BiOJC-OKuWAh7_brian.jpeg",
+      "https://v3b.fal.media/files/b/0aa92441/1wOzFEpa7QWJcZFo3k7pj_tobi.jpeg",
+      "https://v3b.fal.media/files/b/0aa92442/G0GgS9aZbUGN0WpF7XFPT_dana.jpeg",
+      "https://v3b.fal.media/files/b/0aa92442/4ro6xj6SYrUbmQ7elp8uy_boardroom-wide.png"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa92442/mMGnQcrLXOlgZzVpaxqgo_doug-leone-reference-10s.mp3"
+    ]
+  },
+  "submit_started_at": "2026-09-05T01:04:23.110Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f18-5f09-7d73-b3e8-b592b143e678",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f18-5f09-7d73-b3e8-b592b143e678",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f18-5f09-7d73-b3e8-b592b143e678/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f18-5f09-7d73-b3e8-b592b143e678/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f18-5f09-7d73-b3e8-b592b143e678",
+  "submitted_at": "2026-09-05T01:04:23.343Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f18-5f09-7d73-b3e8-b592b143e678",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f18-5f09-7d73-b3e8-b592b143e678",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f18-5f09-7d73-b3e8-b592b143e678/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f18-5f09-7d73-b3e8-b592b143e678/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 24.95699977874756
+    }
+  },
+  "last_checked_at": "2026-09-05T01:05:03.992Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa92443/ZnT9TYwXawiZh4pzWBwa3_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "ZnT9TYwXawiZh4pzWBwa3_minimax-h3.mp4",
+        "file_size": 7705516
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is Doug Leone from <Picture 1> and <Picture 8>, wearing a dark navy suit and red tie.\n<Subject 2> is Marc Andreessen from <Picture 2> and <Picture 8>, seated on the left side of the table.\n<Subject 3> is Sam Altman from <Picture 3> and <Picture 8>, seated on the left foreground of the table.\n<Subject 4> is Daniel Ek from <Picture 4> and <Picture 8>, seated on the right side near the head of the table.\n<Subject 5> is Brian Armstrong from <Picture 5> and <Picture 8>, seated along the right side of the table.\n<Subject 6> is Tobi Lutke from <Picture 6> and <Picture 8>, seated along the right side of the table.\n<Subject 7> is Dana White from <Picture 7> and <Picture 8>, seated on the right foreground of the table.\n<Subject 8> is the dark executive boardroom environment in <Picture 8>, featuring a polished mahogany table and pre-dawn Manhattan skyline windows.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1).\n\nsummary:\n[keyframe completion + reference generation + audio reference] In an executive boardroom starting from <Picture 8>, six seated executives begin to stand as <Subject 1> gestures for them to remain seated, speaks briefly, and takes his seat at the head of the table.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - Facial identity from <Picture 1>, position and attire from <Picture 8>.\n<Subject 2> (appears in [Shot 1]): fully_preserved - Facial features from <Picture 2>, position and wardrobe from <Picture 8>.\n<Subject 3> (appears in [Shot 1]): fully_preserved - Facial features from <Picture 3>, position and wardrobe from <Picture 8>.\n<Subject 4> (appears in [Shot 1]): fully_preserved - Facial features from <Picture 4>, position and wardrobe from <Picture 8>.\n<Subject 5> (appears in [Shot 1]): fully_preserved - Facial features from <Picture 5>, position and wardrobe from <Picture 8>.\n<Subject 6> (appears in [Shot 1]): fully_preserved - Facial features from <Picture 6>, position and wardrobe from <Picture 8>.\n<Subject 7> (appears in [Shot 1]): fully_preserved - Facial features from <Picture 7>, position and wardrobe from <Picture 8>.\n<Subject 8> (appears in [Shot 1]): fully_preserved - Interior architecture, table setup, and pre-dawn city view from <Picture 8>.\n<Picture 8> (appears in [Shot 1]): fully_preserved - Exact initial frame composition, layout, and lighting.\n<Audio 1>: reference - Vocal timbre and accent applied to <Subject 1>'s dialogue.\n\ndetailed_description:\nThe scene is shot in a cinematic, corporate drama style with cool pre-dawn interior lighting, muted tones, and subtle 35mm film grain.\n\n[Shot 1] The frame matches <Picture 8> exactly. Camera performs a Push In with small amplitude at slow speed toward the head of the conference table. During the first second, the six seated executives—<Subject 2>, <Subject 3>, <Subject 4>, <Subject 5>, <Subject 6>, and <Subject 7>—begin to rise slightly out of deference. Standing near the doorway, <Subject 1> (S1) raises his right hand with an open, downward-pressing palm gesture to signal them to stay seated. Between 00:01.000 and 00:02.200, <Subject 1> speaks in a calm, authoritative voice matching the timbre of <Audio 1>: <d>[English] Please sit down.</d> The six executives smoothly ease back down into their leather chairs. <Subject 1> lowers his hand, walks steadily to the head of the table, draws back the central leather executive chair, and sits down by 00:05.500, looking composed across the table as the camera gently settles.\n\noverall_soundscape:\nSubtle low HVAC room hum, the soft rustle of wool suits, gentle leather shifting against executive chairs, and muffled footsteps across deep carpeting.\n\nnon_diegetic_music:\nN/A",
+      "seed": 782697946,
+      "timings": {
+        "inference": 8.559044490000815
+      }
+    },
+    "requestId": "01a06f18-5f09-7d73-b3e8-b592b143e678"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-chair-01.mp4",
+  "output_sha256": "8225bf5ba0a602b1abe7bf481b5a0df52e0c41a0c52ccf56a07689429415ffa5",
+  "output_bytes": 7705516,
+  "downloaded_at": "2026-09-05T01:05:06.011Z"
+}

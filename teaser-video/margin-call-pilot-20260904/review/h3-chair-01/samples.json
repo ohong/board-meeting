@@ -1,0 +1,42 @@
+{
+  "input": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-chair-01.mp4",
+  "duration": 6.592,
+  "samples": [
+    {
+      "seek_seconds": 0
+    },
+    {
+      "seek_seconds": 0.5856
+    },
+    {
+      "seek_seconds": 1.1713
+    },
+    {
+      "seek_seconds": 1.7569
+    },
+    {
+      "seek_seconds": 2.3425
+    },
+    {
+      "seek_seconds": 2.9282
+    },
+    {
+      "seek_seconds": 3.5138
+    },
+    {
+      "seek_seconds": 4.0995
+    },
+    {
+      "seek_seconds": 4.6851
+    },
+    {
+      "seek_seconds": 5.2707
+    },
+    {
+      "seek_seconds": 5.8564
+    },
+    {
+      "seek_seconds": 6.442
+    }
+  ]
+}

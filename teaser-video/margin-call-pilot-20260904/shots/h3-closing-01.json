@@ -1,0 +1,15 @@
+{
+  "shot_id": "h3-closing-01",
+  "prompt": "A fictional cinematic performance by Doug Leone in a homage to the boardroom scene from Margin Call (2011). Image 1 is the original identity photograph of Doug Leone: preserve his face, thin rectangular eyeglasses, bald head, age and facial proportions. Image 2 is the starting composition, wardrobe, lighting and room: use this frame as the visual anchor throughout. One continuous eight-second color shot, restrained slow push-in, no cuts. Doug sits at the head of the dark mahogany boardroom table in a navy suit, white shirt and muted burgundy tie. Other people stay outside the frame. His gaze stays just camera-right toward Sam, who is off screen. His right forearm rests beside the report. Cold predawn corporate stillness, natural muted colors, subtle film grain, realistic skin. Quietly commanding, almost friendly, with a dry smile beginning only at the end.\nA single male voice, belonging only to the on-screen Doug. Audio 1 is Doug's voice reference. Imitate the same vocal timbre, register and American accent, with measured understated authority and conversational dry delivery. Use Audio 1 only to guide how his voice sounds; do not copy its words, soundtrack or subject matter. Match the identity implied by the reference and keep this voice steady. At 0.5 seconds he says exactly and only: \"I didn't get here on my brains I can assure you of that.\" Natural spoken timing, one slight pause after \"brains\", finish by 7.1 seconds and hold his faint smile through the end. Precise synchronized lips, natural cheeks and breathing. Clean close-miked dialogue with quiet room tone. No music, no narrator, no other speech, no subtitles, no text, no laughter. Preserve his glasses and facial identity without morphing.",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png"
+  ],
+  "duration": 8,
+  "resolution": "768P",
+  "aspect_ratio": "16:9",
+  "model": "minimax/h3-max/reference-to-video",
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+  ]
+}

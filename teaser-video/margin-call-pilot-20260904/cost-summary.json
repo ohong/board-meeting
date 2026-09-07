@@ -1,0 +1,127 @@
+{
+  "cap_usd": 30,
+  "reserved_usd": 14.79,
+  "h3_estimated_usd": 8.7515565625,
+  "actual_billing": "unverified; billing API403",
+  "requests": [
+    {
+      "shot_id": "closing-01",
+      "model": "bytedance/seedance-2.5/reference-to-video",
+      "request_id": "01a06f03-42da-7ff0-82d2-95b82ce27e04",
+      "state": "generation_failed",
+      "generation_outcome": "failed",
+      "reserved_usd": 4.22,
+      "estimated_usd": 0.0,
+      "path": null
+    },
+    {
+      "shot_id": "h3-analyst-01",
+      "model": "minimax/h3-max/reference-to-video",
+      "request_id": "01a06f13-ce0b-7be2-92a8-943b5372e088",
+      "state": "downloaded",
+      "generation_outcome": "succeeded",
+      "reserved_usd": 0.74,
+      "estimated_usd": 0.5732990625,
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-analyst-01.mp4",
+      "output_duration_seconds": 5.184,
+      "estimated_usd_from_output_duration": 0.5880190625
+    },
+    {
+      "shot_id": "h3-chair-01",
+      "model": "minimax/h3-max/reference-to-video",
+      "request_id": "01a06f18-5f09-7d73-b3e8-b592b143e678",
+      "state": "downloaded",
+      "generation_outcome": "succeeded",
+      "reserved_usd": 1.4,
+      "estimated_usd": 1.1750853125,
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-chair-01.mp4",
+      "output_duration_seconds": 6.592,
+      "estimated_usd_from_output_duration": 1.2224453125
+    },
+    {
+      "shot_id": "h3-closing-01",
+      "model": "minimax/h3-max/reference-to-video",
+      "request_id": "01a06f10-a745-7ce0-8e60-8d98074bd528",
+      "state": "downloaded",
+      "generation_outcome": "succeeded",
+      "reserved_usd": 0.87,
+      "estimated_usd": 0.69480953125,
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-closing-01.mp4",
+      "output_duration_seconds": 8.0,
+      "estimated_usd_from_output_duration": 0.69480953125
+    },
+    {
+      "shot_id": "h3-doors-01",
+      "model": "minimax/h3-max/reference-to-video",
+      "request_id": "01a06f18-3db5-7ad1-bbb6-f5eac32c635c",
+      "state": "downloaded",
+      "generation_outcome": "succeeded",
+      "reserved_usd": 1.19,
+      "estimated_usd": 0.9890853125000001,
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-doors-01.mp4",
+      "output_duration_seconds": 5.184,
+      "estimated_usd_from_output_duration": 1.0038053125000002
+    },
+    {
+      "shot_id": "h3-doors-02",
+      "model": "minimax/h3-max/reference-to-video",
+      "request_id": "01a06f1c-f106-7293-b22e-433b58d02111",
+      "state": "downloaded",
+      "generation_outcome": "succeeded",
+      "reserved_usd": 1.26,
+      "estimated_usd": 1.050544375,
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-doors-02.mp4",
+      "output_duration_seconds": 5.184,
+      "estimated_usd_from_output_duration": 1.0652643750000002
+    },
+    {
+      "shot_id": "h3-interruption-01",
+      "model": "minimax/h3-max/reference-to-video",
+      "request_id": "01a06f13-b967-7a93-9b8f-e984babc5b00",
+      "state": "downloaded",
+      "generation_outcome": "succeeded",
+      "reserved_usd": 1.13,
+      "estimated_usd": 0.93480953125,
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-interruption-01.mp4",
+      "output_duration_seconds": 11.552,
+      "estimated_usd_from_output_duration": 0.97896953125
+    },
+    {
+      "shot_id": "h3-report-01",
+      "model": "minimax/h3-max/reference-to-video",
+      "request_id": "01a06f13-aceb-7930-acfa-c00f78ddd705",
+      "state": "downloaded",
+      "generation_outcome": "succeeded",
+      "reserved_usd": 0.69,
+      "estimated_usd": 0.5325695312500001,
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-report-01.mp4",
+      "output_duration_seconds": 6.592,
+      "estimated_usd_from_output_duration": 0.57992953125
+    },
+    {
+      "shot_id": "h3-simple-01",
+      "model": "minimax/h3-max/reference-to-video",
+      "request_id": "01a06f13-e4d3-7d02-bbce-489ac69133e8",
+      "state": "downloaded",
+      "generation_outcome": "succeeded",
+      "reserved_usd": 1.44,
+      "estimated_usd": 1.2155390625,
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-simple-01.mp4",
+      "output_duration_seconds": 13.696,
+      "estimated_usd_from_output_duration": 1.2712190625
+    },
+    {
+      "shot_id": "h3-welcome-01",
+      "model": "minimax/h3-max/reference-to-video",
+      "request_id": "01a06f13-a0d2-7bd3-8f98-8094ea08945c",
+      "state": "downloaded",
+      "generation_outcome": "succeeded",
+      "reserved_usd": 1.85,
+      "estimated_usd": 1.58581484375,
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-welcome-01.mp4",
+      "output_duration_seconds": 13.696,
+      "estimated_usd_from_output_duration": 1.6414948437499999
+    }
+  ],
+  "h3_estimated_usd_from_output_durations": 9.046
+}

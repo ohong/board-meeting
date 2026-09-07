@@ -1,0 +1,42 @@
+{
+  "input": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-welcome-01.mp4",
+  "duration": 13.696,
+  "samples": [
+    {
+      "seek_seconds": 0
+    },
+    {
+      "seek_seconds": 1.2315
+    },
+    {
+      "seek_seconds": 2.4629
+    },
+    {
+      "seek_seconds": 3.6944
+    },
+    {
+      "seek_seconds": 4.9258
+    },
+    {
+      "seek_seconds": 6.1573
+    },
+    {
+      "seek_seconds": 7.3887
+    },
+    {
+      "seek_seconds": 8.6202
+    },
+    {
+      "seek_seconds": 9.8516
+    },
+    {
+      "seek_seconds": 11.0831
+    },
+    {
+      "seek_seconds": 12.3145
+    },
+    {
+      "seek_seconds": 13.546
+    }
+  ]
+}

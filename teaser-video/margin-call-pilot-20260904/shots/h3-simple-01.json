@@ -1,0 +1,17 @@
+{
+  "shot_id": "h3-simple-01",
+  "model": "minimax/h3-max/reference-to-video",
+  "prompt": "Fictional photorealistic homage to the predawn executive boardroom scene in Margin Call (2011), recast with the named tech figures. Color, muted cyan-gray executive office lighting, natural skin, dark polished mahogany table, printed reports and water glasses, black leather chairs, night-city windows, subtle film grain. Restrained financial-thriller acting and camera work. Preserve every identity from the original reference photographs. New suits and setting are intentional. Native synchronized English dialogue, quiet room tone only, no music, no captions, no text, no logos, no narrator. Image 1 is Doug Leone's original identity and Image 2 his exact navy-suit/burgundy-tie composition. Image 3 is Sam Altman's original identity and Image 4 his black-tie analyst composition. Doug is the only speaker. Audio 1 is Doug Leone's voice reference. Use its vocal timbre, register and American accent for Doug only, with measured dry conversational authority. Do not copy the reference recording's words or subject. Start with Doug in a medium close-up at the head of the table. At 0.25 seconds he says exactly \"So Sam, why don't you tell me what you think is going on here, and please speak as you might to a young child or a golden retriever.\" Deliver naturally, quietly and with dry humor, ending the word retriever completely by 12.1 seconds. Direct cut at 3.5 seconds to Sam's silent tense reaction for 2 seconds while Doug continues off screen, then return to Doug. Sam does not move his lips or speak. Doug keeps his gaze just camera-right toward Sam, a small almost friendly smile near the end, then closes his mouth. The final sentence comes in a separate following shot; do not add any more speech. Restrained camera, precise continuity, no dissolve or extra faces.",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/sam-closeup.png"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+  ],
+  "duration": 13,
+  "resolution": "768P",
+  "aspect_ratio": "16:9"
+}

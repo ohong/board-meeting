@@ -1,0 +1,33 @@
+{
+  "input": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-interruption-01.mp4",
+  "duration": 11.552,
+  "samples": [
+    {
+      "seek_seconds": 0
+    },
+    {
+      "seek_seconds": 1.4252
+    },
+    {
+      "seek_seconds": 2.8505
+    },
+    {
+      "seek_seconds": 4.2757
+    },
+    {
+      "seek_seconds": 5.701
+    },
+    {
+      "seek_seconds": 7.1262
+    },
+    {
+      "seek_seconds": 8.5515
+    },
+    {
+      "seek_seconds": 9.9767
+    },
+    {
+      "seek_seconds": 11.402
+    }
+  ]
+}

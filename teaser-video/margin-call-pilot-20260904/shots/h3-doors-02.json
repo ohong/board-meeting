@@ -1,0 +1,20 @@
+{
+  "shot_id": "h3-doors-02",
+  "model": "minimax/h3-max/reference-to-video",
+  "prompt": "Fictional photorealistic Margin Call (2011) boardroom homage. Exactly SIX executives enter; there is no chairman in this shot. Image 1 is Marc Andreessen, Image 2 Sam Altman, Image 3 Daniel Ek, Image 4 Brian Armstrong, Image 5 Tobi Lutke, Image 6 Dana White. These six original portraits are strict identity references. Image 7 shows Marc's charcoal suit and blue tie, Image 8 Sam's charcoal suit and black tie, Image 9 the other four men's precise faces, dark suits and ties, in left-to-right order Daniel, Brian, Tobi, Dana. Images 7-9 also provide the muted predawn blue-gray executive-office palette and realistic film texture. Do not copy their seated poses.\nOne five-second wide cinematic entrance shot. Two CLEAR GLASS DOORS swing inward at the entrance to a spacious dark executive boardroom. The camera is just inside the room, offset to the side of the doorway, showing the six executives in three-quarter view as they walk through the doors and along the polished mahogany conference table. Marc and Sam lead, with Daniel and Brian following, then Tobi and Dana. The end chair remains EMPTY throughout. There are exactly six men and no seventh person. Everyone is a distinctly recognizable reference identity with the correct glasses and facial hair. Natural purposeful walking, restrained tense expressions, heads mostly directed toward their seats, no smiles or speech. A subtle slow backward track as they enter. Black leather chairs, thin printed financial reports and water glasses at every seat, muted Manhattan city lights through floor-to-ceiling windows, cold early-morning office practical illumination, dark wood and cyan-gray walls, natural skin, subtle 35mm film grain. Realistic bodies and stable faces, no morphing or duplicate men. Quiet footsteps, glass-door latch, clothing rustle and room tone only. No dialogue, music, captions, text, logo, cuts, collage or split screen. End as they reach their assigned chairs; the chairman arrives in a later shot.",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/marc-closeup.png",
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/sam-closeup.png",
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/four-reactions.png"
+  ],
+  "audio_paths": [],
+  "duration": 5,
+  "resolution": "768P",
+  "aspect_ratio": "16:9"
+}

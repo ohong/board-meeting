@@ -1,0 +1,13 @@
+{
+  "file": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/margin-call-tech-58s.mp4",
+  "bytes": 16481144,
+  "sha256": "0c6cfe7b5b1e03c3580f777724cfe73d560fbc45bd53948f28f184dcea4884a9",
+  "duration_seconds": 58.125,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "model": "minimax/h3-max/reference-to-video",
+  "reserved_usd": 14.79,
+  "actual_billing": "unverified",
+  "review_method": "sampled and exact frames, ASR, technical audio checks; no verified listening"
+}

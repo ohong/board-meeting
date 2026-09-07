@@ -1,0 +1,15 @@
+{
+  "shot_id": "h3-report-01",
+  "model": "minimax/h3-max/reference-to-video",
+  "prompt": "Fictional photorealistic homage to the predawn executive boardroom scene in Margin Call (2011), recast with the named tech figures. Color, muted cyan-gray executive office lighting, natural skin, dark polished mahogany table, printed reports and water glasses, black leather chairs, night-city windows, subtle film grain. Restrained financial-thriller acting and camera work. Preserve every identity from the original reference photographs. New suits and setting are intentional. Native synchronized English dialogue, quiet room tone only, no music, no captions, no text, no logos, no narrator. Image 1 is Marc Andreessen's strict original identity. Image 2 is the exact framing, charcoal suit, pale blue shirt, blue tie, pose and room for this shot. One continuous medium close-up of Marc, looking slightly camera-left toward Doug just off screen. His right index finger settles on the top page of the printed report. He begins to explain with slight nervous confidence. Audio 1 is Marc Andreessen's voice reference. Match its register, timbre and American accent for Marc only, with a controlled slightly uneasy professional delivery. Do not copy the reference audio's words or subject. At 0.3 seconds Marc says exactly: \"Well, Mr. Leone, if you look here at the top page of this printout...\" Finish the word printout fully by 5.6 seconds. His unfinished thought trails into a small pause because the next shot will interrupt him. Nobody else speaks or appears. Locked camera, no large gesture or broad smile. Exact identity and natural synchronized lips.",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/marc-closeup.png"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3"
+  ],
+  "duration": 6,
+  "resolution": "768P",
+  "aspect_ratio": "16:9"
+}

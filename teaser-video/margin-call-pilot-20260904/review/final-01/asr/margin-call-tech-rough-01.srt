@@ -1,0 +1,52 @@
+1
+00:00:03,760 --> 00:00:04,820
+Please sit down.
+
+2
+00:00:09,740 --> 00:00:10,520
+Welcome everyone.
+
+3
+00:00:11,760 --> 00:00:16,180
+I must apologize for dragging you all here at such an uncommon hour.
+
+4
+00:00:16,960 --> 00:00:22,060
+So why doesn't someone please try to explain to me what's the problem here?
+
+5
+00:00:22,720 --> 00:00:29,000
+Well Mr. Leon, if you look here at the top page of this printout, Mark, it's a little
+
+6
+00:00:29,000 --> 00:00:29,980
+early for all that.
+
+7
+00:00:30,860 --> 00:00:32,020
+How about in English?
+
+8
+00:00:33,220 --> 00:00:37,440
+Actually I'd like to hear from the guy who put this thing together.
+
+9
+00:00:38,040 --> 00:00:40,620
+Well that's Sam Altman here, sir.
+
+10
+00:00:41,200 --> 00:00:47,520
+So Sam, why don't you tell me what you think is going on here and please speak as you might
+
+11
+00:00:47,520 --> 00:00:50,400
+to a young child or a golden retriever.
+
+12
+00:00:51,720 --> 00:00:54,320
+I didn't get here on my brains.
+
+13
+00:00:54,320 --> 00:00:56,020
+I can assure you of that.
+

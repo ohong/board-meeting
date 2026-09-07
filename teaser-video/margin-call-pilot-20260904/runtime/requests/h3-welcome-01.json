@@ -1,0 +1,196 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "h3-welcome-01",
+  "config": {
+    "shot_id": "h3-welcome-01",
+    "model": "minimax/h3-max/reference-to-video",
+    "prompt": "Fictional photorealistic homage to the predawn executive boardroom scene in Margin Call (2011), recast with the named tech figures. Color, muted cyan-gray executive office lighting, natural skin, dark polished mahogany table, printed reports and water glasses, black leather chairs, night-city windows, subtle film grain. Restrained financial-thriller acting and camera work. Preserve every identity from the original reference photographs. New suits and setting are intentional. Native synchronized English dialogue, quiet room tone only, no music, no captions, no text, no logos, no narrator. Image 1 is Doug's original identity; Image 2 is Doug's exact seated composition, navy suit and burgundy tie. Image 3 is Daniel Ek, Image 4 Brian Armstrong, Image 5 Tobi Lutke, Image 6 Dana White. Image 7 shows these four listeners seated in that same left-to-right order; it fixes their wardrobe and seating. There are exactly five people across the shots, no extra faces and no identity swaps. Start with a medium close-up matching Image 2. Doug is the only speaker throughout. Audio 1 is Doug Leone's voice reference. Use its vocal timbre, register and American accent for Doug only, with measured dry conversational authority. Do not copy the reference recording's words or subject. At 0.3 seconds Doug begins exactly: \"Welcome everyone. I must apologize for dragging you all here at such an uncommon hour. So why doesn't someone please try to explain to me what's the problem here?\" Complete this entire line clearly by 12.3 seconds. At 3 seconds make a direct film cut to the four silent listeners in Image 7, their faces clearly visible, gazes toward Doug at camera-left; keep Doug's voice continuous off screen. They listen in wary stillness, minimal eye movements, no talking or nodding in unison. At 8.5 seconds cut back to Doug, who ends the question with quiet authority. Hold briefly. Simple motivated cuts, no dissolve, no split screen, no camera orbit.",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/four-reactions.png"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+    ],
+    "duration": 13,
+    "resolution": "768P",
+    "aspect_ratio": "16:9"
+  },
+  "config_sha256": "ae388cb05a479713a3373d2a5872b63d41214e05a9344bcd5df19fa2f7a378fd",
+  "assets": [
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "sha256": "c850ce3b0bce23a04ae1855f2e89aa822e46ad1ee821fe005c9eb2cfbf123f9f",
+      "bytes": 510806,
+      "content_type": "image/jpeg",
+      "width": 2400,
+      "height": 1920,
+      "url": "https://v3b.fal.media/files/b/0aa92439/3FjurFyVS9s7g0rQbSkB1_doug.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png",
+      "sha256": "1d68e4e06e51c4ee6e8e2ae18488e0dfc357e3486a6dd002608e5b5832816c28",
+      "bytes": 1887072,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92422/kKLyrns7eGKVtg-DYqx9N_doug-closeup.png"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "sha256": "40b0d574a0d285daf2a7d50d31fa707636d7b8a299fd5dae8de8dea769f8a2de",
+      "bytes": 212312,
+      "content_type": "image/jpeg",
+      "width": 1826,
+      "height": 1620,
+      "url": "https://v3b.fal.media/files/b/0aa92422/nDvH72e-Lo6iB8Vioar3G_daniel.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "sha256": "9b5176ba52b5e57c47d93ab378008ae3eb96edf45cec03cdeecec36fb626f546",
+      "bytes": 1147403,
+      "content_type": "image/jpeg",
+      "width": 3200,
+      "height": 4000,
+      "url": "https://v3b.fal.media/files/b/0aa92422/6jdcuGkKYzznEcEJtmRvp_brian.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "sha256": "10590c997ce8517ed35b67e9a9077a366d66c47d39e5780bf4fe83eef30ad1fc",
+      "bytes": 1262510,
+      "content_type": "image/jpeg",
+      "width": 1920,
+      "height": 2400,
+      "url": "https://v3b.fal.media/files/b/0aa92422/gsePenwd9m6HylNN8uu-L_tobi.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "sha256": "13428c977401523e256ef63160a0850f1c455ab959f2aaebe25f173f49ca28de",
+      "bytes": 587826,
+      "content_type": "image/jpeg",
+      "width": 1600,
+      "height": 2000,
+      "url": "https://v3b.fal.media/files/b/0aa92422/LDTj9eUlEDcNmwbPA28ae_dana.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/four-reactions.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/four-reactions.png",
+      "sha256": "28f1683a3172437d940d4ab872f323fee85941e77a86cc3afb1655c43ad580e0",
+      "bytes": 1976935,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92423/0twzkOk7Rv92NUfr-lrQC_four-reactions.png"
+    },
+    {
+      "kind": "audio",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "sha256": "cfccd4aa6ccb7a868a605052bee07e32823a80ed532564253a397efe0f9bdb18",
+      "bytes": 241415,
+      "content_type": "audio/mpeg",
+      "duration_seconds": 10,
+      "url": "https://v3b.fal.media/files/b/0aa92423/R-RItnooPwJJBhe93wW0Q_doug-leone-reference-10s.mp3"
+    }
+  ],
+  "reserved_cents": 185,
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 31386.7421875,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 27290.7421875,
+    "reference_cents_per_1000_tokens": 2,
+    "video_tokens_per_second": 7459,
+    "audio_tokens_per_second": 80,
+    "estimated_cents": 158.581484375,
+    "reserved_cents": 185,
+    "buffer": "10% plus $0.10"
+  },
+  "created_at": "2026-09-05T00:59:04.678Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Fictional photorealistic homage to the predawn executive boardroom scene in Margin Call (2011), recast with the named tech figures. Color, muted cyan-gray executive office lighting, natural skin, dark polished mahogany table, printed reports and water glasses, black leather chairs, night-city windows, subtle film grain. Restrained financial-thriller acting and camera work. Preserve every identity from the original reference photographs. New suits and setting are intentional. Native synchronized English dialogue, quiet room tone only, no music, no captions, no text, no logos, no narrator. Image 1 is Doug's original identity; Image 2 is Doug's exact seated composition, navy suit and burgundy tie. Image 3 is Daniel Ek, Image 4 Brian Armstrong, Image 5 Tobi Lutke, Image 6 Dana White. Image 7 shows these four listeners seated in that same left-to-right order; it fixes their wardrobe and seating. There are exactly five people across the shots, no extra faces and no identity swaps. Start with a medium close-up matching Image 2. Doug is the only speaker throughout. Audio 1 is Doug Leone's voice reference. Use its vocal timbre, register and American accent for Doug only, with measured dry conversational authority. Do not copy the reference recording's words or subject. At 0.3 seconds Doug begins exactly: \"Welcome everyone. I must apologize for dragging you all here at such an uncommon hour. So why doesn't someone please try to explain to me what's the problem here?\" Complete this entire line clearly by 12.3 seconds. At 3 seconds make a direct film cut to the four silent listeners in Image 7, their faces clearly visible, gazes toward Doug at camera-left; keep Doug's voice continuous off screen. They listen in wary stillness, minimal eye movements, no talking or nodding in unison. At 8.5 seconds cut back to Doug, who ends the question with quiet authority. Hold briefly. Simple motivated cuts, no dissolve, no split screen, no camera orbit.",
+    "duration": 13,
+    "resolution": "768P",
+    "aspect_ratio": "16:9",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa92439/3FjurFyVS9s7g0rQbSkB1_doug.jpeg",
+      "https://v3b.fal.media/files/b/0aa92422/kKLyrns7eGKVtg-DYqx9N_doug-closeup.png",
+      "https://v3b.fal.media/files/b/0aa92422/nDvH72e-Lo6iB8Vioar3G_daniel.jpeg",
+      "https://v3b.fal.media/files/b/0aa92422/6jdcuGkKYzznEcEJtmRvp_brian.jpeg",
+      "https://v3b.fal.media/files/b/0aa92422/gsePenwd9m6HylNN8uu-L_tobi.jpeg",
+      "https://v3b.fal.media/files/b/0aa92422/LDTj9eUlEDcNmwbPA28ae_dana.jpeg",
+      "https://v3b.fal.media/files/b/0aa92423/0twzkOk7Rv92NUfr-lrQC_four-reactions.png"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa92423/R-RItnooPwJJBhe93wW0Q_doug-leone-reference-10s.mp3"
+    ]
+  },
+  "submit_started_at": "2026-09-05T00:59:12.314Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f13-a0d2-7bd3-8f98-8094ea08945c",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-a0d2-7bd3-8f98-8094ea08945c",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-a0d2-7bd3-8f98-8094ea08945c/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-a0d2-7bd3-8f98-8094ea08945c/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f13-a0d2-7bd3-8f98-8094ea08945c",
+  "submitted_at": "2026-09-05T00:59:12.507Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f13-a0d2-7bd3-8f98-8094ea08945c",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-a0d2-7bd3-8f98-8094ea08945c",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-a0d2-7bd3-8f98-8094ea08945c/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-a0d2-7bd3-8f98-8094ea08945c/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 39.48399996757507
+    }
+  },
+  "last_checked_at": "2026-09-05T01:01:57.185Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa9243b/sDQ3ymOOktjKUvzPAHSlI_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "sDQ3ymOOktjKUvzPAHSlI_minimax-h3.mp4",
+        "file_size": 11160077
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is the executive leader (Doug Leone) shown in <Picture 1> and <Picture 2>, wearing a navy suit, burgundy tie, and wireframe glasses. <Audio 1> is the voice-timbre reference for <Subject 1> (S1).\n<Subject 2> is the listener (Daniel Ek) from <Picture 3> and leftmost in <Picture 7>, wearing a dark suit, green tie, and glasses.\n<Subject 3> is the listener (Brian Armstrong) from <Picture 4> and second from left in <Picture 7>, wearing a black suit, dark tie, and glasses.\n<Subject 4> is the listener (Tobi Lutke) from <Picture 5> and third from left in <Picture 7>, wearing a dark suit, grey tie, and round glasses.\n<Subject 5> is the listener (Dana White) from <Picture 6> and rightmost in <Picture 7>, wearing a dark suit and red-pattern tie.\n<Subject 6> is the high-rise executive boardroom seen in <Picture 2> and <Picture 7>, featuring a dark mahogany table, documents, water glasses, and predawn city views.\n\nsummary:\n[reference generation + audio reference] The target video recreates a tense predawn boardroom confrontation where <Subject 1> addresses four seated executives (<Subject 2>, <Subject 3>, <Subject 4>, <Subject 5>) across a conference table in <Subject 6>.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1], [Shot 3]): fully_preserved - appearance, posture, and wardrobe replicated from <Picture 2>.\n<Subject 2> (appears in [Shot 2]): fully_preserved - likeness and attire preserved from <Picture 7>.\n<Subject 3> (appears in [Shot 2]): fully_preserved - likeness and attire preserved from <Picture 7>.\n<Subject 4> (appears in [Shot 2]): fully_preserved - likeness and attire preserved from <Picture 7>.\n<Subject 5> (appears in [Shot 2]): fully_preserved - likeness and attire preserved from <Picture 7>.\n<Subject 6> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - boardroom setting and lighting matched to <Picture 2> and <Picture 7>.\n<Picture 1>: attribute_transfer - facial structure transferred to <Subject 1>.\n<Picture 2>: fully_preserved - composition and styling preserved in [Shot 1] and [Shot 3].\n<Picture 3>: attribute_transfer - facial likeness transferred to <Subject 2>.\n<Picture 4>: attribute_transfer - facial likeness transferred to <Subject 3>.\n<Picture 5>: attribute_transfer - facial likeness transferred to <Subject 4>.\n<Picture 6>: attribute_transfer - facial likeness transferred to <Subject 5>.\n<Picture 7>: fully_preserved - composition and lineup preserved in [Shot 2].\n<Audio 1>: reference - timbre and vocal cadence applied to <Subject 1> (S1).\n\ndetailed_description:\nCinematic financial-thriller aesthetic featuring cool cyan-gray predawn lighting, natural skin tones, and subtle 35mm film grain.\n\n[Shot 1] In a medium close-up matching <Picture 2>, <Subject 1> (S1) sits at the head of the dark mahogany table in <Subject 6>. The camera executes a Push In with small amplitude at slow speed. At 00:00.300, <Subject 1> (S1) speaks with measured, dry authority using the timbre of <Audio 1>: <d>[English] Welcome everyone. I must apologize for dragging you all here at such an uncommon hour. </d>\n\n[Shot 2] At 00:03.000, the shot cuts directly to a medium shot matching <Picture 7>, showing <Subject 2>, <Subject 3>, <Subject 4>, and <Subject 5> seated in order from left to right. The camera remains a Static Shot. The four men listen in tense stillness, their eyes locked toward <Subject 1> off-screen left, showing slight wary blinks without speaking. Off-screen, <Subject 1> (S1) continues speaking continuously: <d>[English] So why doesn't someone please try to explain to me </d>\n\n[Shot 3] At 00:08.500, the shot cuts back to the medium close-up of <Subject 1> (S1) in <Picture 2>. The camera performs a subtle Push In with small amplitude at slow speed. <Subject 1> (S1) maintains firm eye contact forward and concludes firmly by 00:12.300: <d>[English] what's the problem here?</d> <Subject 1> closes his mouth and holds a calm, demanding gaze until 00:13.000.\n\noverall_soundscape:\nSubtle low HVAC room tone inside a sealed executive office tower, with faint air displacement and the quiet resonance of a large conference room.\n\nnon_diegetic_music:\nN/A",
+      "seed": 992853222,
+      "timings": {
+        "inference": 22.671242470001744
+      }
+    },
+    "requestId": "01a06f13-a0d2-7bd3-8f98-8094ea08945c"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-welcome-01.mp4",
+  "output_sha256": "e9433a6cb7646ce481306ac0ec2f3b8b29e8d7b0ea18e9ad2473a71a887fb1f3",
+  "output_bytes": 11160077,
+  "downloaded_at": "2026-09-05T01:01:59.908Z"
+}

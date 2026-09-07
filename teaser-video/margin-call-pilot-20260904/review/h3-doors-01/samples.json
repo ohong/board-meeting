@@ -1,0 +1,42 @@
+{
+  "input": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-doors-01.mp4",
+  "duration": 5.184,
+  "samples": [
+    {
+      "seek_seconds": 0
+    },
+    {
+      "seek_seconds": 0.4576
+    },
+    {
+      "seek_seconds": 0.9153
+    },
+    {
+      "seek_seconds": 1.3729
+    },
+    {
+      "seek_seconds": 1.8305
+    },
+    {
+      "seek_seconds": 2.2882
+    },
+    {
+      "seek_seconds": 2.7458
+    },
+    {
+      "seek_seconds": 3.2035
+    },
+    {
+      "seek_seconds": 3.6611
+    },
+    {
+      "seek_seconds": 4.1187
+    },
+    {
+      "seek_seconds": 4.5764
+    },
+    {
+      "seek_seconds": 5.034
+    }
+  ]
+}

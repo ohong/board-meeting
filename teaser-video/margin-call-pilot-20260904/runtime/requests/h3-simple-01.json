@@ -1,0 +1,157 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "h3-simple-01",
+  "config": {
+    "shot_id": "h3-simple-01",
+    "model": "minimax/h3-max/reference-to-video",
+    "prompt": "Fictional photorealistic homage to the predawn executive boardroom scene in Margin Call (2011), recast with the named tech figures. Color, muted cyan-gray executive office lighting, natural skin, dark polished mahogany table, printed reports and water glasses, black leather chairs, night-city windows, subtle film grain. Restrained financial-thriller acting and camera work. Preserve every identity from the original reference photographs. New suits and setting are intentional. Native synchronized English dialogue, quiet room tone only, no music, no captions, no text, no logos, no narrator. Image 1 is Doug Leone's original identity and Image 2 his exact navy-suit/burgundy-tie composition. Image 3 is Sam Altman's original identity and Image 4 his black-tie analyst composition. Doug is the only speaker. Audio 1 is Doug Leone's voice reference. Use its vocal timbre, register and American accent for Doug only, with measured dry conversational authority. Do not copy the reference recording's words or subject. Start with Doug in a medium close-up at the head of the table. At 0.25 seconds he says exactly \"So Sam, why don't you tell me what you think is going on here, and please speak as you might to a young child or a golden retriever.\" Deliver naturally, quietly and with dry humor, ending the word retriever completely by 12.1 seconds. Direct cut at 3.5 seconds to Sam's silent tense reaction for 2 seconds while Doug continues off screen, then return to Doug. Sam does not move his lips or speak. Doug keeps his gaze just camera-right toward Sam, a small almost friendly smile near the end, then closes his mouth. The final sentence comes in a separate following shot; do not add any more speech. Restrained camera, precise continuity, no dissolve or extra faces.",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/sam-closeup.png"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+    ],
+    "duration": 13,
+    "resolution": "768P",
+    "aspect_ratio": "16:9"
+  },
+  "config_sha256": "893aeb99424c838ee7df47506c8b0f9ace925d2eb5c2eae8d85f1969ef5e8760",
+  "assets": [
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "sha256": "c850ce3b0bce23a04ae1855f2e89aa822e46ad1ee821fe005c9eb2cfbf123f9f",
+      "bytes": 510806,
+      "content_type": "image/jpeg",
+      "width": 2400,
+      "height": 1920,
+      "url": "https://v3b.fal.media/files/b/0aa92424/LyDhYP5SWftNSvzvYL40a_doug.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png",
+      "sha256": "1d68e4e06e51c4ee6e8e2ae18488e0dfc357e3486a6dd002608e5b5832816c28",
+      "bytes": 1887072,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92424/9KyWN7I_c129ulw0A84mf_doug-closeup.png"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+      "sha256": "50da3d804cb70821fb15969b5fead7fa2092a96a6c01a922720831720448fd1f",
+      "bytes": 763816,
+      "content_type": "image/jpeg",
+      "width": 2400,
+      "height": 1920,
+      "url": "https://v3b.fal.media/files/b/0aa92424/ovkbcVXW3rswoZvnUQyed_sam.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/sam-closeup.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/sam-closeup.png",
+      "sha256": "0cc133947dc0ce4e74209068376b43cd397dc53a422aa65560d3dfcd43f3add8",
+      "bytes": 1858220,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92424/9wW0ycDRZNhwg1dW91sTe_sam-closeup.png"
+    },
+    {
+      "kind": "audio",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "sha256": "cfccd4aa6ccb7a868a605052bee07e32823a80ed532564253a397efe0f9bdb18",
+      "bytes": 241415,
+      "content_type": "audio/mpeg",
+      "duration_seconds": 10,
+      "url": "https://v3b.fal.media/files/b/0aa92424/15qZfnRGjd2NcxDNSCjnR_doug-leone-reference-10s.mp3"
+    }
+  ],
+  "reserved_cents": 144,
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 12872.953125,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 8776.953125,
+    "reference_cents_per_1000_tokens": 2,
+    "video_tokens_per_second": 7459,
+    "audio_tokens_per_second": 80,
+    "estimated_cents": 121.55390625,
+    "reserved_cents": 144,
+    "buffer": "10% plus $0.10"
+  },
+  "created_at": "2026-09-05T00:59:24.243Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Fictional photorealistic homage to the predawn executive boardroom scene in Margin Call (2011), recast with the named tech figures. Color, muted cyan-gray executive office lighting, natural skin, dark polished mahogany table, printed reports and water glasses, black leather chairs, night-city windows, subtle film grain. Restrained financial-thriller acting and camera work. Preserve every identity from the original reference photographs. New suits and setting are intentional. Native synchronized English dialogue, quiet room tone only, no music, no captions, no text, no logos, no narrator. Image 1 is Doug Leone's original identity and Image 2 his exact navy-suit/burgundy-tie composition. Image 3 is Sam Altman's original identity and Image 4 his black-tie analyst composition. Doug is the only speaker. Audio 1 is Doug Leone's voice reference. Use its vocal timbre, register and American accent for Doug only, with measured dry conversational authority. Do not copy the reference recording's words or subject. Start with Doug in a medium close-up at the head of the table. At 0.25 seconds he says exactly \"So Sam, why don't you tell me what you think is going on here, and please speak as you might to a young child or a golden retriever.\" Deliver naturally, quietly and with dry humor, ending the word retriever completely by 12.1 seconds. Direct cut at 3.5 seconds to Sam's silent tense reaction for 2 seconds while Doug continues off screen, then return to Doug. Sam does not move his lips or speak. Doug keeps his gaze just camera-right toward Sam, a small almost friendly smile near the end, then closes his mouth. The final sentence comes in a separate following shot; do not add any more speech. Restrained camera, precise continuity, no dissolve or extra faces.",
+    "duration": 13,
+    "resolution": "768P",
+    "aspect_ratio": "16:9",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa92424/LyDhYP5SWftNSvzvYL40a_doug.jpeg",
+      "https://v3b.fal.media/files/b/0aa92424/9KyWN7I_c129ulw0A84mf_doug-closeup.png",
+      "https://v3b.fal.media/files/b/0aa92424/ovkbcVXW3rswoZvnUQyed_sam.jpeg",
+      "https://v3b.fal.media/files/b/0aa92424/9wW0ycDRZNhwg1dW91sTe_sam-closeup.png"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa92424/15qZfnRGjd2NcxDNSCjnR_doug-leone-reference-10s.mp3"
+    ]
+  },
+  "submit_started_at": "2026-09-05T00:59:29.712Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f13-e4d3-7d02-bbce-489ac69133e8",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-e4d3-7d02-bbce-489ac69133e8",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-e4d3-7d02-bbce-489ac69133e8/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-e4d3-7d02-bbce-489ac69133e8/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f13-e4d3-7d02-bbce-489ac69133e8",
+  "submitted_at": "2026-09-05T00:59:29.914Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f13-e4d3-7d02-bbce-489ac69133e8",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-e4d3-7d02-bbce-489ac69133e8",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-e4d3-7d02-bbce-489ac69133e8/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-e4d3-7d02-bbce-489ac69133e8/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 35.75399994850159
+    }
+  },
+  "last_checked_at": "2026-09-05T01:02:06.187Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa92426/Lnkrk1pZ50QgGmgW1zKG1_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "Lnkrk1pZ50QgGmgW1zKG1_minimax-h3.mp4",
+        "file_size": 9213752
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is the executive depicted in <Picture 2> with the facial likeness of <Picture 1>, wearing a navy suit, white collared shirt, eyeglasses, and burgundy tie.\n<Subject 2> is the executive depicted in <Picture 4> with the facial likeness of <Picture 3>, wearing a dark tailored suit and black necktie.\n<Subject 3> is the dimly lit executive boardroom from <Picture 2> and <Picture 4>, featuring a dark polished mahogany table, water glasses, paper documents, and predawn city views through floor-to-ceiling windows.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1).\n\nsummary:\n[reference generation + audio reference] In a muted predawn boardroom homage to Margin Call, <Subject 1> (S1) addresses the silently tense <Subject 2> across the table in <Subject 3>, with dialogue timbre guided by <Audio 1>.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1], [Shot 3]): fully_preserved - facial features from <Picture 1> and attire/framing from <Picture 2>.\n<Subject 2> (appears in [Shot 2]): fully_preserved - facial features from <Picture 3> and attire/framing from <Picture 4>.\n<Picture 1>: attribute_transfer - facial likeness applied to <Subject 1>.\n<Picture 2>: fully_preserved - styling, suit, and composition for <Subject 1>.\n<Picture 3>: attribute_transfer - facial likeness applied to <Subject 2>.\n<Picture 4>: fully_preserved - styling, suit, and composition for <Subject 2>.\n<Audio 1>: reference - vocal timbre, register, and authoritative cadence mapped to <Subject 1> (S1).\n\ndetailed_description:\nCinematic, desaturated cyan-gray financial thriller aesthetic with subdued overhead lighting, deep mahogany textures, and subtle 35mm film grain.\n\n[Shot 1] Medium close-up of <Subject 1> (S1) seated at the head of the conference table in <Subject 3>. The camera executes a Push In with small amplitude at slow speed. Resting his hand beside a document, he looks slightly camera-right toward <Subject 2>. At 00:00.250, <Subject 1> (S1) speaks calmly and dryly using the voice timbre of <Audio 1>: <d>[English] So Sam, why don't you tell me what you think is going on here, and please[/d].\n\n[Shot 2] At 00:03.500, the shot cuts to a medium close-up of <Subject 2> seated across the table in <Subject 3>. Static Shot. <Subject 2> remains completely silent with closed lips, maintaining a tense, guarded stare toward <Subject 1>. Off-screen, <Subject 1> (S1) continues delivering his line: <d>[English] speak as you might to a young child or a golden[/d].\n\n[Shot 3] At 00:05.500, the shot cuts back to a medium close-up of <Subject 1> (S1) in <Subject 3>. Static Shot. <Subject 1> concludes his line: <d>[English] retriever.[/d], completing the word by 00:12.100. A faint, knowing smirk forms on his face before his mouth gently closes, his steady gaze locked onto <Subject 2> until the shot concludes.\n\noverall_soundscape:\nMuted executive boardroom acoustics with a subtle, low-frequency HVAC hum and extremely faint, distant city air beyond the glass.\n\nnon_diegetic_music:\nN/A",
+      "seed": 59788655,
+      "timings": {
+        "inference": 20.7379039189982
+      }
+    },
+    "requestId": "01a06f13-e4d3-7d02-bbce-489ac69133e8"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-simple-01.mp4",
+  "output_sha256": "78176a94086b2ac43bfe543cd89f6d53df9c0688efb0bb4fa18a6ae234924cc2",
+  "output_bytes": 9213752,
+  "downloaded_at": "2026-09-05T01:02:08.485Z"
+}

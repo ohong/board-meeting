@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-09-05T00:43:18.719Z",
+  "http_status": 403,
+  "body": {
+    "error": {
+      "type": "authorization_error",
+      "message": "This API key is not permitted to perform this action."
+    }
+  }
+}

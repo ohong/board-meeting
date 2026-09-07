@@ -1,0 +1,17 @@
+{
+  "shot_id": "h3-analyst-01",
+  "model": "minimax/h3-max/reference-to-video",
+  "prompt": "Fictional photorealistic homage to the predawn executive boardroom scene in Margin Call (2011), recast with the named tech figures. Color, muted cyan-gray executive office lighting, natural skin, dark polished mahogany table, printed reports and water glasses, black leather chairs, night-city windows, subtle film grain. Restrained financial-thriller acting and camera work. Preserve every identity from the original reference photographs. New suits and setting are intentional. Native synchronized English dialogue, quiet room tone only, no music, no captions, no text, no logos, no narrator. Image 1 is Marc Andreessen's original identity and Image 2 his exact blue-tie seated shot. Image 3 is Sam Altman's original identity and Image 4 Sam's dark-suit, black-tie analyst shot. Exactly two people appear in separate shots. Audio 1 is Marc Andreessen's voice reference. Match its register, timbre and American accent for Marc only, with a controlled slightly uneasy professional delivery. Do not copy the reference audio's words or subject. 0.0-2.8 seconds: medium close-up of Marc as he glances toward the far end of the table and says exactly \"Well, that's Sam Altman here.\" 2.8-5.0 seconds: direct cut to Sam in the framing of Image 4. Sam sits a little straighter, looks slightly camera-left toward Doug, and says only \"Sir.\" Sam has his own soft mid-register adult American male voice, slightly nasal and careful, appropriate to Sam Altman. Do not use Marc's voice for Sam. End in a short nervous silence. Natural separate turns and synchronized lips. No other dialogue, no additional person, no split screen or dissolve.",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/marc-closeup.png",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/sam-closeup.png"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3"
+  ],
+  "duration": 5,
+  "resolution": "768P",
+  "aspect_ratio": "16:9"
+}

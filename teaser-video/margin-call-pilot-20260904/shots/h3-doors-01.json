@@ -1,0 +1,18 @@
+{
+  "shot_id": "h3-doors-01",
+  "model": "minimax/h3-max/reference-to-video",
+  "prompt": "Fictional photorealistic homage to Margin Call (2011), early-morning executive boardroom, muted cool color palette, natural skin, dark polished mahogany table, black leather chairs, printed reports and water glasses, Manhattan windows before dawn, low office practical light, subtle 35mm film grain, serious restrained acting. No music, no captions, no text, no logo or narrator. Images 1 through 6 are the strict original identity references: Marc Andreessen, Sam Altman, Daniel Ek, Brian Armstrong, Tobi Lutke, Dana White, respectively. Image 7 is the set and wardrobe reference only; do not copy its standing Doug into this first shot. Exactly the six named men appear. A single continuous wide cinematic shot from inside the room looking toward its GLASS DOUBLE DOORS on the opposite end from the head chair. The clear glass doors open inward as the six men file in with quiet purposeful urgency, Marc and Sam in front, the other four following closely. Track backward very slowly as they walk into the large boardroom toward the table. They wear the same dark suits, pale shirts and subdued ties as the set reference. Preserve each person's face and glasses from the portraits, including the distinctions among bald heads. The head of the table remains empty. Only soft shoes on carpet, a slight glass-door latch and subdued fabric movement, absolutely no speech. End with them arriving beside their chairs. This is an entrance shot, not a posed portrait or a montage.",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/boardroom-wide.png"
+  ],
+  "audio_paths": [],
+  "duration": 5,
+  "resolution": "768P",
+  "aspect_ratio": "16:9"
+}

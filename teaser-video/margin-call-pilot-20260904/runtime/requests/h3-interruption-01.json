@@ -1,0 +1,131 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "h3-interruption-01",
+  "config": {
+    "shot_id": "h3-interruption-01",
+    "model": "minimax/h3-max/reference-to-video",
+    "prompt": "Fictional photorealistic homage to the predawn executive boardroom scene in Margin Call (2011), recast with the named tech figures. Color, muted cyan-gray executive office lighting, natural skin, dark polished mahogany table, printed reports and water glasses, black leather chairs, night-city windows, subtle film grain. Restrained financial-thriller acting and camera work. Preserve every identity from the original reference photographs. New suits and setting are intentional. Native synchronized English dialogue, quiet room tone only, no music, no captions, no text, no logos, no narrator. Image 1 is Doug Leone's original identity; Image 2 fixes his exact face, glasses, navy suit, burgundy tie, desk and framing. One medium close-up, head almost frontal, eyes just camera-right toward Marc and then slightly farther down the table. Doug interrupts without raising his voice. Audio 1 is Doug Leone's voice reference. Use its vocal timbre, register and American accent for Doug only, with measured dry conversational authority. Do not copy the reference recording's words or subject. At 0.2 seconds he says exactly: \"Marc, it's a little early for all that. How about in English? Actually I'd like to hear from the guy who put this thing together.\" A short dry pause after English, then his gaze moves toward the analyst. Complete all words by 10.3 seconds, hold through end. Small one-handed calming gesture above the report only, no broad smile or theatrical scolding. Natural lips and facial texture, no cuts.",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+    ],
+    "duration": 11,
+    "resolution": "768P",
+    "aspect_ratio": "16:9"
+  },
+  "config_sha256": "b4ea578a80c6c45706ffdd52449df315e206c494914c0261c5e51c87968e470a",
+  "assets": [
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "sha256": "c850ce3b0bce23a04ae1855f2e89aa822e46ad1ee821fe005c9eb2cfbf123f9f",
+      "bytes": 510806,
+      "content_type": "image/jpeg",
+      "width": 2400,
+      "height": 1920,
+      "url": "https://v3b.fal.media/files/b/0aa92423/yqzt52LILGs1vmfXWWcRr_doug.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png",
+      "sha256": "1d68e4e06e51c4ee6e8e2ae18488e0dfc357e3486a6dd002608e5b5832816c28",
+      "bytes": 1887072,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92423/TB1TMeuwR8p0ez83fFOMT_doug-closeup.png"
+    },
+    {
+      "kind": "audio",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3",
+      "sha256": "cfccd4aa6ccb7a868a605052bee07e32823a80ed532564253a397efe0f9bdb18",
+      "bytes": 241415,
+      "content_type": "audio/mpeg",
+      "duration_seconds": 10,
+      "url": "https://v3b.fal.media/files/b/0aa92423/-18eT9i8Ah6FCJkp05Z7a_doug-leone-reference-10s.mp3"
+    }
+  ],
+  "reserved_cents": 113,
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 6836.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 2740.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "video_tokens_per_second": 7459,
+    "audio_tokens_per_second": 80,
+    "estimated_cents": 93.480953125,
+    "reserved_cents": 113,
+    "buffer": "10% plus $0.10"
+  },
+  "created_at": "2026-09-05T00:59:15.762Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Fictional photorealistic homage to the predawn executive boardroom scene in Margin Call (2011), recast with the named tech figures. Color, muted cyan-gray executive office lighting, natural skin, dark polished mahogany table, printed reports and water glasses, black leather chairs, night-city windows, subtle film grain. Restrained financial-thriller acting and camera work. Preserve every identity from the original reference photographs. New suits and setting are intentional. Native synchronized English dialogue, quiet room tone only, no music, no captions, no text, no logos, no narrator. Image 1 is Doug Leone's original identity; Image 2 fixes his exact face, glasses, navy suit, burgundy tie, desk and framing. One medium close-up, head almost frontal, eyes just camera-right toward Marc and then slightly farther down the table. Doug interrupts without raising his voice. Audio 1 is Doug Leone's voice reference. Use its vocal timbre, register and American accent for Doug only, with measured dry conversational authority. Do not copy the reference recording's words or subject. At 0.2 seconds he says exactly: \"Marc, it's a little early for all that. How about in English? Actually I'd like to hear from the guy who put this thing together.\" A short dry pause after English, then his gaze moves toward the analyst. Complete all words by 10.3 seconds, hold through end. Small one-handed calming gesture above the report only, no broad smile or theatrical scolding. Natural lips and facial texture, no cuts.",
+    "duration": 11,
+    "resolution": "768P",
+    "aspect_ratio": "16:9",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa92423/yqzt52LILGs1vmfXWWcRr_doug.jpeg",
+      "https://v3b.fal.media/files/b/0aa92423/TB1TMeuwR8p0ez83fFOMT_doug-closeup.png"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa92423/-18eT9i8Ah6FCJkp05Z7a_doug-leone-reference-10s.mp3"
+    ]
+  },
+  "submit_started_at": "2026-09-05T00:59:18.727Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f13-b967-7a93-9b8f-e984babc5b00",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-b967-7a93-9b8f-e984babc5b00",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-b967-7a93-9b8f-e984babc5b00/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-b967-7a93-9b8f-e984babc5b00/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f13-b967-7a93-9b8f-e984babc5b00",
+  "submitted_at": "2026-09-05T00:59:18.835Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f13-b967-7a93-9b8f-e984babc5b00",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-b967-7a93-9b8f-e984babc5b00",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-b967-7a93-9b8f-e984babc5b00/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-b967-7a93-9b8f-e984babc5b00/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 25.996999979019165
+    }
+  },
+  "last_checked_at": "2026-09-05T01:02:02.084Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa92424/6M4f-QN0raM9VOorxC_tj_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "6M4f-QN0raM9VOorxC_tj_minimax-h3.mp4",
+        "file_size": 7364816
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is the senior executive based on the identity in <Picture 1> with the exact styling, navy suit, burgundy tie, glasses, and boardroom setup from <Picture 2>.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1).\n\nsummary:\n[reference generation + audio reference] In a dimly lit executive boardroom, <Subject 1> speaks calmly across the table, requesting a plain-spoken explanation from an analyst in a continuous medium close-up shot.\n\nretention_analysis:\n<Picture 1> (appears in [Shot 1]): attribute_transfer - provides facial structure and identity for <Subject 1>.\n<Picture 2> (appears in [Shot 1]): fully_preserved - framing, desk layout, glasses, suit, and boardroom environment are carried directly into the shot.\n<Audio 1>: reference - used for the voice timbre, pitch register, and dry American delivery of <Subject 1> (S1).\n<Subject 1> (appears in [Shot 1]): fully_preserved - remains the central subject throughout the single shot.\n\ndetailed_description:\nThe scene features a restrained financial-thriller visual style with muted cyan-gray corporate lighting, cool shadows, and soft film grain. \n\n[Shot 1] A continuous, static medium close-up frames <Subject 1> (S1) seated behind a polished dark mahogany table, exactly matching <Picture 2>. On the desk sit a printed financial document and a glass of water, backed by a darkened boardroom window revealing a pre-dawn skyline. <Subject 1> (S1) directs his gaze slightly camera-right toward Marc with a composed, serious expression. At 00:00.200, <Subject 1> (S1) begins speaking in a measured, dry tone matching the vocal timbre of <Audio 1>: <d>[English] Marc, it's a little early for all that. How about in English? Actually I'd like to hear from the guy who put this thing together.</d> A subtle one-handed calming gesture rests above the printed paper. After saying \"English\", he pauses briefly and shifts his gaze slightly further down the table toward the unseen analyst before completing his sentence. The dialogue finishes cleanly by 00:10.300, and <Subject 1> holds a steady, attentive posture through 00:11.000 as the static camera maintains framing without any cuts.\n\noverall_soundscape:\nSubtle low-frequency air conditioning hum and quiet executive room tone, paired with the faint dry rustle of suit fabric during subtle hand movements.\n\nnon_diegetic_music:\nN/A",
+      "seed": 606859344,
+      "timings": {
+        "inference": 14.173374823003542
+      }
+    },
+    "requestId": "01a06f13-b967-7a93-9b8f-e984babc5b00"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-interruption-01.mp4",
+  "output_sha256": "c76dd61da89d733cb629c780ed8edeadc449c0e3784eb3516d6acdda8c9d942d",
+  "output_bytes": 7364816,
+  "downloaded_at": "2026-09-05T01:02:04.140Z"
+}

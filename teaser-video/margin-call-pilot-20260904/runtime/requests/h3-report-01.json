@@ -1,0 +1,131 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "h3-report-01",
+  "config": {
+    "shot_id": "h3-report-01",
+    "model": "minimax/h3-max/reference-to-video",
+    "prompt": "Fictional photorealistic homage to the predawn executive boardroom scene in Margin Call (2011), recast with the named tech figures. Color, muted cyan-gray executive office lighting, natural skin, dark polished mahogany table, printed reports and water glasses, black leather chairs, night-city windows, subtle film grain. Restrained financial-thriller acting and camera work. Preserve every identity from the original reference photographs. New suits and setting are intentional. Native synchronized English dialogue, quiet room tone only, no music, no captions, no text, no logos, no narrator. Image 1 is Marc Andreessen's strict original identity. Image 2 is the exact framing, charcoal suit, pale blue shirt, blue tie, pose and room for this shot. One continuous medium close-up of Marc, looking slightly camera-left toward Doug just off screen. His right index finger settles on the top page of the printed report. He begins to explain with slight nervous confidence. Audio 1 is Marc Andreessen's voice reference. Match its register, timbre and American accent for Marc only, with a controlled slightly uneasy professional delivery. Do not copy the reference audio's words or subject. At 0.3 seconds Marc says exactly: \"Well, Mr. Leone, if you look here at the top page of this printout...\" Finish the word printout fully by 5.6 seconds. His unfinished thought trails into a small pause because the next shot will interrupt him. Nobody else speaks or appears. Locked camera, no large gesture or broad smile. Exact identity and natural synchronized lips.",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/marc-closeup.png"
+    ],
+    "audio_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3"
+    ],
+    "duration": 6,
+    "resolution": "768P",
+    "aspect_ratio": "16:9"
+  },
+  "config_sha256": "9bffcba1c84fb8c85b67be5764a5fe4f8ee4d085a0efc51b2b15e53d07d8edcb",
+  "assets": [
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "sha256": "4e4adfdc325c757624e37d82831a45450e558a25e7ad766c656692c90c9424da",
+      "bytes": 482690,
+      "content_type": "image/jpeg",
+      "width": 1920,
+      "height": 2400,
+      "url": "https://v3b.fal.media/files/b/0aa92423/sCDNtTxnivnj7mURoos-R_marc.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/marc-closeup.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/marc-closeup.png",
+      "sha256": "ac1bea252f98a4eb4eb254c869d7af2d3244da5249f744edf4bcf112abc28a25",
+      "bytes": 1945326,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92423/lMQDE_gyiK20cys0oVPEP_marc-closeup.png"
+    },
+    {
+      "kind": "audio",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/marc-andreessen-reference-8s6.mp3",
+      "sha256": "16678ef86e2aeb44897cb57dd7cb8ed4b4e9f58c01e875f59f2498420b2b1b2c",
+      "bytes": 208187,
+      "content_type": "audio/mpeg",
+      "duration_seconds": 8.6,
+      "url": "https://v3b.fal.media/files/b/0aa92423/c8iA2UEZcCKrqbX21bxKE_marc-andreessen-reference-8s6.mp3"
+    }
+  ],
+  "reserved_cents": 69,
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 6724.4765625,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 2628.4765625,
+    "reference_cents_per_1000_tokens": 2,
+    "video_tokens_per_second": 7459,
+    "audio_tokens_per_second": 80,
+    "estimated_cents": 53.256953125,
+    "reserved_cents": 69,
+    "buffer": "10% plus $0.10"
+  },
+  "created_at": "2026-09-05T00:59:12.608Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Fictional photorealistic homage to the predawn executive boardroom scene in Margin Call (2011), recast with the named tech figures. Color, muted cyan-gray executive office lighting, natural skin, dark polished mahogany table, printed reports and water glasses, black leather chairs, night-city windows, subtle film grain. Restrained financial-thriller acting and camera work. Preserve every identity from the original reference photographs. New suits and setting are intentional. Native synchronized English dialogue, quiet room tone only, no music, no captions, no text, no logos, no narrator. Image 1 is Marc Andreessen's strict original identity. Image 2 is the exact framing, charcoal suit, pale blue shirt, blue tie, pose and room for this shot. One continuous medium close-up of Marc, looking slightly camera-left toward Doug just off screen. His right index finger settles on the top page of the printed report. He begins to explain with slight nervous confidence. Audio 1 is Marc Andreessen's voice reference. Match its register, timbre and American accent for Marc only, with a controlled slightly uneasy professional delivery. Do not copy the reference audio's words or subject. At 0.3 seconds Marc says exactly: \"Well, Mr. Leone, if you look here at the top page of this printout...\" Finish the word printout fully by 5.6 seconds. His unfinished thought trails into a small pause because the next shot will interrupt him. Nobody else speaks or appears. Locked camera, no large gesture or broad smile. Exact identity and natural synchronized lips.",
+    "duration": 6,
+    "resolution": "768P",
+    "aspect_ratio": "16:9",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa92423/sCDNtTxnivnj7mURoos-R_marc.jpeg",
+      "https://v3b.fal.media/files/b/0aa92423/lMQDE_gyiK20cys0oVPEP_marc-closeup.png"
+    ],
+    "reference_audio_urls": [
+      "https://v3b.fal.media/files/b/0aa92423/c8iA2UEZcCKrqbX21bxKE_marc-andreessen-reference-8s6.mp3"
+    ]
+  },
+  "submit_started_at": "2026-09-05T00:59:15.524Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f13-aceb-7930-acfa-c00f78ddd705",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-aceb-7930-acfa-c00f78ddd705",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-aceb-7930-acfa-c00f78ddd705/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-aceb-7930-acfa-c00f78ddd705/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f13-aceb-7930-acfa-c00f78ddd705",
+  "submitted_at": "2026-09-05T00:59:15.662Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f13-aceb-7930-acfa-c00f78ddd705",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-aceb-7930-acfa-c00f78ddd705",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-aceb-7930-acfa-c00f78ddd705/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f13-aceb-7930-acfa-c00f78ddd705/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 17.82699990272522
+    }
+  },
+  "last_checked_at": "2026-09-05T01:02:00.219Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa92424/6X3vDDeXW_8K6O5V46G3J_minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "6X3vDDeXW_8K6O5V46G3J_minimax-h3.mp4",
+        "file_size": 5055782
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is the executive man featuring the facial identity from <Picture 1>, styled in the charcoal suit, pale blue dress shirt, and boardroom setting shown in <Picture 2>.\n<Audio 1> is the voice-timbre reference for <Subject 1> (S1).\n\nsummary:\n[reference generation + audio reference] The video presents <Subject 1> seated in a dim corporate boardroom, delivering a tense, restrained line of dialogue while gesturing to a document on a polished table.\n\nretention_analysis:\n<Picture 1> (appears in [Shot 1]): attribute_transfer - facial likeness and features mapped onto <Subject 1>.\n<Picture 2> (appears in [Shot 1]): fully_preserved - composition, charcoal suit, pale blue shirt, dark tie, pose, and boardroom environment.\n<Subject 1> (appears in [Shot 1]): fully_preserved - single executive subject throughout the video.\n<Audio 1>: reference - vocal timbre, pitch register, and American accent for <Subject 1> (S1).\n\ndetailed_description:\nPhotorealistic financial thriller aesthetic with muted cyan-gray predawn lighting, sharp contrast, and subtle 35mm film grain.\n\n[Shot 1] The camera holds a locked medium close-up on <Subject 1> (S1) seated in a high-back black leather chair behind a dark mahogany table, framed identically to <Picture 2>. His facial identity strictly matches <Picture 1>. Outside the high-rise windows, cold predawn city lights glow softly. On the table sits a printed report alongside a clear glass of water. <Subject 1> rests his right hand on the document, his index finger pressing onto the top page. Looking slightly camera-left toward an off-screen listener, <Subject 1> (S1) speaks with a controlled, uneasy cadence matching <Audio 1>:\n<d>[English] Well, Mr. Leone, if you look here at the top page of this printout...</d>\nThe speech begins at 00:00.300 and concludes the word \"printout\" at 00:05.600, trailing off into a brief, suspended silence with lips slightly parted. The camera operates as a completely Static Shot with no pan, tilt, or zoom.\n\noverall_soundscape:\nFaint low-frequency executive room tone featuring subtle HVAC ventilation hum and soft acoustic dampening.\n\nnon_diegetic_music:\nN/A",
+      "seed": 441276025,
+      "timings": {
+        "inference": 5.90155824701651
+      }
+    },
+    "requestId": "01a06f13-aceb-7930-acfa-c00f78ddd705"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-report-01.mp4",
+  "output_sha256": "a09a8cd71058012f9bc4c2fb82196ca53c8f6fa4054663384a88667e37d4d60d",
+  "output_bytes": 5055782,
+  "downloaded_at": "2026-09-05T01:02:01.795Z"
+}

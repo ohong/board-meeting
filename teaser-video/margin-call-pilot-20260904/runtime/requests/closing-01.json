@@ -1,0 +1,166 @@
+{
+  "shot_id": "closing-01",
+  "config": {
+    "shot_id": "closing-01",
+    "prompt": "A fictional cinematic performance by Doug Leone in a homage to the boardroom scene from Margin Call (2011). @Image1 is the original identity photograph of Doug Leone: preserve his face, thin rectangular eyeglasses, bald head, age and facial proportions. @Image2 is the starting composition, wardrobe, lighting and room: use this frame as the visual anchor throughout. One continuous eight-second color shot, restrained slow push-in, no cuts. Doug sits at the head of the dark mahogany boardroom table in a navy suit, white shirt and muted burgundy tie. Other people stay outside the frame. His gaze stays just camera-right toward Sam, who is off screen. His right forearm rests beside the report. Cold predawn corporate stillness, natural muted colors, subtle film grain, realistic skin. Quietly commanding, almost friendly, with a dry smile beginning only at the end.\nA single male voice, belonging only to the on-screen Doug. Use a mature Italian-American man's voice in his late sixties: low-mid pitch, slightly rough and resonant, restrained Italian-influenced American English, measured understated authority, conversational and dry. Match the identity implied by the reference and keep this voice steady. At 0.5 seconds he says exactly and only: \"I didn't get here on my brains I can assure you of that.\" Natural spoken timing, one slight pause after \"brains\", finish by 7.1 seconds and hold his faint smile through the end. Precise synchronized lips, natural cheeks and breathing. Clean close-miked dialogue with quiet room tone. No music, no narrator, no other speech, no subtitles, no text, no laughter. Preserve his glasses and facial identity without morphing.",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png"
+    ],
+    "duration": 8,
+    "resolution": "720p",
+    "aspect_ratio": "16:9"
+  },
+  "config_sha256": "bc614f473842a706cf1fb770922305b12325f9b8ed934e26ca16c211edbe4b00",
+  "assets": [
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+      "sha256": "c850ce3b0bce23a04ae1855f2e89aa822e46ad1ee821fe005c9eb2cfbf123f9f",
+      "bytes": 510806,
+      "content_type": "image/jpeg",
+      "url": "https://v3b.fal.media/files/b/0aa923b7/9MA9Ny58-FgGlIbDygv9w_doug.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png",
+      "sha256": "1d68e4e06e51c4ee6e8e2ae18488e0dfc357e3486a6dd002608e5b5832816c28",
+      "bytes": 1887072,
+      "content_type": "image/png",
+      "url": "https://v3b.fal.media/files/b/0aa923b7/6yDllK0pm4CM-wEO4pbEM_doug-closeup.png"
+    }
+  ],
+  "reserved_cents": 422,
+  "pricing": {
+    "rate_cents_per_second": 49,
+    "reference_video_seconds": 0,
+    "video_multiplier": null,
+    "buffer": "5% plus $0.10"
+  },
+  "model": "bytedance/seedance-2.5/reference-to-video",
+  "created_at": "2026-09-05T00:41:16.431Z",
+  "state": "generation_failed",
+  "input": {
+    "prompt": "A fictional cinematic performance by Doug Leone in a homage to the boardroom scene from Margin Call (2011). @Image1 is the original identity photograph of Doug Leone: preserve his face, thin rectangular eyeglasses, bald head, age and facial proportions. @Image2 is the starting composition, wardrobe, lighting and room: use this frame as the visual anchor throughout. One continuous eight-second color shot, restrained slow push-in, no cuts. Doug sits at the head of the dark mahogany boardroom table in a navy suit, white shirt and muted burgundy tie. Other people stay outside the frame. His gaze stays just camera-right toward Sam, who is off screen. His right forearm rests beside the report. Cold predawn corporate stillness, natural muted colors, subtle film grain, realistic skin. Quietly commanding, almost friendly, with a dry smile beginning only at the end.\nA single male voice, belonging only to the on-screen Doug. Use a mature Italian-American man's voice in his late sixties: low-mid pitch, slightly rough and resonant, restrained Italian-influenced American English, measured understated authority, conversational and dry. Match the identity implied by the reference and keep this voice steady. At 0.5 seconds he says exactly and only: \"I didn't get here on my brains I can assure you of that.\" Natural spoken timing, one slight pause after \"brains\", finish by 7.1 seconds and hold his faint smile through the end. Precise synchronized lips, natural cheeks and breathing. Clean close-miked dialogue with quiet room tone. No music, no narrator, no other speech, no subtitles, no text, no laughter. Preserve his glasses and facial identity without morphing.",
+    "duration": "8",
+    "resolution": "720p",
+    "aspect_ratio": "16:9",
+    "generate_audio": true,
+    "bitrate_mode": "high",
+    "image_urls": [
+      "https://v3b.fal.media/files/b/0aa923b7/9MA9Ny58-FgGlIbDygv9w_doug.jpeg",
+      "https://v3b.fal.media/files/b/0aa923b7/6yDllK0pm4CM-wEO4pbEM_doug-closeup.png"
+    ]
+  },
+  "submit_started_at": "2026-09-05T00:41:19.600Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f03-42da-7ff0-82d2-95b82ce27e04",
+    "response_url": "https://queue.fal.run/bytedance/seedance-2.5/requests/01a06f03-42da-7ff0-82d2-95b82ce27e04",
+    "status_url": "https://queue.fal.run/bytedance/seedance-2.5/requests/01a06f03-42da-7ff0-82d2-95b82ce27e04/status",
+    "cancel_url": "https://queue.fal.run/bytedance/seedance-2.5/requests/01a06f03-42da-7ff0-82d2-95b82ce27e04/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f03-42da-7ff0-82d2-95b82ce27e04",
+  "submitted_at": "2026-09-05T00:41:19.879Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f03-42da-7ff0-82d2-95b82ce27e04",
+    "response_url": "https://queue.fal.run/bytedance/seedance-2.5/requests/01a06f03-42da-7ff0-82d2-95b82ce27e04",
+    "status_url": "https://queue.fal.run/bytedance/seedance-2.5/requests/01a06f03-42da-7ff0-82d2-95b82ce27e04/status",
+    "cancel_url": "https://queue.fal.run/bytedance/seedance-2.5/requests/01a06f03-42da-7ff0-82d2-95b82ce27e04/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 3.9529998302459717
+    }
+  },
+  "last_checked_at": "2026-09-05T00:41:57.351Z",
+  "last_error": {
+    "operation": "result",
+    "at": "2026-09-05T00:46:10.664Z",
+    "http_status": 422,
+    "error_name": "ValidationError",
+    "body": {
+      "detail": [
+        {
+          "loc": [
+            "body",
+            "image_urls"
+          ],
+          "msg": "The images or videos provided may contain likenesses of real people or other private information that cannot be processed.",
+          "type": "content_policy_violation",
+          "url": "https://docs.fal.ai/errors#content_policy_violation",
+          "ctx": {
+            "extra_info": {
+              "reason": "partner_validation_failed"
+            }
+          },
+          "input": {
+            "bitrate_mode": "high",
+            "prompt": "A fictional cinematic performance by Doug Leone in a homage to the boardroom scene from Margin Call (2011). @Image1 is the original identity photograph of Doug Leone: preserve his face, thin rectangular eyeglasses, bald head, age and facial proportions. @Image2 is the starting composition, wardrobe, lighting and room: use this frame as the visual anchor throughout. One continuous eight-second color shot, restrained slow push-in, no cuts. Doug sits at the head of the dark mahogany boardroom table in a navy suit, white shirt and muted burgundy tie. Other people stay outside the frame. His gaze stays just camera-right toward Sam, who is off screen. His right forearm rests beside the report. Cold predawn corporate stillness, natural muted colors, subtle film grain, realistic skin. Quietly commanding, almost friendly, with a dry smile beginning only at the end.\nA single male voice, belonging only to the on-screen Doug. Use a mature Italian-American man's voice in his late sixties: low-mid pitch, slightly rough and resonant, restrained Italian-influenced American English, measured understated authority, conversational and dry. Match the identity implied by the reference and keep this voice steady. At 0.5 seconds he says exactly and only: \"I didn't get here on my brains I can assure you of that.\" Natural spoken timing, one slight pause after \"brains\", finish by 7.1 seconds and hold his faint smile through the end. Precise synchronized lips, natural cheeks and breathing. Clean close-miked dialogue with quiet room tone. No music, no narrator, no other speech, no subtitles, no text, no laughter. Preserve his glasses and facial identity without morphing.",
+            "image_urls": [
+              "https://v3b.fal.media/files/b/0aa923b7/9MA9Ny58-FgGlIbDygv9w_doug.jpeg",
+              "https://v3b.fal.media/files/b/0aa923b7/6yDllK0pm4CM-wEO4pbEM_doug-closeup.png"
+            ],
+            "video_urls": [],
+            "audio_urls": [],
+            "resolution": "720p",
+            "duration": "8",
+            "generate_audio": true,
+            "aspect_ratio": "16:9",
+            "end_user_id": null
+          }
+        }
+      ]
+    },
+    "message": "result failed (HTTP 422): content_policy_violation: body.image_urls: The images or videos provided may contain likenesses of real people or other private information that cannot be processed."
+  },
+  "errors": [
+    {
+      "operation": "result",
+      "at": "2026-09-05T00:46:10.664Z",
+      "http_status": 422,
+      "error_name": "ValidationError",
+      "body": {
+        "detail": [
+          {
+            "loc": [
+              "body",
+              "image_urls"
+            ],
+            "msg": "The images or videos provided may contain likenesses of real people or other private information that cannot be processed.",
+            "type": "content_policy_violation",
+            "url": "https://docs.fal.ai/errors#content_policy_violation",
+            "ctx": {
+              "extra_info": {
+                "reason": "partner_validation_failed"
+              }
+            },
+            "input": {
+              "bitrate_mode": "high",
+              "prompt": "A fictional cinematic performance by Doug Leone in a homage to the boardroom scene from Margin Call (2011). @Image1 is the original identity photograph of Doug Leone: preserve his face, thin rectangular eyeglasses, bald head, age and facial proportions. @Image2 is the starting composition, wardrobe, lighting and room: use this frame as the visual anchor throughout. One continuous eight-second color shot, restrained slow push-in, no cuts. Doug sits at the head of the dark mahogany boardroom table in a navy suit, white shirt and muted burgundy tie. Other people stay outside the frame. His gaze stays just camera-right toward Sam, who is off screen. His right forearm rests beside the report. Cold predawn corporate stillness, natural muted colors, subtle film grain, realistic skin. Quietly commanding, almost friendly, with a dry smile beginning only at the end.\nA single male voice, belonging only to the on-screen Doug. Use a mature Italian-American man's voice in his late sixties: low-mid pitch, slightly rough and resonant, restrained Italian-influenced American English, measured understated authority, conversational and dry. Match the identity implied by the reference and keep this voice steady. At 0.5 seconds he says exactly and only: \"I didn't get here on my brains I can assure you of that.\" Natural spoken timing, one slight pause after \"brains\", finish by 7.1 seconds and hold his faint smile through the end. Precise synchronized lips, natural cheeks and breathing. Clean close-miked dialogue with quiet room tone. No music, no narrator, no other speech, no subtitles, no text, no laughter. Preserve his glasses and facial identity without morphing.",
+              "image_urls": [
+                "https://v3b.fal.media/files/b/0aa923b7/9MA9Ny58-FgGlIbDygv9w_doug.jpeg",
+                "https://v3b.fal.media/files/b/0aa923b7/6yDllK0pm4CM-wEO4pbEM_doug-closeup.png"
+              ],
+              "video_urls": [],
+              "audio_urls": [],
+              "resolution": "720p",
+              "duration": "8",
+              "generate_audio": true,
+              "aspect_ratio": "16:9",
+              "end_user_id": null
+            }
+          }
+        ]
+      },
+      "message": "result failed (HTTP 422): content_policy_violation: body.image_urls: The images or videos provided may contain likenesses of real people or other private information that cannot be processed."
+    }
+  ],
+  "generation_outcome": "failed"
+}

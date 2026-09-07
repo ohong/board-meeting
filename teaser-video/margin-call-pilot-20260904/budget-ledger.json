@@ -1,0 +1,56 @@
+{
+  "cap_cents": 3000,
+  "currency": "USD",
+  "shots": {
+    "closing-01": {
+      "reserved_cents": 422,
+      "created_at": "2026-09-05T00:41:16.431Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/requests/closing-01.json"
+    },
+    "h3-closing-01": {
+      "reserved_cents": 87,
+      "created_at": "2026-09-05T00:55:54.444Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/requests/h3-closing-01.json"
+    },
+    "h3-welcome-01": {
+      "reserved_cents": 185,
+      "created_at": "2026-09-05T00:59:04.678Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/requests/h3-welcome-01.json"
+    },
+    "h3-report-01": {
+      "reserved_cents": 69,
+      "created_at": "2026-09-05T00:59:12.608Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/requests/h3-report-01.json"
+    },
+    "h3-interruption-01": {
+      "reserved_cents": 113,
+      "created_at": "2026-09-05T00:59:15.762Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/requests/h3-interruption-01.json"
+    },
+    "h3-analyst-01": {
+      "reserved_cents": 74,
+      "created_at": "2026-09-05T00:59:18.997Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/requests/h3-analyst-01.json"
+    },
+    "h3-simple-01": {
+      "reserved_cents": 144,
+      "created_at": "2026-09-05T00:59:24.243Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/requests/h3-simple-01.json"
+    },
+    "h3-doors-01": {
+      "reserved_cents": 119,
+      "created_at": "2026-09-05T01:04:08.251Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/requests/h3-doors-01.json"
+    },
+    "h3-chair-01": {
+      "reserved_cents": 140,
+      "created_at": "2026-09-05T01:04:15.086Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/requests/h3-chair-01.json"
+    },
+    "h3-doors-02": {
+      "reserved_cents": 126,
+      "created_at": "2026-09-05T01:09:13.332Z",
+      "record_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/requests/h3-doors-02.json"
+    }
+  }
+}

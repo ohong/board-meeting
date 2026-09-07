@@ -1,0 +1,13 @@
+{
+  "audio_unchanged": true,
+  "files": [
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/exports/margin-call-tech-rough-01.mp4",
+      "decoded_pcm_sha256": "SHA256=30ddf2eb9d4a356dd0f939af18d4e0f45c283bf1230bf6e564661e2dd0f0c5ed"
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/margin-call-tech-58s.mp4",
+      "decoded_pcm_sha256": "SHA256=30ddf2eb9d4a356dd0f939af18d4e0f45c283bf1230bf6e564661e2dd0f0c5ed"
+    }
+  ]
+}

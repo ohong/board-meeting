@@ -1,0 +1,207 @@
+{
+  "model": "minimax/h3-max/reference-to-video",
+  "shot_id": "h3-doors-02",
+  "config": {
+    "shot_id": "h3-doors-02",
+    "model": "minimax/h3-max/reference-to-video",
+    "prompt": "Fictional photorealistic Margin Call (2011) boardroom homage. Exactly SIX executives enter; there is no chairman in this shot. Image 1 is Marc Andreessen, Image 2 Sam Altman, Image 3 Daniel Ek, Image 4 Brian Armstrong, Image 5 Tobi Lutke, Image 6 Dana White. These six original portraits are strict identity references. Image 7 shows Marc's charcoal suit and blue tie, Image 8 Sam's charcoal suit and black tie, Image 9 the other four men's precise faces, dark suits and ties, in left-to-right order Daniel, Brian, Tobi, Dana. Images 7-9 also provide the muted predawn blue-gray executive-office palette and realistic film texture. Do not copy their seated poses.\nOne five-second wide cinematic entrance shot. Two CLEAR GLASS DOORS swing inward at the entrance to a spacious dark executive boardroom. The camera is just inside the room, offset to the side of the doorway, showing the six executives in three-quarter view as they walk through the doors and along the polished mahogany conference table. Marc and Sam lead, with Daniel and Brian following, then Tobi and Dana. The end chair remains EMPTY throughout. There are exactly six men and no seventh person. Everyone is a distinctly recognizable reference identity with the correct glasses and facial hair. Natural purposeful walking, restrained tense expressions, heads mostly directed toward their seats, no smiles or speech. A subtle slow backward track as they enter. Black leather chairs, thin printed financial reports and water glasses at every seat, muted Manhattan city lights through floor-to-ceiling windows, cold early-morning office practical illumination, dark wood and cyan-gray walls, natural skin, subtle 35mm film grain. Realistic bodies and stable faces, no morphing or duplicate men. Quiet footsteps, glass-door latch, clothing rustle and room tone only. No dialogue, music, captions, text, logo, cuts, collage or split screen. End as they reach their assigned chairs; the chairman arrives in a later shot.",
+    "image_paths": [
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/marc-closeup.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/sam-closeup.png",
+      "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/four-reactions.png"
+    ],
+    "audio_paths": [],
+    "duration": 5,
+    "resolution": "768P",
+    "aspect_ratio": "16:9"
+  },
+  "config_sha256": "bc803ae94bfe1627c7e5de47c2527109edf9b21639ce5ea4abb62182426676b5",
+  "assets": [
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/marc.jpeg",
+      "sha256": "4e4adfdc325c757624e37d82831a45450e558a25e7ad766c656692c90c9424da",
+      "bytes": 482690,
+      "content_type": "image/jpeg",
+      "width": 1920,
+      "height": 2400,
+      "url": "https://v3b.fal.media/files/b/0aa9245f/gULQ5M-UrFrdts62hwpCo_marc.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/sam.jpeg",
+      "sha256": "50da3d804cb70821fb15969b5fead7fa2092a96a6c01a922720831720448fd1f",
+      "bytes": 763816,
+      "content_type": "image/jpeg",
+      "width": 2400,
+      "height": 1920,
+      "url": "https://v3b.fal.media/files/b/0aa9245f/15apyFsbRsRlV6aH2CbkG_sam.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+      "sha256": "40b0d574a0d285daf2a7d50d31fa707636d7b8a299fd5dae8de8dea769f8a2de",
+      "bytes": 212312,
+      "content_type": "image/jpeg",
+      "width": 1826,
+      "height": 1620,
+      "url": "https://v3b.fal.media/files/b/0aa92476/B9oXN_VqMSfP2fHtThJ3H_daniel.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+      "sha256": "9b5176ba52b5e57c47d93ab378008ae3eb96edf45cec03cdeecec36fb626f546",
+      "bytes": 1147403,
+      "content_type": "image/jpeg",
+      "width": 3200,
+      "height": 4000,
+      "url": "https://v3b.fal.media/files/b/0aa9245f/C7eTvS7fNI5Wjl70Jv_JA_brian.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+      "sha256": "10590c997ce8517ed35b67e9a9077a366d66c47d39e5780bf4fe83eef30ad1fc",
+      "bytes": 1262510,
+      "content_type": "image/jpeg",
+      "width": 1920,
+      "height": 2400,
+      "url": "https://v3b.fal.media/files/b/0aa9245f/mWNmv6OXSNiLPFNgsQ9v3_tobi.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+      "sha256": "13428c977401523e256ef63160a0850f1c455ab959f2aaebe25f173f49ca28de",
+      "bytes": 587826,
+      "content_type": "image/jpeg",
+      "width": 1600,
+      "height": 2000,
+      "url": "https://v3b.fal.media/files/b/0aa9245f/3DEJ1WSWjXQhDR1nm5Jme_dana.jpeg"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/marc-closeup.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/marc-closeup.png",
+      "sha256": "ac1bea252f98a4eb4eb254c869d7af2d3244da5249f744edf4bcf112abc28a25",
+      "bytes": 1945326,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92476/3zWi5R-ijkur7QWvbGyeM_marc-closeup.png"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/sam-closeup.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/sam-closeup.png",
+      "sha256": "0cc133947dc0ce4e74209068376b43cd397dc53a422aa65560d3dfcd43f3add8",
+      "bytes": 1858220,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92460/pqg0gJXKHqId-prbDzgKd_sam-closeup.png"
+    },
+    {
+      "kind": "image",
+      "original_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/four-reactions.png",
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/four-reactions.png",
+      "sha256": "28f1683a3172437d940d4ab872f323fee85941e77a86cc3afb1655c43ad580e0",
+      "bytes": 1976935,
+      "content_type": "image/png",
+      "width": 1672,
+      "height": 941,
+      "url": "https://v3b.fal.media/files/b/0aa92460/V6b6smo49PfGT1bOKFceS_four-reactions.png"
+    }
+  ],
+  "reserved_cents": 126,
+  "pricing": {
+    "rate_cents_per_second": 8,
+    "reference_tokens": 36623.21875,
+    "included_reference_tokens": 4096,
+    "billable_reference_tokens": 32527.21875,
+    "reference_cents_per_1000_tokens": 2,
+    "video_tokens_per_second": 7459,
+    "audio_tokens_per_second": 80,
+    "estimated_cents": 105.0544375,
+    "reserved_cents": 126,
+    "buffer": "10% plus $0.10"
+  },
+  "created_at": "2026-09-05T01:09:13.332Z",
+  "state": "downloaded",
+  "input": {
+    "prompt": "Fictional photorealistic Margin Call (2011) boardroom homage. Exactly SIX executives enter; there is no chairman in this shot. Image 1 is Marc Andreessen, Image 2 Sam Altman, Image 3 Daniel Ek, Image 4 Brian Armstrong, Image 5 Tobi Lutke, Image 6 Dana White. These six original portraits are strict identity references. Image 7 shows Marc's charcoal suit and blue tie, Image 8 Sam's charcoal suit and black tie, Image 9 the other four men's precise faces, dark suits and ties, in left-to-right order Daniel, Brian, Tobi, Dana. Images 7-9 also provide the muted predawn blue-gray executive-office palette and realistic film texture. Do not copy their seated poses.\nOne five-second wide cinematic entrance shot. Two CLEAR GLASS DOORS swing inward at the entrance to a spacious dark executive boardroom. The camera is just inside the room, offset to the side of the doorway, showing the six executives in three-quarter view as they walk through the doors and along the polished mahogany conference table. Marc and Sam lead, with Daniel and Brian following, then Tobi and Dana. The end chair remains EMPTY throughout. There are exactly six men and no seventh person. Everyone is a distinctly recognizable reference identity with the correct glasses and facial hair. Natural purposeful walking, restrained tense expressions, heads mostly directed toward their seats, no smiles or speech. A subtle slow backward track as they enter. Black leather chairs, thin printed financial reports and water glasses at every seat, muted Manhattan city lights through floor-to-ceiling windows, cold early-morning office practical illumination, dark wood and cyan-gray walls, natural skin, subtle 35mm film grain. Realistic bodies and stable faces, no morphing or duplicate men. Quiet footsteps, glass-door latch, clothing rustle and room tone only. No dialogue, music, captions, text, logo, cuts, collage or split screen. End as they reach their assigned chairs; the chairman arrives in a later shot.",
+    "duration": 5,
+    "resolution": "768P",
+    "aspect_ratio": "16:9",
+    "prompt_expansion_mode": "balanced",
+    "enable_safety_checker": true,
+    "reference_image_urls": [
+      "https://v3b.fal.media/files/b/0aa9245f/gULQ5M-UrFrdts62hwpCo_marc.jpeg",
+      "https://v3b.fal.media/files/b/0aa9245f/15apyFsbRsRlV6aH2CbkG_sam.jpeg",
+      "https://v3b.fal.media/files/b/0aa92476/B9oXN_VqMSfP2fHtThJ3H_daniel.jpeg",
+      "https://v3b.fal.media/files/b/0aa9245f/C7eTvS7fNI5Wjl70Jv_JA_brian.jpeg",
+      "https://v3b.fal.media/files/b/0aa9245f/mWNmv6OXSNiLPFNgsQ9v3_tobi.jpeg",
+      "https://v3b.fal.media/files/b/0aa9245f/3DEJ1WSWjXQhDR1nm5Jme_dana.jpeg",
+      "https://v3b.fal.media/files/b/0aa92476/3zWi5R-ijkur7QWvbGyeM_marc-closeup.png",
+      "https://v3b.fal.media/files/b/0aa92460/pqg0gJXKHqId-prbDzgKd_sam-closeup.png",
+      "https://v3b.fal.media/files/b/0aa92460/V6b6smo49PfGT1bOKFceS_four-reactions.png"
+    ]
+  },
+  "submit_started_at": "2026-09-05T01:09:22.628Z",
+  "queue_http_status": 200,
+  "queue_metadata": {
+    "status": "IN_QUEUE",
+    "request_id": "01a06f1c-f106-7293-b22e-433b58d02111",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f1c-f106-7293-b22e-433b58d02111",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f1c-f106-7293-b22e-433b58d02111/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f1c-f106-7293-b22e-433b58d02111/cancel",
+    "logs": null,
+    "metrics": {},
+    "queue_position": 0
+  },
+  "request_id": "01a06f1c-f106-7293-b22e-433b58d02111",
+  "submitted_at": "2026-09-05T01:09:22.863Z",
+  "last_status": {
+    "status": "COMPLETED",
+    "request_id": "01a06f1c-f106-7293-b22e-433b58d02111",
+    "response_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f1c-f106-7293-b22e-433b58d02111",
+    "status_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f1c-f106-7293-b22e-433b58d02111/status",
+    "cancel_url": "https://queue.fal.run/minimax/h3-max/requests/01a06f1c-f106-7293-b22e-433b58d02111/cancel",
+    "logs": [],
+    "metrics": {
+      "inference_time": 15.63699984550476
+    }
+  },
+  "last_checked_at": "2026-09-05T01:10:47.726Z",
+  "generation_outcome": "succeeded",
+  "result": {
+    "data": {
+      "video": {
+        "url": "https://v3b.fal.media/files/b/0aa92460/C6WR0IpRhRPHZNboPWf___minimax-h3.mp4",
+        "content_type": "video/mp4",
+        "file_name": "C6WR0IpRhRPHZNboPWf___minimax-h3.mp4",
+        "file_size": 5868133
+      },
+      "expanded_prompt": "subject_definitions:\n<Subject 1> is Marc Andreessen, featuring the facial structure of <Picture 1> and wearing the charcoal suit and blue tie from <Picture 7>.\n<Subject 2> is Sam Altman, featuring the facial structure of <Picture 2> and wearing the charcoal suit and black tie from <Picture 8>.\n<Subject 3> is Daniel Ek, featuring the facial structure and glasses of <Picture 3> and <Picture 9>, wearing a dark suit and tie.\n<Subject 4> is Brian Armstrong, featuring the facial structure and glasses of <Picture 4> and <Picture 9>, wearing a dark suit and tie.\n<Subject 5> is Tobi Lutke, featuring the facial structure and glasses of <Picture 5> and <Picture 9>, wearing a dark suit and tie.\n<Subject 6> is Dana White, featuring the facial structure of <Picture 6> and <Picture 9>, wearing a dark suit and tie.\n\nsummary:\n[reference generation] The target video shows a cinematic sequence of six executives (<Subject 1> through <Subject 6>) entering a dim, cold executive boardroom in a style and color palette referencing <Picture 7>, <Picture 8>, and <Picture 9>.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - maintains identity from <Picture 1> and attire from <Picture 7>.\n<Subject 2> (appears in [Shot 1]): fully_preserved - maintains identity from <Picture 2> and attire from <Picture 8>.\n<Subject 3> (appears in [Shot 1]): fully_preserved - maintains identity from <Picture 3> and <Picture 9>.\n<Subject 4> (appears in [Shot 1]): fully_preserved - maintains identity from <Picture 4> and <Picture 9>.\n<Subject 5> (appears in [Shot 1]): fully_preserved - maintains identity from <Picture 5> and <Picture 9>.\n<Subject 6> (appears in [Shot 1]): fully_preserved - maintains identity from <Picture 6> and <Picture 9>.\n<Picture 7> (appears in [Shot 1]): attribute_transfer - used for <Subject 1>'s attire and the muted predawn blue-gray color palette.\n<Picture 8> (appears in [Shot 1]): attribute_transfer - used for <Subject 2>'s attire and the muted predawn blue-gray color palette.\n<Picture 9> (appears in [Shot 1]): attribute_transfer - used for the attire of <Subject 3> through <Subject 6> and the film texture.\n\ndetailed_description:\nThe overall style is a photorealistic cinematic homage to a corporate thriller, characterized by a cold, muted predawn blue-gray color palette and subtle 35mm film grain, as seen in <Picture 7>, <Picture 8>, and <Picture 9>.\n\n[Shot 1] The scene opens with a wide cinematic shot from inside a spacious, dark executive boardroom. The camera is positioned offset to the side of the entrance. Two clear glass doors swing inward, and six executives enter in a purposeful, tense procession. <Subject 1> and <Subject 2> lead the group, followed by <Subject 3> and <Subject 4>, with <Subject 5> and <Subject 6> bringing up the rear. They walk in three-quarter view, moving past a massive, polished mahogany conference table. Each man maintains a restrained, serious expression with no smiles or speech, their eyes directed toward their respective seats. The men are dressed in professional dark suits and ties as defined in the subject definitions. The boardroom is furnished with black leather chairs; every seat is meticulously set with a thin printed financial report and a glass of water. One chair at the head of the table remains conspicuously empty. In the background, floor-to-ceiling windows reveal a muted Manhattan city skyline under the dim light of early morning. The interior is lit by cold, clinical office practical lights that cast soft shadows against dark wood and cyan-gray walls. The camera performs a subtle, slow backward track (Pull Out) with small amplitude to accommodate the group's entrance. The shot concludes as the six men reach their assigned chairs, just before they sit.\n\noverall_soundscape:\nThe audio is a minimalist atmospheric layer consisting of quiet, rhythmic footsteps on a hard floor, the metallic click of a glass-door latch, and the subtle rustle of high-end suit fabric. A low-frequency room tone provides a sense of oppressive silence.\n\nnon_diegetic_music:\nN/A",
+      "seed": 1749652746,
+      "timings": {
+        "inference": 6.954212748998543
+      }
+    },
+    "requestId": "01a06f1c-f106-7293-b22e-433b58d02111"
+  },
+  "output_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-doors-02.mp4",
+  "output_sha256": "d13d285b3377866e74ade4b69a5cf5e445a9411c87e58a7d853a2a705fe55fac",
+  "output_bytes": 5868133,
+  "downloaded_at": "2026-09-05T01:10:58.833Z"
+}

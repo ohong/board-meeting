@@ -1,0 +1,15 @@
+{
+  "shot_id": "h3-interruption-01",
+  "model": "minimax/h3-max/reference-to-video",
+  "prompt": "Fictional photorealistic homage to the predawn executive boardroom scene in Margin Call (2011), recast with the named tech figures. Color, muted cyan-gray executive office lighting, natural skin, dark polished mahogany table, printed reports and water glasses, black leather chairs, night-city windows, subtle film grain. Restrained financial-thriller acting and camera work. Preserve every identity from the original reference photographs. New suits and setting are intentional. Native synchronized English dialogue, quiet room tone only, no music, no captions, no text, no logos, no narrator. Image 1 is Doug Leone's original identity; Image 2 fixes his exact face, glasses, navy suit, burgundy tie, desk and framing. One medium close-up, head almost frontal, eyes just camera-right toward Marc and then slightly farther down the table. Doug interrupts without raising his voice. Audio 1 is Doug Leone's voice reference. Use its vocal timbre, register and American accent for Doug only, with measured dry conversational authority. Do not copy the reference recording's words or subject. At 0.2 seconds he says exactly: \"Marc, it's a little early for all that. How about in English? Actually I'd like to hear from the guy who put this thing together.\" A short dry pause after English, then his gaze moves toward the analyst. Complete all words by 10.3 seconds, hold through end. Small one-handed calming gesture above the report only, no broad smile or theatrical scolding. Natural lips and facial texture, no cuts.",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+  ],
+  "duration": 11,
+  "resolution": "768P",
+  "aspect_ratio": "16:9"
+}

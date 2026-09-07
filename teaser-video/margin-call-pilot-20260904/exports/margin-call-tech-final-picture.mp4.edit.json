@@ -1,0 +1,104 @@
+{
+  "clips": [
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-doors-02.mp4",
+      "in": 0.1,
+      "out": 3.6,
+      "frames": 84,
+      "duration": 3.5,
+      "has_audio": true,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-chair-01.mp4",
+      "in": 0,
+      "out": 5.8,
+      "frames": 139,
+      "duration": 5.791666666666667,
+      "has_audio": true,
+      "gain_db": 0
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-welcome-01.mp4",
+      "in": 0.5,
+      "out": 13.5,
+      "frames": 312,
+      "duration": 13,
+      "has_audio": true,
+      "gain_db": -0.9
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-report-01.mp4",
+      "in": 0,
+      "out": 4.7,
+      "frames": 112,
+      "duration": 4.666666666666667,
+      "has_audio": true,
+      "gain_db": 0.4
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-interruption-01.mp4",
+      "in": 0.68,
+      "out": 11.35,
+      "frames": 256,
+      "duration": 10.666666666666666,
+      "has_audio": true,
+      "gain_db": -1.2
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-analyst-01.mp4",
+      "in": 0,
+      "out": 2.1,
+      "frames": 50,
+      "duration": 2.0833333333333335,
+      "has_audio": true,
+      "gain_db": 1
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-analyst-01.mp4",
+      "in": 3.65,
+      "out": 4.95,
+      "frames": 31,
+      "duration": 1.2916666666666667,
+      "has_audio": true,
+      "gain_db": 1
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-simple-01.mp4",
+      "in": 0.25,
+      "out": 9.95,
+      "frames": 232,
+      "duration": 9.666666666666666,
+      "has_audio": true,
+      "gain_db": 0.5
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-simple-01.mp4",
+      "in": 4.1,
+      "out": 4.9,
+      "frames": 19,
+      "duration": 0.7916666666666666,
+      "has_audio": true,
+      "audio_path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-closing-01.mp4",
+      "audio_in": 5.6,
+      "gain_db": -0.2
+    },
+    {
+      "path": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-closing-01.mp4",
+      "in": 0.3,
+      "out": 7,
+      "frames": 160,
+      "duration": 6.666666666666667,
+      "has_audio": true,
+      "gain_db": -0.2
+    }
+  ],
+  "frames": 1395,
+  "duration": 58.125,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "interpolation": false,
+  "output": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/exports/margin-call-tech-final-picture.mp4",
+  "actual_duration": 58.125
+}

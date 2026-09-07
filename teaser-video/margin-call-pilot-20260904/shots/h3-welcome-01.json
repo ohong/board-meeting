@@ -1,0 +1,20 @@
+{
+  "shot_id": "h3-welcome-01",
+  "model": "minimax/h3-max/reference-to-video",
+  "prompt": "Fictional photorealistic homage to the predawn executive boardroom scene in Margin Call (2011), recast with the named tech figures. Color, muted cyan-gray executive office lighting, natural skin, dark polished mahogany table, printed reports and water glasses, black leather chairs, night-city windows, subtle film grain. Restrained financial-thriller acting and camera work. Preserve every identity from the original reference photographs. New suits and setting are intentional. Native synchronized English dialogue, quiet room tone only, no music, no captions, no text, no logos, no narrator. Image 1 is Doug's original identity; Image 2 is Doug's exact seated composition, navy suit and burgundy tie. Image 3 is Daniel Ek, Image 4 Brian Armstrong, Image 5 Tobi Lutke, Image 6 Dana White. Image 7 shows these four listeners seated in that same left-to-right order; it fixes their wardrobe and seating. There are exactly five people across the shots, no extra faces and no identity swaps. Start with a medium close-up matching Image 2. Doug is the only speaker throughout. Audio 1 is Doug Leone's voice reference. Use its vocal timbre, register and American accent for Doug only, with measured dry conversational authority. Do not copy the reference recording's words or subject. At 0.3 seconds Doug begins exactly: \"Welcome everyone. I must apologize for dragging you all here at such an uncommon hour. So why doesn't someone please try to explain to me what's the problem here?\" Complete this entire line clearly by 12.3 seconds. At 3 seconds make a direct film cut to the four silent listeners in Image 7, their faces clearly visible, gazes toward Doug at camera-left; keep Doug's voice continuous off screen. They listen in wary stillness, minimal eye movements, no talking or nodding in unison. At 8.5 seconds cut back to Doug, who ends the question with quiet authority. Hold briefly. Simple motivated cuts, no dissolve, no split screen, no camera orbit.",
+  "image_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/doug.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/doug-closeup.png",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/daniel.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/brian.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/tobi.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/headshots/dana.jpeg",
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/frames/four-reactions.png"
+  ],
+  "audio_paths": [
+    "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/voice-reference/doug-leone-reference-10s.mp3"
+  ],
+  "duration": 13,
+  "resolution": "768P",
+  "aspect_ratio": "16:9"
+}

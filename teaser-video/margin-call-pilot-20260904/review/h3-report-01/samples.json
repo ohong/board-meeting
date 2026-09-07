@@ -1,0 +1,24 @@
+{
+  "input": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/runtime/outputs/h3-report-01.mp4",
+  "duration": 6.592,
+  "samples": [
+    {
+      "seek_seconds": 0
+    },
+    {
+      "seek_seconds": 1.2884
+    },
+    {
+      "seek_seconds": 2.5768
+    },
+    {
+      "seek_seconds": 3.8652
+    },
+    {
+      "seek_seconds": 5.1536
+    },
+    {
+      "seek_seconds": 6.442
+    }
+  ]
+}

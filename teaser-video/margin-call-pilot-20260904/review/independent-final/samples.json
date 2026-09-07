@@ -1,0 +1,114 @@
+{
+  "input": "/Users/ohong/dev/board-meeting/teaser-video/margin-call-pilot-20260904/exports/margin-call-tech-rough-01.mp4",
+  "duration": 58.125,
+  "samples": [
+    {
+      "seek_seconds": 0
+    },
+    {
+      "seek_seconds": 1.6564
+    },
+    {
+      "seek_seconds": 3.3129
+    },
+    {
+      "seek_seconds": 4.9693
+    },
+    {
+      "seek_seconds": 6.6257
+    },
+    {
+      "seek_seconds": 8.2821
+    },
+    {
+      "seek_seconds": 9.9386
+    },
+    {
+      "seek_seconds": 11.595
+    },
+    {
+      "seek_seconds": 13.2514
+    },
+    {
+      "seek_seconds": 14.9079
+    },
+    {
+      "seek_seconds": 16.5643
+    },
+    {
+      "seek_seconds": 18.2207
+    },
+    {
+      "seek_seconds": 19.8771
+    },
+    {
+      "seek_seconds": 21.5336
+    },
+    {
+      "seek_seconds": 23.19
+    },
+    {
+      "seek_seconds": 24.8464
+    },
+    {
+      "seek_seconds": 26.5029
+    },
+    {
+      "seek_seconds": 28.1593
+    },
+    {
+      "seek_seconds": 29.8157
+    },
+    {
+      "seek_seconds": 31.4721
+    },
+    {
+      "seek_seconds": 33.1286
+    },
+    {
+      "seek_seconds": 34.785
+    },
+    {
+      "seek_seconds": 36.4414
+    },
+    {
+      "seek_seconds": 38.0979
+    },
+    {
+      "seek_seconds": 39.7543
+    },
+    {
+      "seek_seconds": 41.4107
+    },
+    {
+      "seek_seconds": 43.0671
+    },
+    {
+      "seek_seconds": 44.7236
+    },
+    {
+      "seek_seconds": 46.38
+    },
+    {
+      "seek_seconds": 48.0364
+    },
+    {
+      "seek_seconds": 49.6929
+    },
+    {
+      "seek_seconds": 51.3493
+    },
+    {
+      "seek_seconds": 53.0057
+    },
+    {
+      "seek_seconds": 54.6621
+    },
+    {
+      "seek_seconds": 56.3186
+    },
+    {
+      "seek_seconds": 57.975
+    }
+  ]
+}

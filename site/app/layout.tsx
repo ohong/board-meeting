@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: 'Boardroom — Your AI board of directors',
   description:
-    'Convene a board of distinct AI advisers, pressure-test a decision, and leave with a clear executive readout.',
+    'Talk through a decision with AI advisers modeled on founders, investors, and creative leaders. Take home a written recommendation and the strongest objections.',
 };
 
 export default function RootLayout({

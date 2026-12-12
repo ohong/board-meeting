@@ -28,6 +28,7 @@ import {
 } from '@/components/ui/dialog';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
+import { Wordmark } from '@/app/wordmark';
 import { RoomMeetingScreen } from '@/app/room-meeting';
 import {
   BOARD_MEMBERS,
@@ -111,18 +112,28 @@ function summaryMarkdown(
   ].join('\n');
 }
 
-export function BoardApp() {
+export function BoardApp({
+  sample,
+  adviser,
+}: {
+  sample: boolean;
+  adviser?: string;
+}) {
   const [voice, setVoice] = useState<VoiceState | null>(null);
   const sessionRef = useRef<LiveSession | null>(null);
   const [availability, setAvailability] = useState({
     available: false,
     text: false,
   });
-  const [phase, setPhase] = useState<BoardMeetingPhase>('select');
+  const [phase, setPhase] = useState<BoardMeetingPhase>(
+    sample ? 'brief' : 'select',
+  );
   const [query, setQuery] = useState('');
-  const [selected, setSelected] = useState<string[]>([]);
-  const [question, setQuestion] = useState('');
-  const [context, setContext] = useState('');
+  const [selected, setSelected] = useState<string[]>(
+    sample ? DEMO_BOARD_IDS : adviser ? [adviser] : [],
+  );
+  const [question, setQuestion] = useState(sample ? DEMO_QUESTION : '');
+  const [context, setContext] = useState(sample ? DEMO_CONTEXT : '');
   const [transcript, setTranscript] = useState<TranscriptMessage[]>([]);
   const [guest, setGuest] = useState<string | null>(null);
   const [pendingSpeaker, setPendingSpeaker] = useState<string | null>(null);
@@ -836,14 +847,7 @@ export function BoardApp() {
     <main className="min-h-screen bg-background text-foreground">
       {phase !== 'meeting' && (
         <header className="masthead">
-          <div className="brand">
-            <span className="brand-mark" aria-hidden="true">
-              <i />
-              <i />
-              <i />
-            </span>
-            Boardroom
-          </div>
+          <Wordmark />
           <span className="hidden text-sm text-muted-foreground sm:block">
             Your AI board of directors
           </span>
@@ -1122,8 +1126,8 @@ function SelectionScreen({
           your board<span>.</span>
         </h1>
         <p>
-          Choose 3–6 AI advisers. Bring a decision, talk it through by voice or
-          text, and leave with a written recommendation.
+          Choose three to six AI advisers. Pick people who might disagree about
+          the decision you face.
         </p>
       </header>
       <div className="search-strip">

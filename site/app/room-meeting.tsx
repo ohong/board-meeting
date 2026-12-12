@@ -9,13 +9,10 @@ import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
 import { findMember, type BoardMember } from '@/lib/board-data';
 
-type TranscriptMessage = {
-  id: string;
-  kind: 'board' | 'human' | 'guest' | 'secretary' | 'system';
-  speaker: string;
-  text: string;
-  memberId?: string;
-};
+import type {
+  Message as TranscriptMessage,
+  VoiceState,
+} from '@/lib/live-session';
 
 const ROOM_SEAT_LAYOUTS: Record<number, Array<{ x: number; y: number }>> = {
   3: [
@@ -57,6 +54,10 @@ export function RoomMeetingScreen({
   actionStatus,
   isOpening,
   isEnding,
+  voice,
+  onMic,
+  onReconnect,
+  onBack,
   onDraft,
   onSend,
   onInvite,
@@ -72,6 +73,10 @@ export function RoomMeetingScreen({
   actionStatus: string;
   isOpening: boolean;
   isEnding: boolean;
+  voice: VoiceState | null;
+  onMic: () => void;
+  onReconnect: () => void;
+  onBack: () => void;
   onDraft: (value: string) => void;
   onSend: () => void;
   onInvite: () => void;
@@ -80,66 +85,73 @@ export function RoomMeetingScreen({
   const positions =
     ROOM_SEAT_LAYOUTS[selectedMembers.length] ?? ROOM_SEAT_LAYOUTS[3];
   const latest = transcript.at(-1);
-  const latestBoardMessage = [...transcript]
-    .reverse()
-    .find((message) => message.kind === 'board');
-  const allOpeningsReady = selectedMembers.every((member) =>
-    transcript.some((message) => message.memberId === member.id),
-  );
+  const connected = voice?.connection === 'ready';
+  const muted = voice?.microphone !== 'on';
+  const disabled = isOpening || isEnding || Boolean(voice && !connected);
+  const follow = useRef(true);
+  const composer = useRef<HTMLTextAreaElement>(null);
   const transcriptScrollerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const frame = window.requestAnimationFrame(() => {
       const scroller = transcriptScrollerRef.current;
-      scroller?.scrollTo({ top: scroller.scrollHeight, behavior: 'smooth' });
+      if (scroller && follow.current)
+        scroller.scrollTop = scroller.scrollHeight;
     });
     return () => window.cancelAnimationFrame(frame);
-  }, [pendingSpeaker, transcript.length]);
+  }, [pendingSpeaker, transcript]);
 
-  function seatStatus(member: BoardMember, index: number) {
-    const hasPosition = transcript.some(
-      (message) => message.memberId === member.id,
-    );
-    if (pendingSpeaker === member.name) return 'Considering privately';
-    if (latestBoardMessage?.memberId === member.id) return 'Speaking';
-    if (latest?.kind === 'secretary' && index === 0) return 'Reconsidering';
-    if (latest?.kind === 'human' && index === 1) return 'Wants in';
-    if (hasPosition && !allOpeningsReady) return 'Ready';
-    return hasPosition ? 'Listening' : 'Considering privately';
+  function seatStatus(member: BoardMember) {
+    if (voice)
+      return voice.speaker === member.name
+        ? 'Speaking'
+        : connected
+          ? 'Listening'
+          : 'Seated';
+    if (pendingSpeaker === member.name) return 'Considering';
+    if (isOpening)
+      return transcript.some((row) => row.memberId === member.id)
+        ? 'Ready'
+        : 'Considering';
+    return 'Listening';
   }
 
   return (
     <section className="room-experience flex min-h-screen min-w-0 flex-col bg-[#10110f] text-[#f2eee6] lg:h-screen lg:min-h-0 lg:overflow-hidden">
       <header className="room-header flex min-h-16 items-center gap-4 border-b border-white/10 px-5 py-3 lg:px-7">
         <div className="flex shrink-0 items-center gap-3">
-          <span className="grid size-8 place-items-center border border-[#a88952]/55 font-serif text-sm">
-            B
+          <span className="brand-mark" aria-hidden="true">
+            <i />
+            <i />
+            <i />
           </span>
           <div>
-            <p className="text-sm font-semibold">Board Meeting</p>
-            <p className="font-mono text-[0.64rem] text-white/42">
-              {selectedMembers.length + 1 + (guest ? 1 : 0)} seated · discussion
-              live
+            <p className="text-sm font-semibold">Boardroom</p>
+            <p className="font-mono text-[0.64rem] text-white/65">
+              {selectedMembers.length + 1 + (guest ? 1 : 0)} seated ·{' '}
+              {voice ? 'Gemini Live' : 'Text meeting'}
             </p>
           </div>
         </div>
-        <p className="mx-auto hidden max-w-xl truncate text-sm text-white/58 md:block">
+        <p className="mx-auto hidden max-w-xl truncate text-sm text-white/58 lg:block">
           {question}
         </p>
         <div className="ml-auto flex shrink-0 items-center gap-2">
-          <Button
-            variant="outline"
-            onClick={onInvite}
-            disabled={isEnding}
-            className="h-10 rounded-lg border-white/18 bg-transparent px-3 text-[#f2eee6] hover:bg-white/8 hover:text-white"
-          >
-            <Cable className="size-4 text-[#7c9cff]" /> Invite your agent
-          </Button>
+          {!voice && (
+            <Button
+              variant="outline"
+              onClick={onInvite}
+              disabled={isEnding}
+              className="h-10 rounded-lg border-white/18 bg-transparent px-3 text-[#f2eee6] hover:bg-white/8 hover:text-white"
+            >
+              <Cable className="size-4 text-[#7c9cff]" /> Invite your agent
+            </Button>
+          )}
           <Button
             variant="ghost"
-            onClick={onEnd}
+            onClick={voice && !transcript.length ? onBack : onEnd}
             disabled={isOpening || isEnding}
-            className="h-10 rounded-lg px-3 text-white/65 hover:bg-[#a54b34]/16 hover:text-[#ef8f7e]"
+            className="h-10 rounded-sm border-white/25 px-4 text-white hover:bg-[#a54b34]/16 hover:text-[#ef8f7e]"
           >
             {isOpening || isEnding ? (
               <LoaderCircle className="size-4 animate-spin" />
@@ -148,7 +160,9 @@ export function RoomMeetingScreen({
               ? 'Hearing openings'
               : isEnding
                 ? 'Preparing readout'
-                : 'End meeting'}
+                : voice && !transcript.length
+                  ? 'Back to brief'
+                  : 'End meeting'}
           </Button>
         </div>
       </header>
@@ -161,34 +175,31 @@ export function RoomMeetingScreen({
               <div className="board-table-inlay" />
             </div>
 
-            <article className="agenda-folio absolute top-[39%] left-1/2 z-10 w-[min(40%,360px)] -translate-x-1/2 -translate-y-1/2 border border-[#d7d0c4] bg-[#f2eee6] p-4 text-[#171714] shadow-[0_16px_36px_rgb(0_0_0/35%)]">
-              <div className="flex items-center justify-between gap-3 border-b border-[#d7d0c4] pb-2 font-mono text-[0.62rem] text-[#68645c]">
-                <span>Decision under review</span>
-                <span>Discussion</span>
-              </div>
-              <h1 className="mt-3 line-clamp-4 font-serif text-[clamp(1.15rem,2.2vw,2rem)] leading-[1.03] tracking-[-0.03em]">
+            <article className="agenda-folio absolute top-[48%] left-1/2 z-10 w-[min(40%,360px)] -translate-x-1/2 -translate-y-1/2 border border-[#d7d0c4] bg-[#f2eee6] p-4 text-[#171714] shadow-[0_16px_36px_rgb(0_0_0/35%)]">
+              <span className="eyebrow">Decision</span>
+              <h1 className="mt-2 max-h-[24dvh] overflow-auto text-[clamp(1.1rem,2vw,2rem)] leading-[1.1] font-semibold tracking-[-0.04em] wrap-anywhere">
                 {question}
               </h1>
-              <p className="mt-4 border-t border-[#d7d0c4] pt-2 text-xs text-[#68645c]">
-                The question stays at the center while the room works around it.
-              </p>
             </article>
 
             {selectedMembers.map((member, index) => (
               <ParticipantSeat
                 key={member.id}
                 member={member}
-                status={seatStatus(member, index)}
+                status={seatStatus(member)}
                 position={positions[index] ?? positions[0]}
-                onCall={() =>
+                onCall={() => {
+                  composer.current?.focus();
                   onDraft(
                     `${draft}${draft && !draft.endsWith(' ') ? ' ' : ''}@${member.shortName} `,
-                  )
-                }
+                  );
+                }}
               />
             ))}
 
-            <HumanSeat />
+            <HumanSeat
+              status={voice ? (muted ? 'Mic off' : 'Mic on') : 'Chair'}
+            />
             {guest || guestThresholdVisible ? (
               <GuestSeat
                 name={guest}
@@ -206,11 +217,8 @@ export function RoomMeetingScreen({
           </div>
 
           <div className="room-guidance pointer-events-none absolute bottom-4 left-5 z-30 max-w-sm lg:left-7">
-            <p className="font-mono text-[0.64rem] text-[#aaa79f]">
-              Click a seat to call on someone
-            </p>
-            <p className="mt-1 text-sm text-[#f2eee6]/72">
-              You chair the room. Only you can end the meeting.
+            <p className="text-sm text-[#aaa79f]">
+              Select a portrait to address an adviser.
             </p>
           </div>
         </section>
@@ -222,68 +230,129 @@ export function RoomMeetingScreen({
                 Minutes
               </h2>
               <p className="font-mono text-[0.62rem] text-[#68645c]">
-                Shared record · {transcript.length} entries
+                {transcript.length}{' '}
+                {transcript.length === 1 ? 'entry' : 'entries'}
               </p>
             </div>
-            <span className="flex items-center gap-2 text-xs font-medium text-[#68645c]">
-              <span className="size-1.5 rounded-full bg-[#b84432]" /> Live
+            <span className="text-xs text-[#68645c]">
+              {voice ? 'Gemini Live' : 'Text'}
             </span>
           </div>
 
           <div
             ref={transcriptScrollerRef}
+            onScroll={(e) => {
+              const el = e.currentTarget;
+              follow.current =
+                el.scrollHeight - el.scrollTop - el.clientHeight < 60;
+            }}
             className="min-h-0 flex-1 overflow-y-auto px-5"
             aria-live="polite"
           >
+            {voice && !transcript.length && connected && (
+              <p className="py-5 text-sm text-muted-foreground">
+                Waiting for the opening view…
+              </p>
+            )}
             {transcript.map((message) => (
               <TranscriptRow key={message.id} message={message} />
             ))}
-            {pendingSpeaker ? (
+            {pendingSpeaker && !isEnding ? (
               <div className="border-b border-[#d7d0c4] py-4 font-mono text-[0.68rem] text-[#68645c]">
-                {pendingSpeaker} ·{' '}
-                {isEnding ? 'preparing the readout' : 'considering privately'}
+                {pendingSpeaker} · considering privately
               </div>
             ) : null}
           </div>
 
           <div className="border-t border-[#d7d0c4] p-4">
+            {voice && !isEnding && (
+              <div className="voice-controls">
+                <div className="flex items-center justify-between gap-2">
+                  <output className="flex items-center gap-2 text-sm font-medium">
+                    <span
+                      className={
+                        voice.speaker || !muted ? 'wave active' : 'wave'
+                      }
+                      aria-hidden="true"
+                    >
+                      <i />
+                      <i />
+                      <i />
+                      <i />
+                      <i />
+                    </span>
+                    {connected
+                      ? voice.speaker
+                        ? voice.speaker + ' speaking'
+                        : muted
+                          ? 'Mic off'
+                          : 'Listening'
+                      : voice.connection === 'connecting'
+                        ? 'Connecting…'
+                        : 'Disconnected'}
+                  </output>
+                  {connected && (
+                    <Button
+                      className="mic-button"
+                      disabled={voice.microphone === 'requesting'}
+                      aria-pressed={!muted}
+                      onClick={onMic}
+                    >
+                      {voice.microphone === 'requesting'
+                        ? 'Allow mic…'
+                        : muted
+                          ? 'Turn on mic'
+                          : 'Mute mic'}
+                    </Button>
+                  )}
+                  {voice.connection === 'disconnected' && (
+                    <Button onClick={onReconnect}>Reconnect</Button>
+                  )}
+                </div>
+                {voice.error && (
+                  <p role="alert" className="mt-2 text-sm text-[#973c24]">
+                    {voice.error}
+                  </p>
+                )}
+              </div>
+            )}
             <label htmlFor="meeting-composer" className="sr-only">
               Add context or call on someone
             </label>
             <div className="flex items-end border border-[#b9b1a5] bg-white">
               <Textarea
+                ref={composer}
+                maxLength={2000}
                 id="meeting-composer"
                 value={draft}
                 onChange={(event) => onDraft(event.target.value)}
                 onKeyDown={(event) => {
-                  if (event.key === 'Enter' && !event.shiftKey) {
+                  if (
+                    event.key === 'Enter' &&
+                    !event.shiftKey &&
+                    !event.nativeEvent.isComposing
+                  ) {
                     event.preventDefault();
                     onSend();
                   }
                 }}
-                placeholder="Add context or call on someone with @"
-                disabled={isOpening || isEnding}
-                className="min-h-14 resize-none border-0 bg-transparent px-3 py-3 text-[0.95rem] shadow-none focus-visible:ring-0"
+                placeholder="Ask the board or use @"
+                disabled={disabled}
+                className="min-h-12 max-h-32 resize-none border-0 bg-transparent px-3 py-3 text-[0.95rem] shadow-none focus-visible:ring-0"
               />
               <Button
                 size="icon"
                 aria-label="Send message"
-                disabled={
-                  !draft.trim() ||
-                  Boolean(pendingSpeaker) ||
-                  isOpening ||
-                  isEnding
-                }
+                disabled={!draft.trim() || Boolean(pendingSpeaker) || disabled}
                 onClick={onSend}
                 className="m-2 size-10 shrink-0 rounded-full bg-[#171714] text-white hover:bg-[#3b3630]"
               >
                 <Send className="size-4" />
               </Button>
             </div>
-            <div className="mt-2 flex items-center justify-between gap-3 font-mono text-[0.62rem] text-[#68645c]">
-              <span>Enter to send · Shift + Enter for a new line</span>
-              <output className="text-right">{actionStatus}</output>
-            </div>
+            {actionStatus && (
+              <output className="mt-2 block text-sm">{actionStatus}</output>
+            )}
           </div>
         </aside>
       </div>
@@ -318,7 +387,8 @@ function ParticipantSeat({
       />
       <span className="seat-nameplate mt-2 block border border-white/18 bg-[#171916] px-2 py-2 shadow-[0_8px_20px_rgb(0_0_0/25%)]">
         <strong className="block text-[0.76rem] leading-tight font-semibold text-[#f2eee6]">
-          {member.name}
+          <span className="hidden lg:inline">{member.name}</span>
+          <span className="lg:hidden">{member.shortName}</span>
         </strong>
         <span
           className={`mt-1 block font-mono text-[0.58rem] ${speaking ? 'text-[#e16e57]' : 'text-[#aaa79f]'}`}
@@ -330,7 +400,7 @@ function ParticipantSeat({
   );
 }
 
-function HumanSeat() {
+function HumanSeat({ status }: { status: string }) {
   return (
     <div className="participant-seat absolute top-[84%] left-1/2 z-20 w-32 -translate-x-1/2 -translate-y-1/2 text-center">
       <span className="mx-auto grid size-14 place-items-center rounded-full border-2 border-[#e16e57] bg-[#242520] font-serif text-lg text-[#f2eee6]">
@@ -339,7 +409,7 @@ function HumanSeat() {
       <span className="seat-nameplate mt-2 block border border-[#e16e57]/55 bg-[#171916] px-2 py-2">
         <strong className="block text-xs font-semibold">You</strong>
         <span className="mt-1 block font-mono text-[0.58rem] text-[#e16e57]">
-          Chair · Listening
+          {status}
         </span>
       </span>
     </div>
@@ -421,7 +491,7 @@ function TranscriptRow({ message }: { message: TranscriptMessage }) {
           </p>
         </div>
       </div>
-      <p className="mt-3 text-[0.95rem] leading-6 text-[#312e2a]">
+      <p className="mt-3 wrap-anywhere text-[0.95rem] leading-6 text-[#312e2a]">
         {message.text}
       </p>
     </article>

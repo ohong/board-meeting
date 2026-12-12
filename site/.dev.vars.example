@@ -1,0 +1,5 @@
+# Set in site/.dev.vars for local voice discussions and their readouts.
+GEMINI_API_KEY=
+# Required only for independent text meetings and Eve guest requests.
+EVE_BACKEND_URL=
+BOARDROOM_EVE_PASSWORD=

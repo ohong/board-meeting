@@ -48,13 +48,12 @@ import {
   type BoardMeetingToolAdapter,
 } from '@/lib/webmcp';
 
-type TranscriptMessage = {
-  id: string;
-  kind: 'board' | 'human' | 'guest' | 'secretary' | 'system';
-  speaker: string;
-  text: string;
-  memberId?: string;
-};
+import {
+  LiveSession,
+  liveRequest,
+  type VoiceState,
+  type Message as TranscriptMessage,
+} from '@/lib/live-session';
 
 type WebMcpStatus = 'checking' | 'ready' | 'unavailable' | 'error';
 type RuntimeStatus = 'idle' | 'thinking' | 'live' | 'finalizing' | 'error';
@@ -105,7 +104,7 @@ function summaryMarkdown(
     '## Next actions',
     lines(readout.nextActions),
     '',
-    '## Closing views',
+    ...(closingComments.length ? ['## Closing views'] : []),
     closingComments
       .map(({ name, comment }) => `**${name}:** ${comment}`)
       .join('\n\n'),
@@ -113,6 +112,12 @@ function summaryMarkdown(
 }
 
 export function BoardApp() {
+  const [voice, setVoice] = useState<VoiceState | null>(null);
+  const sessionRef = useRef<LiveSession | null>(null);
+  const [availability, setAvailability] = useState({
+    available: false,
+    text: false,
+  });
   const [phase, setPhase] = useState<BoardMeetingPhase>('select');
   const [query, setQuery] = useState('');
   const [selected, setSelected] = useState<string[]>([]);
@@ -136,7 +141,7 @@ export function BoardApp() {
   const contextRef = useRef(context);
   const transcriptRef = useRef(transcript);
   const guestRef = useRef(guest);
-  const timersRef = useRef<number[]>([]);
+
   const runtimeAbortRef = useRef<AbortController | null>(null);
   const openingPositionsRef = useRef<Record<string, string>>({});
   const openingsPendingRef = useRef(false);
@@ -154,7 +159,7 @@ export function BoardApp() {
     const needle = query.trim().toLowerCase();
     if (!needle) return BOARD_MEMBERS;
     return BOARD_MEMBERS.filter((member) =>
-      `${member.name} ${member.bio} ${member.lens}`
+      `${member.name} ${member.shortName} ${member.bio} ${member.lens}`
         .toLowerCase()
         .includes(needle),
     );
@@ -189,10 +194,28 @@ export function BoardApp() {
     [replaceTranscript],
   );
 
-  const clearTimers = useCallback(() => {
-    for (const timer of timersRef.current) window.clearTimeout(timer);
-    timersRef.current = [];
-  }, []);
+  function voiceBrief() {
+    return {
+      members: selectedRef.current,
+      question: questionRef.current,
+      context: contextRef.current,
+      transcript: transcriptRef.current,
+    };
+  }
+
+  function connectVoice() {
+    sessionRef.current?.close();
+    setActionStatus('');
+    const session = new LiveSession(selectedMembers, setVoice, (message) => {
+      const current = transcriptRef.current;
+      const index = current.findIndex((row) => row.id === message.id);
+      replaceTranscript(
+        index < 0 ? [...current, message] : current.with(index, message),
+      );
+    });
+    sessionRef.current = session;
+    void session.connect(voiceBrief());
+  }
 
   const liveInput = useCallback(
     (capability: Parameters<typeof requestBoardTurn>[0]['capability']) => ({
@@ -233,6 +256,8 @@ export function BoardApp() {
       if (phaseRef.current !== 'meeting') {
         throw new Error('The guest seat opens only during an active meeting.');
       }
+      if (sessionRef.current)
+        throw new Error('Guest agents can join text meetings only.');
       if (guestRef.current && guestRef.current !== name) {
         throw new Error(
           `The guest seat is already occupied by ${guestRef.current}.`,
@@ -445,13 +470,29 @@ export function BoardApp() {
     return () => controller.abort();
   }, [toolAdapter]);
 
-  useEffect(
-    () => () => {
-      clearTimers();
+  useEffect(() => {
+    const controller = new AbortController();
+    void fetch('/api/live', { signal: controller.signal })
+      .then(
+        (response) =>
+          response.json() as Promise<{ available: boolean; text: boolean }>,
+      )
+      .then(setAvailability)
+      .catch(() => {
+        if (!controller.signal.aborted)
+          setAvailability({ available: false, text: false });
+      });
+    function close() {
+      sessionRef.current?.close();
       runtimeAbortRef.current?.abort();
-    },
-    [clearTimers],
-  );
+    }
+    window.addEventListener('pagehide', close);
+    return () => {
+      controller.abort();
+      window.removeEventListener('pagehide', close);
+      close();
+    };
+  }, []);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'auto' });
@@ -476,6 +517,7 @@ export function BoardApp() {
   function useDemoBoard() {
     selectedRef.current = DEMO_BOARD_IDS;
     setSelected(DEMO_BOARD_IDS);
+    setQuery('');
     setNotice('');
   }
 
@@ -486,24 +528,30 @@ export function BoardApp() {
     setContext(DEMO_CONTEXT);
   }
 
-  function startMeeting() {
+  function startMeeting(useVoice: boolean) {
     const cleanQuestion = question.trim();
     if (!cleanQuestion || selectedRef.current.length < 3) return;
     questionRef.current = cleanQuestion;
     contextRef.current = context.trim();
     setQuestion(cleanQuestion);
-    clearTimers();
+
     runtimeAbortRef.current?.abort();
     const controller = new AbortController();
     runtimeAbortRef.current = controller;
     openingPositionsRef.current = {};
+    setGuestValue(null);
+    setPhaseValue('meeting');
+    if (useVoice) {
+      replaceTranscript([]);
+      setRuntimeStatus('live');
+      connectVoice();
+      return;
+    }
     openingsPendingRef.current = true;
     setReadout(null);
     setClosingComments([]);
     setActionStatus('Hearing independent opening positions…');
     setRuntimeStatus('thinking');
-    setGuestValue(null);
-    setPhaseValue('meeting');
     const initial: TranscriptMessage[] = [
       {
         id: messageId(),
@@ -551,6 +599,7 @@ export function BoardApp() {
         return;
       }
       setRuntimeStatus('live');
+      setActionStatus('');
       appendMessage({
         kind: 'system',
         speaker: 'Boardroom',
@@ -569,8 +618,10 @@ export function BoardApp() {
     ) {
       return;
     }
+    if (sessionRef.current && !sessionRef.current.send(text)) return;
     appendMessage({ kind: 'human', speaker: 'You', text });
     setDraft('');
+    if (sessionRef.current) return;
 
     const explicitlyAddressed = selectedMembers.find((member) =>
       text.toLowerCase().includes(member.shortName.toLowerCase()),
@@ -628,14 +679,26 @@ export function BoardApp() {
       );
       return;
     }
-    clearTimers();
+    sessionRef.current?.close();
     setRuntimeStatus('finalizing');
     setPendingSpeakerValue('Secretary');
-    setActionStatus('Preparing closing views and the executive readout…');
+    setActionStatus('Preparing the executive readout…');
     const controller = runtimeAbortRef.current ?? new AbortController();
     runtimeAbortRef.current = controller;
 
     try {
+      if (sessionRef.current) {
+        const result = await liveRequest(
+          'readout',
+          voiceBrief(),
+          controller.signal,
+        );
+        setReadout(result);
+        setPhaseValue('summary');
+        setRuntimeStatus('idle');
+        setActionStatus('Readout ready.');
+        return;
+      }
       const comments = await Promise.all(
         selectedMembers.map(async (member) => {
           const result = await requestBoardTurn(
@@ -681,7 +744,10 @@ export function BoardApp() {
   }
 
   function resetMeeting() {
-    clearTimers();
+    sessionRef.current?.close();
+    sessionRef.current = null;
+    setVoice(null);
+    setQuery('');
     runtimeAbortRef.current?.abort();
     runtimeAbortRef.current = null;
     openingPositionsRef.current = {};
@@ -701,6 +767,16 @@ export function BoardApp() {
     setRuntimeStatus('idle');
     setReadout(null);
     setClosingComments([]);
+  }
+
+  function backToBrief() {
+    setPhaseValue('brief');
+    sessionRef.current?.close();
+    sessionRef.current = null;
+    setVoice(null);
+    setActionStatus('');
+    setDraft('');
+    replaceTranscript([]);
   }
 
   async function copyInvitation() {
@@ -758,33 +834,49 @@ export function BoardApp() {
 
   return (
     <main className="min-h-screen bg-background text-foreground">
-      <div
-        className={
-          phase === 'meeting'
-            ? 'min-h-screen'
-            : 'mx-auto grid min-h-screen max-w-[1680px] grid-cols-1 lg:grid-cols-[minmax(360px,30vw)_minmax(0,1fr)]'
-        }
-      >
-        {phase !== 'meeting' ? (
+      {phase !== 'meeting' && (
+        <header className="masthead">
+          <div className="brand">
+            <span className="brand-mark" aria-hidden="true">
+              <i />
+              <i />
+              <i />
+            </span>
+            Boardroom
+          </div>
+          <span className="hidden text-sm text-muted-foreground sm:block">
+            Your AI board of directors
+          </span>
+          {phase === 'select' && (
+            <Button
+              variant="outline"
+              onClick={useDemoBoard}
+              className="ml-auto h-10 rounded-sm bg-transparent px-4"
+            >
+              <Users />
+              Use demo board
+            </Button>
+          )}
+        </header>
+      )}
+      <div className={phase === 'meeting' ? '' : 'paper-layout'}>
+        {phase !== 'meeting' && (
           <BoardRail
             phase={phase}
             selectedMembers={selectedMembers}
+            onToggle={toggleMember}
+            onContinue={() => setPhaseValue('brief')}
             guest={guest}
-            webMcpStatus={webMcpStatus}
-            runtimeStatus={runtimeStatus}
+            notice={notice}
           />
-        ) : null}
-
+        )}
         {phase === 'select' ? (
           <SelectionScreen
             query={query}
             setQuery={setQuery}
             members={filteredMembers}
             selected={selected}
-            notice={notice}
             onToggle={toggleMember}
-            onDemo={useDemoBoard}
-            onContinue={() => setPhaseValue('brief')}
           />
         ) : null}
 
@@ -803,6 +895,7 @@ export function BoardApp() {
             }}
             onDemo={applyDemoBrief}
             onBack={() => setPhaseValue('select')}
+            availability={availability}
             onStart={startMeeting}
           />
         ) : null}
@@ -819,6 +912,10 @@ export function BoardApp() {
             actionStatus={actionStatus}
             isOpening={runtimeStatus === 'thinking'}
             isEnding={runtimeStatus === 'finalizing'}
+            voice={voice}
+            onMic={() => void sessionRef.current?.toggleMic()}
+            onReconnect={connectVoice}
+            onBack={backToBrief}
             onDraft={setDraft}
             onSend={() => void sendHumanMessage()}
             onInvite={() => setInviteOpen(true)}
@@ -846,7 +943,8 @@ export function BoardApp() {
           <DialogHeader>
             <div className="mb-2 flex items-center gap-2 border-b border-[#d7d0c4] pb-3 font-mono text-[0.65rem] uppercase tracking-[0.12em] text-muted-foreground">
               <Cable className="size-3.5 text-[#315edb]" />
-              Guest pass · WebMCP
+              Guest pass ·{' '}
+              {webMcpStatus === 'ready' ? 'WebMCP ready' : 'WebMCP unavailable'}
             </div>
             <DialogTitle className="font-serif text-3xl tracking-[-0.035em]">
               Bring your AI into the room
@@ -888,137 +986,65 @@ function BoardRail({
   phase,
   selectedMembers,
   guest,
-  webMcpStatus,
-  runtimeStatus,
+  onToggle,
+  onContinue,
+  notice,
 }: {
   phase: BoardMeetingPhase;
   selectedMembers: BoardMember[];
   guest: string | null;
-  webMcpStatus: WebMcpStatus;
-  runtimeStatus: RuntimeStatus;
+  onToggle: (id: string) => void;
+  onContinue: () => void;
+  notice: string;
 }) {
-  const webMcpCopy = {
-    checking: 'Checking WebMCP',
-    ready: 'WebMCP ready',
-    unavailable: 'WebMCP preview mode',
-    error: 'WebMCP unavailable',
-  }[webMcpStatus];
-  const heading = {
-    select: 'Who do you want in the room?',
-    brief: 'Your board is assembled.',
-    meeting: 'The room is in session.',
-    summary: 'The room has adjourned.',
-  }[phase];
-  const description = {
-    select:
-      'Choose three to six independent minds. A useful board disagrees before it converges.',
-    brief:
-      'Put one consequential decision on the table and give the room the context it needs.',
-    meeting: 'The agenda stays visible while every voice enters the record.',
-    summary:
-      'The argument has been turned into a recommendation, open questions, and next actions.',
-  }[phase];
-
+  const choosing = phase === 'select';
+  const count = selectedMembers.length;
   return (
-    <aside className="board-rail flex flex-col border-b border-white/10 px-5 py-5 text-white lg:sticky lg:top-0 lg:h-screen lg:border-r lg:border-b-0 lg:px-8 lg:py-7">
-      <div className="flex items-center justify-between gap-4">
-        <div className="flex items-center gap-3">
-          <div className="grid size-9 place-items-center border border-[#a88952]/55 font-serif text-lg">
-            B
-          </div>
-          <div>
-            <span className="block text-[0.78rem] font-semibold uppercase tracking-[0.18em]">
-              The Board
-            </span>
-            <span className="mt-0.5 block font-mono text-[0.58rem] text-white/38">
-              A decision room for one
-            </span>
-          </div>
-        </div>
-        <span className="border border-white/15 px-2.5 py-1 font-mono text-[0.62rem] text-white/55">
-          PROOF 01
-        </span>
+    <aside className={choosing ? 'roster' : 'roster roster-static'}>
+      <div className="roster-title">
+        <h2>Your board</h2>
+        <span aria-live="polite">{count} / 6 seated</span>
       </div>
-
-      <div className="mt-9 hidden lg:block">
-        <p className="font-mono text-[0.62rem] uppercase tracking-[0.14em] text-[#a88952]">
-          {phase === 'summary' ? 'The readout' : 'The room'}
-        </p>
-        <h2 className="mt-3 max-w-sm font-serif text-[2.55rem] leading-[0.98] tracking-[-0.04em]">
-          {heading}
-        </h2>
-        <p className="mt-4 max-w-sm text-sm leading-6 text-white/52">
-          {description}
-        </p>
-
-        <MiniBoardTable members={selectedMembers} guest={guest} />
-
-        <div className="mt-6 border-t border-white/10 pt-5">
-          <div className="flex items-center justify-between gap-3">
-            <p className="font-mono text-[0.62rem] uppercase tracking-[0.14em] text-white/38">
-              Nameplates
-            </p>
-            <span className="font-mono text-[0.62rem] text-white/38">
-              {selectedMembers.length}/6
-            </span>
-          </div>
-          <div className="mt-3 grid grid-cols-2 gap-x-4 gap-y-3">
-            {selectedMembers.length ? (
-              selectedMembers.map((member) => (
-                <div
-                  key={member.id}
-                  className="flex min-w-0 items-center gap-2.5"
-                >
-                  <img
-                    src={member.image}
-                    alt=""
-                    className="size-8 shrink-0 bg-white/10 object-cover object-top grayscale"
-                  />
-                  <div className="min-w-0">
-                    <p className="truncate text-xs font-medium">
-                      {member.name}
-                    </p>
-                    <p className="truncate font-mono text-[0.55rem] text-white/38">
-                      {member.lens.split(',')[0]}
-                    </p>
-                  </div>
-                </div>
-              ))
-            ) : (
-              <p className="col-span-2 max-w-[17rem] font-mono text-[0.65rem] leading-5 text-white/38">
-                The empty room will take shape as you seat advisers.
-              </p>
+      <MiniBoardTable members={selectedMembers} guest={guest} />
+      <div className="roster-list">
+        {selectedMembers.map((member) => (
+          <div className="roster-row" key={member.id}>
+            <img src={member.image} alt="" />
+            <div>
+              <strong>{member.name}</strong>
+              <p>{member.lens}</p>
+            </div>
+            {choosing && (
+              <button
+                type="button"
+                aria-label={'Remove ' + member.name}
+                onClick={() => onToggle(member.id)}
+              >
+                ×
+              </button>
             )}
-            {guest ? (
-              <div className="flex items-center gap-2.5">
-                <span className="grid size-8 shrink-0 place-items-center border border-[#7c9cff]/55 text-[#9eb3ff]">
-                  <Cable className="size-3.5" />
-                </span>
-                <div className="min-w-0">
-                  <p className="truncate text-xs font-medium">{guest}</p>
-                  <p className="font-mono text-[0.55rem] text-[#9eb3ff]">
-                    Guest · WebMCP
-                  </p>
-                </div>
-              </div>
-            ) : null}
           </div>
-        </div>
+        ))}
+        {choosing && count < 3 && (
+          <p className="seat-hint">
+            {count
+              ? 'Choose ' + (3 - count) + ' more to continue.'
+              : 'Choose at least 3 advisers to begin.'}
+          </p>
+        )}
       </div>
-
-      <div className="mt-auto hidden border-t border-white/10 pt-5 lg:block">
-        <div className="flex items-center gap-2 text-xs text-white/60">
-          <span
-            className={`size-2 rounded-full ${webMcpStatus === 'ready' ? 'bg-emerald-400' : 'bg-white/30'}`}
-          />
-          {webMcpCopy}
-        </div>
-        <p className="mt-3 text-xs leading-5 text-white/38">
-          {runtimeStatus === 'error'
-            ? 'Live agent connection needs attention.'
-            : 'Live board · Vercel Eve · GPT-5.6 Luna.'}
-        </p>
-      </div>
+      {choosing && (
+        <>
+          {notice && <output className="roster-notice">{notice}</output>}
+          <Button
+            disabled={count < 3}
+            className="primary-action"
+            onClick={onContinue}
+          >
+            Brief the board <ArrowRight />
+          </Button>
+        </>
+      )}
     </aside>
   );
 }
@@ -1031,16 +1057,16 @@ function MiniBoardTable({
   guest: string | null;
 }) {
   const positions = [
-    { left: '26%', top: '15%' },
-    { left: '50%', top: '7%' },
-    { left: '74%', top: '15%' },
-    { left: '16%', top: '49%' },
-    { left: '84%', top: '49%' },
+    { left: '30%', top: '24%' },
+    { left: '70%', top: '24%' },
+    { left: '17%', top: '50%' },
+    { left: '83%', top: '50%' },
+    { left: '30%', top: '76%' },
     { left: '70%', top: '76%' },
   ];
 
   return (
-    <div className="mini-board-table relative mt-7 h-56 border border-white/10 bg-[#0d0e0c]">
+    <div className="mini-board-table relative">
       <div className="mini-board-oval" aria-hidden="true" />
       {positions.map((position, index) => {
         const member = members[index];
@@ -1054,25 +1080,22 @@ function MiniBoardTable({
               <img
                 src={member.image}
                 alt=""
-                className="size-9 border border-[#f2eee6]/25 bg-[#171916] object-cover object-top grayscale shadow-[0_5px_12px_rgb(0_0_0/45%)]"
+                className="size-10 rounded-full border border-[#f2eee6]/75 bg-[#171916] object-cover object-top grayscale shadow-[0_5px_12px_rgb(0_0_0/45%)]"
               />
             ) : (
-              <span className="block size-7 rounded-full border border-dashed border-white/20" />
+              <span className="block size-8 rounded-full border border-dashed border-white/50 bg-[#24241f]" />
             )}
           </span>
         );
       })}
-      <span className="absolute bottom-[6%] left-1/2 z-10 grid size-8 -translate-x-1/2 place-items-center rounded-full border border-[#e16e57] bg-[#242520] font-serif text-xs">
-        Y
+      <span className="absolute top-1/2 left-1/2 z-10 -translate-x-1/2 -translate-y-1/2 font-mono text-xs text-[#ddd3c1]">
+        You
       </span>
       {guest ? (
         <span className="absolute right-[7%] bottom-[7%] z-10 grid size-8 place-items-center border border-[#7c9cff] bg-[#171916] font-mono text-[0.58rem] text-[#b8c7ff]">
           AI
         </span>
       ) : null}
-      <span className="absolute bottom-3 left-4 font-mono text-[0.52rem] uppercase tracking-[0.12em] text-white/24">
-        Live seating plan
-      </span>
     </div>
   );
 }
@@ -1082,142 +1105,77 @@ function SelectionScreen({
   setQuery,
   members,
   selected,
-  notice,
   onToggle,
-  onDemo,
-  onContinue,
 }: {
   query: string;
   setQuery: (value: string) => void;
   members: BoardMember[];
   selected: string[];
-  notice: string;
   onToggle: (id: string) => void;
-  onDemo: () => void;
-  onContinue: () => void;
 }) {
   return (
-    <section className="min-w-0 px-5 py-7 sm:px-8 lg:px-11 lg:py-10 xl:px-14">
-      <header className="flex flex-col gap-5 border-b border-border pb-7 sm:flex-row sm:items-end sm:justify-between">
-        <div className="max-w-2xl">
-          <p className="eyebrow">Adviser library · Assemble the room</p>
-          <h1 className="mt-3 font-serif text-[clamp(2.6rem,5vw,4.8rem)] leading-[0.94] tracking-[-0.045em]">
-            Choose your board.
-          </h1>
-          <p className="mt-4 max-w-xl text-base leading-7 text-muted-foreground">
-            Pick advisers who will disagree usefully. Each seat brings a
-            distinct point of view to one shared conversation.
-          </p>
-        </div>
-        <Button
-          variant="outline"
-          size="lg"
-          onClick={onDemo}
-          className="h-11 self-start rounded-lg px-4 sm:self-auto"
-        >
-          <Users className="size-4" />
-          Use demo board
-        </Button>
+    <section className="library">
+      <header className="catalog-heading">
+        <h1>
+          Assemble
+          <br />
+          your board<span>.</span>
+        </h1>
+        <p>
+          Choose 3–6 AI advisers. Bring a decision, talk it through by voice or
+          text, and leave with a written recommendation.
+        </p>
       </header>
-
-      <div className="sticky top-0 z-20 -mx-2 flex flex-col gap-3 bg-background/94 px-2 py-5 backdrop-blur-md sm:flex-row sm:items-center sm:justify-between">
-        <div className="relative block w-full sm:max-w-sm">
-          <label htmlFor="board-search" className="sr-only">
-            Search board members
-          </label>
-          <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" />
+      <div className="search-strip">
+        <div className="relative flex-1">
+          <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2" />
           <Input
             id="board-search"
+            type="search"
+            aria-label="Search advisers"
+            placeholder="Search names or expertise"
+            className="h-11 rounded-sm border-foreground/30 bg-transparent pl-10 text-base shadow-none"
             value={query}
-            onChange={(event) => setQuery(event.target.value)}
-            placeholder="Find a founder, investor, or operator"
-            className="h-11 rounded-lg border-border bg-card pl-10 text-base shadow-none"
+            onChange={(e) => setQuery(e.target.value)}
           />
         </div>
-        <div className="flex items-center justify-between gap-4">
-          <div>
-            <p
-              className="whitespace-nowrap text-sm font-medium"
-              aria-live="polite"
-            >
-              <span className="tabular-nums">{selected.length}</span> of 3–6
-              selected
-            </p>
-            {notice ? (
-              <output className="block max-w-48 text-xs text-muted-foreground">
-                {notice}
-              </output>
-            ) : null}
-          </div>
-          <Button
-            disabled={selected.length < 3}
-            onClick={onContinue}
-            className="rounded-lg bg-foreground px-4 text-background"
-          >
-            Brief the board
-            <ArrowRight className="size-4" />
+        <span className="eyebrow hidden sm:block">
+          {members.length} {members.length === 1 ? 'adviser' : 'advisers'}
+        </span>
+      </div>
+      {!members.length && (
+        <div className="flex flex-wrap items-center gap-3 py-8">
+          No advisers found.
+          <Button variant="outline" onClick={() => setQuery('')}>
+            Clear search
           </Button>
         </div>
-      </div>
-
-      <div className="grid grid-cols-1 gap-x-5 gap-y-9 sm:grid-cols-2 xl:grid-cols-3">
+      )}
+      <div className="advisers">
         {members.map((member) => {
-          const isSelected = selected.includes(member.id);
+          const seated = selected.includes(member.id);
           return (
-            <article key={member.id} className="group min-w-0">
+            <article key={member.id} className="adviser">
               <button
-                type="button"
-                aria-pressed={isSelected}
+                aria-pressed={seated}
                 onClick={() => onToggle(member.id)}
-                className="block w-full text-left outline-none"
+                aria-label={(seated ? 'Remove ' : 'Seat ') + member.name}
               >
-                <div
-                  className={`relative aspect-[4/4.5] overflow-hidden border bg-muted transition ${
-                    isSelected
-                      ? 'border-foreground ring-2 ring-foreground ring-offset-2 ring-offset-background'
-                      : 'border-border group-hover:border-foreground/45'
-                  }`}
-                >
-                  <img
-                    src={member.image}
-                    alt={`Portrait of ${member.name}`}
-                    className="h-full w-full object-cover object-top grayscale transition duration-500 group-hover:scale-[1.015]"
-                  />
-                  <span
-                    className={`absolute top-3 right-3 grid size-8 place-items-center border shadow-sm backdrop-blur transition ${
-                      isSelected
-                        ? 'border-foreground bg-foreground text-background'
-                        : 'border-black/10 bg-white/90 text-transparent'
-                    }`}
-                  >
-                    <Check className="size-4" />
-                    <span className="sr-only">
-                      {isSelected ? 'Selected' : 'Not selected'}
-                    </span>
+                <span className="photo">
+                  <img src={member.image} alt="" />
+                  <span className="choose-mark" aria-hidden="true">
+                    {seated ? <Check className="size-4" /> : '+'}
                   </span>
-                  <span className="absolute right-3 bottom-3 bg-black/72 px-3 py-1.5 font-mono text-[0.62rem] font-semibold tracking-wide text-white backdrop-blur">
-                    {member.lens.split(',')[0]}
-                  </span>
-                </div>
-                <div className="mt-4 flex items-start justify-between gap-4">
-                  <div>
-                    <h2 className="text-base font-semibold tracking-[-0.01em]">
-                      {member.name}
-                    </h2>
-                    <p className="mt-1 line-clamp-2 text-sm leading-5 text-muted-foreground">
-                      {member.bio}
-                    </p>
-                  </div>
-                  <span
-                    className={`mt-1 size-2.5 shrink-0 rounded-full ${isSelected ? 'bg-[var(--signal)]' : 'bg-border'}`}
-                  />
-                </div>
+                </span>
+                <strong>{member.name}</strong>
+                <span className="lens">{member.lens}</span>
               </button>
               <a
                 href={member.source}
+                title={member.bio}
                 target="_blank"
                 rel="noreferrer"
-                className="mt-2 inline-flex items-center gap-1 text-xs font-medium text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+                aria-label={member.name + ' interview'}
               >
                 Senra interview <ExternalLink className="size-3" />
               </a>
@@ -1225,11 +1183,6 @@ function SelectionScreen({
           );
         })}
       </div>
-
-      <p className="mt-10 border-t pt-5 text-xs leading-5 text-muted-foreground">
-        Portraits and biographies are sourced from the linked Senra interviews
-        for this proof of concept.
-      </p>
     </section>
   );
 }
@@ -1242,6 +1195,7 @@ function BriefScreen({
   onContext,
   onDemo,
   onBack,
+  availability,
   onStart,
 }: {
   question: string;
@@ -1251,10 +1205,11 @@ function BriefScreen({
   onContext: (value: string) => void;
   onDemo: () => void;
   onBack: () => void;
-  onStart: () => void;
+  availability: { available: boolean; text: boolean };
+  onStart: (voice: boolean) => void;
 }) {
   return (
-    <section className="min-w-0 px-5 py-7 sm:px-8 lg:px-12 lg:py-10 xl:px-16">
+    <section className="min-w-0 py-6 lg:py-7">
       <div className="mx-auto max-w-5xl">
         <Button
           variant="ghost"
@@ -1263,18 +1218,17 @@ function BriefScreen({
         >
           <ArrowLeft className="size-4" /> Back to board
         </Button>
-        <header className="mt-7 max-w-3xl">
-          <p className="eyebrow">Agenda folio · Set the decision</p>
-          <h1 className="mt-3 font-serif text-[clamp(2.7rem,5vw,5rem)] leading-[0.95] tracking-[-0.045em]">
+        <header className="mt-5 max-w-3xl">
+          <h1 className="text-[clamp(2.35rem,3.9vw,4.5rem)] font-semibold leading-[1.02] tracking-[-0.055em] text-balance">
             What decision is on the table?
           </h1>
-          <p className="mt-4 max-w-2xl text-base leading-7 text-muted-foreground">
-            Give the board one crisp question and the context they need.
-            Uncertainty is useful; vagueness is not.
+          <p className="mt-3 max-w-2xl text-base leading-6 text-muted-foreground">
+            Ask one question. Include the numbers, constraints or trade-offs
+            that matter.
           </p>
         </header>
 
-        <div className="mt-10 grid gap-5 lg:grid-cols-[1.05fr_0.95fr]">
+        <div className="mt-7 grid gap-4 lg:grid-cols-[1.05fr_0.95fr]">
           <div className="border bg-card p-6 shadow-[0_12px_30px_rgb(50_43_35/5%)]">
             <label htmlFor="decision-question" className="eyebrow">
               Decision question
@@ -1285,7 +1239,7 @@ function BriefScreen({
               onChange={(event) => onQuestion(event.target.value)}
               placeholder="Should we…?"
               maxLength={500}
-              className="mt-4 min-h-44 resize-none border-0 bg-transparent p-0 font-serif text-2xl leading-9 shadow-none focus-visible:ring-0 md:text-2xl"
+              className="mt-4 min-h-24 max-h-44 resize-y border-0 bg-transparent p-0 font-serif text-2xl leading-8 shadow-none focus-visible:ring-0 md:text-2xl"
             />
             <span className="mt-3 block text-right text-xs tabular-nums text-muted-foreground">
               {question.length}/500
@@ -1302,7 +1256,7 @@ function BriefScreen({
               onChange={(event) => onContext(event.target.value)}
               placeholder="Metrics, constraints, prior attempts, and what makes this hard…"
               maxLength={3_000}
-              className="mt-4 min-h-44 resize-none border-0 bg-transparent p-0 text-base leading-7 shadow-none focus-visible:ring-0"
+              className="mt-4 min-h-24 max-h-44 resize-y border-0 bg-transparent p-0 text-base leading-7 shadow-none focus-visible:ring-0"
             />
             <span className="mt-3 block text-right text-xs tabular-nums text-muted-foreground">
               {context.length}/3,000
@@ -1310,7 +1264,7 @@ function BriefScreen({
           </div>
         </div>
 
-        <div className="mt-5 flex flex-col gap-4 border-y bg-muted/30 px-1 py-4 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-b pb-4">
           <div className="flex items-center gap-3">
             <div className="flex -space-x-2">
               {selectedMembers.map((member) => (
@@ -1323,28 +1277,49 @@ function BriefScreen({
               ))}
             </div>
             <p className="text-sm text-muted-foreground">
-              {selectedMembers.length} independent opening positions
+              {selectedMembers.length} AI advisers
             </p>
           </div>
-          <Button
-            variant="ghost"
-            onClick={onDemo}
-            className="self-start rounded-lg sm:self-auto"
-          >
+          <Button variant="ghost" onClick={onDemo}>
             Load sample decision
           </Button>
         </div>
-
-        <div className="mt-8 flex justify-end">
-          <Button
-            size="lg"
-            disabled={!question.trim()}
-            onClick={onStart}
-            className="h-12 rounded-lg bg-[var(--signal)] px-6 text-white hover:bg-[var(--signal-strong)]"
-          >
-            Start the meeting <ArrowRight className="size-4" />
-          </Button>
+        <div className="mt-4 flex flex-wrap items-center justify-end gap-3">
+          {availability.text && (
+            <Button
+              size="lg"
+              variant="outline"
+              disabled={!question.trim()}
+              onClick={() => onStart(false)}
+              className="h-12 rounded-sm px-6"
+            >
+              Start text meeting
+            </Button>
+          )}
+          {availability.available && (
+            <Button
+              size="lg"
+              disabled={!question.trim()}
+              onClick={() => onStart(true)}
+              className="primary-action"
+            >
+              Start voice meeting <ArrowRight />
+            </Button>
+          )}
+          {!availability.text && !availability.available && (
+            <output>
+              Meeting providers unavailable. Configure Gemini Live or Eve on the
+              server.
+            </output>
+          )}
         </div>
+        {availability.available && (
+          <p className="mt-4 text-sm text-muted-foreground">
+            Gemini Live uses one AI voice for the board. Your brief and
+            conversation go to Google. Your microphone stays off until you turn
+            it on.
+          </p>
+        )}
       </div>
     </section>
   );
@@ -1372,7 +1347,7 @@ function SummaryScreen({
   onReset: () => void;
 }) {
   return (
-    <section className="min-w-0 px-5 py-7 sm:px-8 lg:px-12 lg:py-10 xl:px-16">
+    <section className="min-w-0 py-6 lg:py-7">
       <div className="mx-auto max-w-5xl">
         <header className="flex flex-col gap-6 border-b pb-8 md:flex-row md:items-start md:justify-between">
           <div className="max-w-3xl">
@@ -1419,7 +1394,9 @@ function SummaryScreen({
                 ))}
               </div>
               <p className="text-xs text-white/50">
-                Synthesized from {selectedMembers.length} board positions
+                {closingComments.length
+                  ? 'Independent board positions'
+                  : 'Gemini Live discussion'}
                 {guest ? ` + ${guest}` : ''}
               </p>
             </div>
@@ -1484,40 +1461,42 @@ function SummaryScreen({
           </ol>
         </article>
 
-        <article className="mt-5 border bg-card p-6 sm:p-8">
-          <p className="eyebrow">07 · Closing views</p>
-          <div className="mt-5 divide-y">
-            {closingComments.map((closing) => {
-              const member = findMember(closing.memberId);
-              return (
-                <div
-                  key={closing.memberId}
-                  className="grid gap-3 py-5 first:pt-0 last:pb-0 sm:grid-cols-[180px_1fr]"
-                >
-                  <div className="flex items-center gap-3">
-                    {member ? (
-                      <img
-                        src={member.image}
-                        alt=""
-                        className="size-10 rounded-full object-cover object-top grayscale"
-                      />
-                    ) : null}
-                    <p className="text-sm font-semibold">{closing.name}</p>
+        {closingComments.length > 0 && (
+          <article className="mt-5 border bg-card p-6 sm:p-8">
+            <p className="eyebrow">07 · Closing views</p>
+            <div className="mt-5 divide-y">
+              {closingComments.map((closing) => {
+                const member = findMember(closing.memberId);
+                return (
+                  <div
+                    key={closing.memberId}
+                    className="grid gap-3 py-5 first:pt-0 last:pb-0 sm:grid-cols-[180px_1fr]"
+                  >
+                    <div className="flex items-center gap-3">
+                      {member ? (
+                        <img
+                          src={member.image}
+                          alt=""
+                          className="size-10 rounded-full object-cover object-top grayscale"
+                        />
+                      ) : null}
+                      <p className="text-sm font-semibold">{closing.name}</p>
+                    </div>
+                    <p className="text-sm leading-6 text-muted-foreground">
+                      {closing.comment}
+                    </p>
                   </div>
-                  <p className="text-sm leading-6 text-muted-foreground">
-                    {closing.comment}
-                  </p>
-                </div>
-              );
-            })}
-          </div>
-        </article>
+                );
+              })}
+            </div>
+          </article>
+        )}
 
         <footer className="mt-8 flex flex-col gap-4 border-t pt-6 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <p className="text-sm font-medium">{actionStatus}</p>
             <p className="mt-1 text-xs text-muted-foreground">
-              Ephemeral POC · no meeting data is stored.
+              Download a copy before leaving this page.
             </p>
           </div>
           <Button

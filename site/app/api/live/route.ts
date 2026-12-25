@@ -64,12 +64,20 @@ export async function POST(request: Request) {
         body: JSON.stringify(
           connect ? liveTokenRequest(input) : readoutRequest(input),
         ),
-        signal: AbortSignal.timeout(connect ? 12000 : 45000),
+        signal: AbortSignal.any([
+          request.signal,
+          AbortSignal.timeout(connect ? 12000 : 45000),
+        ]),
       },
     );
-    if (response.status === 429)
+    if (response.status === 429) {
+      await response.body?.cancel().catch(() => undefined);
       return jsonError('Gemini is busy. Try again in a minute.', 429);
-    if (!response.ok) throw new Error('Provider unavailable');
+    }
+    if (!response.ok) {
+      await response.body?.cancel().catch(() => undefined);
+      throw new Error('Provider unavailable');
+    }
     const data = (await response.json()) as {
       name?: string;
       candidates?: { content: { parts: { text: string }[] } }[];

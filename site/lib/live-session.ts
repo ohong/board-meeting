@@ -64,9 +64,29 @@ export async function liveRequest<T extends 'connect' | 'readout'>(
   return result as T extends 'connect' ? string : BoardReadout;
 }
 
+export function encodePcmBase64(pcm: Int16Array): string {
+  const bytes = new Uint8Array(pcm.buffer, pcm.byteOffset, pcm.byteLength);
+  let binary = '';
+  for (let i = 0; i < bytes.length; i++) {
+    binary += String.fromCharCode(bytes[i]);
+  }
+  return btoa(binary);
+}
+
+export function decodePcmBase64(data: string): Int16Array {
+  const binary = atob(data);
+  const byteLength = binary.length & ~1;
+  const bytes = new Uint8Array(byteLength);
+  for (let i = 0; i < byteLength; i++) {
+    bytes[i] = binary.charCodeAt(i);
+  }
+  return new Int16Array(bytes.buffer);
+}
+
 export class LiveSession {
   private state: VoiceState = { connection: 'connecting', microphone: 'off' };
   private readonly controller = new AbortController();
+  private readonly decoder = new TextDecoder();
   private socket?: WebSocket;
   private audio?: AudioContext;
   private mic?: MediaStream;
@@ -87,11 +107,20 @@ export class LiveSession {
   ) {}
 
   private update(next: Partial<VoiceState>) {
+    let hasChange = false;
+    for (const key of Object.keys(next) as Array<keyof VoiceState>) {
+      if (this.state[key] !== next[key]) {
+        hasChange = true;
+        break;
+      }
+    }
+    if (!hasChange) return;
     this.state = { ...this.state, ...next };
     this.changed(this.state);
   }
 
   async connect(brief: Brief) {
+    const shouldOpen = !brief.transcript.length;
     this.changed(this.state);
     this.timeout = window.setTimeout(
       () => this.close('Connection timed out. Please reconnect.'),
@@ -120,12 +149,12 @@ export class LiveSession {
         if (this.controller.signal.aborted) return;
         try {
           const event = JSON.parse(
-            typeof data === 'string' ? data : new TextDecoder().decode(data),
+            typeof data === 'string' ? data : this.decoder.decode(data),
           ) as ServerEvent;
           if (event.setupComplete) {
             window.clearTimeout(this.timeout);
             this.update({ connection: 'ready' });
-            if (!brief.transcript.length)
+            if (shouldOpen)
               this.send(
                 'Open with one short recommendation from the first adviser, then pause for the chair.',
               );
@@ -189,9 +218,8 @@ export class LiveSession {
   private play(data: string) {
     const ctx = this.audio;
     if (!ctx) return;
-    const pcm = new Int16Array(
-      Uint8Array.from(atob(data), (c) => c.charCodeAt(0)).buffer,
-    );
+    const pcm = decodePcmBase64(data);
+    if (!pcm.length) return;
     const buffer = ctx.createBuffer(1, pcm.length, 24000);
     const channel = buffer.getChannelData(0);
     for (let i = 0; i < pcm.length; i++) channel[i] = pcm[i] / 32768;
@@ -200,6 +228,7 @@ export class LiveSession {
     source.connect(ctx.destination);
     this.playing.add(source);
     source.onended = () => {
+      source.disconnect();
       if (this.playing.delete(source) && !this.playing.size && !this.output)
         this.update({ speaker: undefined });
     };
@@ -209,7 +238,15 @@ export class LiveSession {
   }
 
   private interrupt() {
-    for (const source of this.playing) source.stop();
+    for (const source of this.playing) {
+      source.onended = null;
+      try {
+        source.stop();
+      } catch {
+        // Source may have already finished playback.
+      }
+      source.disconnect();
+    }
     this.playing.clear();
     this.playAt = 0;
     this.output = '';
@@ -264,7 +301,7 @@ export class LiveSession {
           this.close('Connection too slow for audio. Please reconnect.');
           return;
         }
-        const chunk = btoa(String.fromCharCode(...new Uint8Array(data.buffer)));
+        const chunk = encodePcmBase64(data);
         this.socket.send(
           JSON.stringify({
             realtimeInput: {
@@ -290,12 +327,25 @@ export class LiveSession {
   }
 
   private stopMic() {
-    this.mic?.getTracks().forEach((track) => track.stop());
+    const tracks = this.mic?.getTracks() ?? [];
+    for (const track of tracks) {
+      track.onended = null;
+      track.stop();
+    }
     this.mic = undefined;
     this.source?.disconnect();
     this.source = undefined;
-    this.processor?.port.close();
-    this.processor = undefined;
+    if (this.processor) {
+      this.processor.port.onmessage = null;
+      try {
+        this.processor.port.postMessage({ type: 'stop' });
+      } catch {
+        // Port may already be closed.
+      }
+      this.processor.port.close();
+      this.processor.disconnect();
+      this.processor = undefined;
+    }
   }
 
   close(error?: string) {
@@ -304,8 +354,17 @@ export class LiveSession {
     window.clearTimeout(this.timeout);
     this.stopMic();
     this.interrupt();
-    this.socket?.close();
-    void this.audio?.close();
+    if (this.socket) {
+      this.socket.onopen = null;
+      this.socket.onclose = null;
+      this.socket.onerror = null;
+      this.socket.onmessage = null;
+      this.socket.close();
+      this.socket = undefined;
+    }
+    const audio = this.audio;
+    this.audio = undefined;
+    void audio?.close();
     this.update({ connection: 'disconnected', microphone: 'off', error });
   }
 }

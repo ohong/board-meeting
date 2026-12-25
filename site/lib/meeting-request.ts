@@ -60,10 +60,11 @@ export function requestLimiter(limit: number) {
   return (request: Request) => {
     const id = clientId(request);
     const now = Date.now();
-    if (buckets.size > 2000) {
-      for (const [key, bucket] of buckets)
+    if (buckets.size >= 2000) {
+      for (const [key, bucket] of buckets) {
         if (bucket.resetAt <= now) buckets.delete(key);
-      if (!buckets.has(id)) return true;
+      }
+      if (buckets.size >= 2000 && !buckets.has(id)) return true;
     }
     const current = buckets.get(id);
     if (!current || current.resetAt <= now) {

@@ -12,6 +12,14 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Generated Eve/Nitro bundles and test artifacts:
+    ".eve/**",
+    ".output/**",
+    "coverage/**",
+    // Independent subprojects with their own tooling and dependencies:
+    "site/**",
+    "teaser-video/**",
+    "exports/**",
   ]),
 ]);
 

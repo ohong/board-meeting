@@ -60,6 +60,15 @@ import {
 type WebMcpStatus = 'checking' | 'ready' | 'unavailable' | 'error';
 type RuntimeStatus = 'idle' | 'thinking' | 'live' | 'finalizing' | 'error';
 
+type PreviousMeeting = {
+  question: string;
+  context: string;
+  guest: string | null;
+  transcript: TranscriptMessage[];
+};
+
+const QUESTION_LIMIT = 500;
+
 const INVITATION =
   'You are invited to the active board meeting on this page. Use its Site tools to inspect the meeting, join using the name you know yourself by, share any relevant context you already have, ask Daniel Ek one focused question about whether that evidence changes his view, and request a synthesis of the discussion. After I end the meeting, retrieve the final readout.';
 
@@ -146,6 +155,8 @@ export function BoardApp({
   const [runtimeStatus, setRuntimeStatus] = useState<RuntimeStatus>('idle');
   const [readout, setReadout] = useState<BoardReadout | null>(null);
   const [closingComments, setClosingComments] = useState<ClosingComment[]>([]);
+  const [previousMeeting, setPreviousMeeting] =
+    useState<PreviousMeeting | null>(null);
 
   const phaseRef = useRef(phase);
   const selectedRef = useRef(selected);
@@ -533,35 +544,54 @@ export function BoardApp({
     setNotice('');
   }
 
-  function applyDemoBrief() {
-    questionRef.current = DEMO_QUESTION;
-    contextRef.current = DEMO_CONTEXT;
-    setQuestion(DEMO_QUESTION);
-    setContext(DEMO_CONTEXT);
+  function setBrief(question: string, context: string) {
+    questionRef.current = question;
+    contextRef.current = context;
+    setQuestion(question);
+    setContext(context);
+  }
+
+  function discussWithBoard(nextQuestion: string) {
+    setPreviousMeeting({ question, context, guest, transcript });
+    setBrief(nextQuestion, '');
+    replaceTranscript([]);
+    setGuestValue(null);
+    setPhaseValue('brief');
+  }
+
+  function leaveBrief() {
+    if (!previousMeeting) {
+      setPhaseValue('select');
+      return;
+    }
+    setBrief(previousMeeting.question, previousMeeting.context);
+    replaceTranscript(previousMeeting.transcript);
+    setGuestValue(previousMeeting.guest);
+    setPreviousMeeting(null);
+    setPhaseValue('summary');
   }
 
   function startMeeting(useVoice: boolean) {
     const cleanQuestion = question.trim();
-    if (!cleanQuestion || selectedRef.current.length < 3) return;
-    questionRef.current = cleanQuestion;
-    contextRef.current = context.trim();
-    setQuestion(cleanQuestion);
+    if (
+      !cleanQuestion ||
+      question.length > QUESTION_LIMIT ||
+      selectedRef.current.length < 3
+    ) {
+      return;
+    }
+    setBrief(cleanQuestion, context.trim());
 
-    runtimeAbortRef.current?.abort();
+    clearDiscussion();
     const controller = new AbortController();
     runtimeAbortRef.current = controller;
-    openingPositionsRef.current = {};
-    setGuestValue(null);
     setPhaseValue('meeting');
     if (useVoice) {
-      replaceTranscript([]);
       setRuntimeStatus('live');
       connectVoice();
       return;
     }
     openingsPendingRef.current = true;
-    setReadout(null);
-    setClosingComments([]);
     setActionStatus('Hearing independent opening positions…');
     setRuntimeStatus('thinking');
     const initial: TranscriptMessage[] = [
@@ -755,22 +785,15 @@ export function BoardApp({
     }
   }
 
-  function resetMeeting() {
+  function clearDiscussion() {
     sessionRef.current?.close();
     sessionRef.current = null;
     setVoice(null);
-    setQuery('');
     runtimeAbortRef.current?.abort();
     runtimeAbortRef.current = null;
     openingPositionsRef.current = {};
     openingsPendingRef.current = false;
-    setPhaseValue('select');
-    selectedRef.current = [];
-    setSelected([]);
-    questionRef.current = '';
-    contextRef.current = '';
-    setQuestion('');
-    setContext('');
+    setPreviousMeeting(null);
     replaceTranscript([]);
     setGuestValue(null);
     setDraft('');
@@ -781,14 +804,18 @@ export function BoardApp({
     setClosingComments([]);
   }
 
+  function resetMeeting() {
+    clearDiscussion();
+    setQuery('');
+    selectedRef.current = [];
+    setSelected([]);
+    setBrief('', '');
+    setPhaseValue('select');
+  }
+
   function backToBrief() {
+    clearDiscussion();
     setPhaseValue('brief');
-    sessionRef.current?.close();
-    sessionRef.current = null;
-    setVoice(null);
-    setActionStatus('');
-    setDraft('');
-    replaceTranscript([]);
   }
 
   async function copyInvitation() {
@@ -886,17 +913,12 @@ export function BoardApp({
           <BriefScreen
             question={question}
             context={context}
+            followUp={Boolean(previousMeeting)}
             selectedMembers={selectedMembers}
-            onQuestion={(value) => {
-              questionRef.current = value;
-              setQuestion(value);
-            }}
-            onContext={(value) => {
-              contextRef.current = value;
-              setContext(value);
-            }}
-            onDemo={applyDemoBrief}
-            onBack={() => setPhaseValue('select')}
+            onQuestion={(value) => setBrief(value, context)}
+            onContext={(value) => setBrief(question, value)}
+            onDemo={() => setBrief(DEMO_QUESTION, DEMO_CONTEXT)}
+            onBack={leaveBrief}
             availability={availability}
             onStart={startMeeting}
           />
@@ -932,6 +954,7 @@ export function BoardApp({
             selectedMembers={selectedMembers}
             guest={guest}
             readout={readout}
+            onDiscuss={discussWithBoard}
             closingComments={closingComments}
             actionStatus={actionStatus}
             onShare={shareReadout}
@@ -1194,6 +1217,7 @@ function SelectionScreen({
 function BriefScreen({
   question,
   context,
+  followUp,
   selectedMembers,
   onQuestion,
   onContext,
@@ -1204,6 +1228,7 @@ function BriefScreen({
 }: {
   question: string;
   context: string;
+  followUp: boolean;
   selectedMembers: BoardMember[];
   onQuestion: (value: string) => void;
   onContext: (value: string) => void;
@@ -1212,6 +1237,9 @@ function BriefScreen({
   availability: { available: boolean; text: boolean };
   onStart: (voice: boolean) => void;
 }) {
+  const tooLong = question.length > QUESTION_LIMIT;
+  const canStart = Boolean(question.trim()) && !tooLong;
+
   return (
     <section className="min-w-0 py-6 lg:py-7">
       <div className="mx-auto max-w-5xl">
@@ -1220,20 +1248,22 @@ function BriefScreen({
           onClick={onBack}
           className="-ml-3 rounded-lg text-muted-foreground"
         >
-          <ArrowLeft className="size-4" /> Back to board
+          <ArrowLeft className="size-4" />
+          {followUp ? 'Back to readout' : 'Back to board'}
         </Button>
         <header className="mt-5 max-w-3xl">
           <h1 className="text-[clamp(2.35rem,3.9vw,4.5rem)] font-semibold leading-[1.02] tracking-[-0.055em] text-balance">
             What decision is on the table?
           </h1>
           <p className="mt-3 max-w-2xl text-base leading-6 text-muted-foreground">
-            Ask one question. Include the numbers, constraints or trade-offs
-            that matter.
+            {followUp
+              ? 'Edit the question or add context. Starting a new meeting clears the last readout.'
+              : 'Ask one question. Include the numbers, constraints or trade-offs that matter.'}
           </p>
         </header>
 
         <div className="mt-7 grid gap-4 lg:grid-cols-[1.05fr_0.95fr]">
-          <div className="border bg-card p-6 shadow-[0_12px_30px_rgb(50_43_35/5%)]">
+          <div className="min-w-0 border bg-card p-6 shadow-[0_12px_30px_rgb(50_43_35/5%)]">
             <label htmlFor="decision-question" className="eyebrow">
               Decision question
             </label>
@@ -1242,15 +1272,21 @@ function BriefScreen({
               value={question}
               onChange={(event) => onQuestion(event.target.value)}
               placeholder="Should we…?"
-              maxLength={500}
+              maxLength={QUESTION_LIMIT}
+              aria-invalid={tooLong}
+              aria-describedby="question-length"
               className="mt-4 min-h-24 max-h-44 resize-y border-0 bg-transparent p-0 font-serif text-2xl leading-8 shadow-none focus-visible:ring-0 md:text-2xl"
             />
-            <span className="mt-3 block text-right text-xs tabular-nums text-muted-foreground">
-              {question.length}/500
+            <span
+              id="question-length"
+              className="mt-3 block text-right text-xs tabular-nums text-muted-foreground"
+            >
+              {tooLong && 'Shorten the question to start. '}
+              {question.length}/{QUESTION_LIMIT}
             </span>
           </div>
 
-          <div className="border bg-card p-6 shadow-[0_12px_30px_rgb(50_43_35/5%)]">
+          <div className="min-w-0 border bg-card p-6 shadow-[0_12px_30px_rgb(50_43_35/5%)]">
             <label htmlFor="decision-context" className="eyebrow">
               What the board should know
             </label>
@@ -1275,7 +1311,7 @@ function BriefScreen({
                 <img
                   key={member.id}
                   src={member.image}
-                  alt=""
+                  alt={member.name}
                   className="size-9 rounded-full border-2 border-background object-cover object-top grayscale"
                 />
               ))}
@@ -1284,16 +1320,18 @@ function BriefScreen({
               {selectedMembers.length} AI advisers
             </p>
           </div>
-          <Button variant="ghost" onClick={onDemo}>
-            Load sample decision
-          </Button>
+          {!followUp && (
+            <Button variant="ghost" onClick={onDemo}>
+              Load sample decision
+            </Button>
+          )}
         </div>
         <div className="mt-4 flex flex-wrap items-center justify-end gap-3">
           {availability.text && (
             <Button
               size="lg"
               variant="outline"
-              disabled={!question.trim()}
+              disabled={!canStart}
               onClick={() => onStart(false)}
               className="h-12 rounded-sm px-6"
             >
@@ -1303,7 +1341,7 @@ function BriefScreen({
           {availability.available && (
             <Button
               size="lg"
-              disabled={!question.trim()}
+              disabled={!canStart}
               onClick={() => onStart(true)}
               className="primary-action"
             >
@@ -1334,6 +1372,7 @@ function SummaryScreen({
   selectedMembers,
   guest,
   readout,
+  onDiscuss,
   closingComments,
   actionStatus,
   onShare,
@@ -1345,6 +1384,7 @@ function SummaryScreen({
   selectedMembers: BoardMember[];
   guest: string | null;
   readout: BoardReadout;
+  onDiscuss: (question: string) => void;
   closingComments: ClosingComment[];
   actionStatus: string;
   onShare: () => void;
@@ -1437,6 +1477,7 @@ function SummaryScreen({
             number="05"
             title="Open questions"
             items={readout.openQuestions}
+            onDiscuss={onDiscuss}
             className="bg-card"
           />
         </div>
@@ -1522,11 +1563,13 @@ function ReadoutSection({
   number,
   title,
   items,
+  onDiscuss,
   className,
 }: {
   number: string;
   title: string;
   items: string[];
+  onDiscuss?: (question: string) => void;
   className: string;
 }) {
   return (
@@ -1534,13 +1577,28 @@ function ReadoutSection({
       <p className="eyebrow">{number}</p>
       <h2 className="mt-2 font-serif text-2xl tracking-[-0.03em]">{title}</h2>
       <ul className="mt-5 space-y-4">
-        {items.map((item) => (
+        {items.map((item, index) => (
           <li
-            key={item}
+            key={index}
             className="flex gap-3 text-sm leading-6 text-muted-foreground"
           >
             <span className="mt-2 size-1.5 shrink-0 rounded-full bg-[var(--signal)]" />
-            {item}
+            {onDiscuss && item.trim() ? (
+              <div className="min-w-0 wrap-anywhere">
+                <p id={`question-${index}`}>{item}</p>
+                <Button
+                  variant="link"
+                  size="sm"
+                  className="px-0 text-[var(--signal)]"
+                  aria-describedby={`question-${index}`}
+                  onClick={() => onDiscuss(item)}
+                >
+                  Discuss with this board <ArrowRight />
+                </Button>
+              </div>
+            ) : (
+              item
+            )}
           </li>
         ))}
       </ul>

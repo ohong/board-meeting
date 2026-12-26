@@ -1,6 +1,6 @@
 /* oxlint-disable next/no-img-element -- These portraits are local WebPs served by the Sites Worker. */
-import Link from 'next/link';
 import { DEMO_BOARD_IDS, findMember } from '@/lib/board-data';
+import { DocumentLink } from './document-link';
 import { Wordmark } from './wordmark';
 import styles from './landing.module.css';
 
@@ -49,9 +49,9 @@ export default function Home() {
         <Wordmark />
         <nav aria-label="Main">
           <a href="#how">How it works</a>
-          <Link href="/board">
+          <DocumentLink href="/board">
             All advisers <Arrow />
-          </Link>
+          </DocumentLink>
         </nav>
       </header>
       <section className={styles.cover} aria-labelledby="headline">
@@ -64,9 +64,9 @@ export default function Home() {
             investors. Hear where they disagree.
           </p>
           <div className={styles.actions}>
-            <Link className={styles.primary} href="/board">
+            <DocumentLink className={styles.primary} href="/board">
               Build your board <Arrow />
-            </Link>
+            </DocumentLink>
             <a href="#sample">
               See a sample meeting <Arrow down />
             </a>
@@ -79,17 +79,16 @@ export default function Home() {
           {lineup.map((id) => {
             const member = findMember(id)!;
             return (
-              <Link
-                href={'/board?adviser=' + id}
+              <DocumentLink
+                href={`/board?adviser=${id}`}
                 key={id}
                 aria-label={'Build a board with ' + member.name}
-                prefetch={false}
               >
                 <img src={member.image} alt="" />
                 <span>
                   {member.name} <Arrow />
                 </span>
-              </Link>
+              </DocumentLink>
             );
           })}
         </nav>
@@ -112,9 +111,12 @@ export default function Home() {
             <p>
               We’re thinking of switching to a 14-day trial. What would we lose?
             </p>
-            <Link className={styles.primary} href="/board?sample=pricing">
+            <DocumentLink
+              className={styles.primary}
+              href="/board?sample=pricing"
+            >
               Try this meeting <Arrow />
-            </Link>
+            </DocumentLink>
           </div>
           <div className={styles.transcript}>
             <p className={styles.label}>What the AI advisers might ask</p>
@@ -161,9 +163,9 @@ export default function Home() {
               Download the summary before you leave. Refreshing clears the
               meeting.
             </p>
-            <Link className={styles.primary} href="/board">
+            <DocumentLink className={styles.primary} href="/board">
               Build your board <Arrow />
-            </Link>
+            </DocumentLink>
           </div>
         </div>
       </section>

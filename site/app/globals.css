@@ -802,8 +802,8 @@ button:disabled {
   .room-stage .participant-seat,
   .room-stage .agenda-folio {
     position: static;
+    /* A transform reset here makes Lightning CSS drop the translate override. */
     translate: none;
-    transform: none;
   }
   .room-stage .agenda-folio {
     width: 100%;

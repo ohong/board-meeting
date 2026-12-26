@@ -30,6 +30,7 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Wordmark } from '@/app/wordmark';
 import { RoomMeetingScreen } from '@/app/room-meeting';
+import { downloadFile, minutesFile } from '@/lib/meeting-download';
 import {
   BOARD_MEMBERS,
   DEMO_BOARD_IDS,
@@ -818,9 +819,13 @@ export function BoardApp({
     }
   }
 
+  const downloadMinutes = transcript.length
+    ? () => downloadFile(minutesFile(transcript))
+    : undefined;
+
   function downloadReadout() {
     if (!readout) return;
-    const blob = new Blob(
+    const file = new File(
       [
         summaryMarkdown(
           questionRef.current,
@@ -829,17 +834,10 @@ export function BoardApp({
           closingComments,
         ),
       ],
+      'board-meeting-readout.md',
       { type: 'text/markdown;charset=utf-8' },
     );
-    const url = URL.createObjectURL(blob);
-    const anchor = document.createElement('a');
-    anchor.href = url;
-    anchor.download = 'board-meeting-readout.md';
-    anchor.style.display = 'none';
-    document.body.appendChild(anchor);
-    anchor.click();
-    anchor.remove();
-    window.setTimeout(() => URL.revokeObjectURL(url), 0);
+    downloadFile(file);
     setActionStatus('Markdown readout downloaded.');
   }
 
@@ -923,6 +921,7 @@ export function BoardApp({
             onDraft={setDraft}
             onSend={() => void sendHumanMessage()}
             onInvite={() => setInviteOpen(true)}
+            onDownloadMinutes={downloadMinutes}
             onEnd={() => void endMeeting()}
           />
         ) : null}
@@ -936,7 +935,8 @@ export function BoardApp({
             closingComments={closingComments}
             actionStatus={actionStatus}
             onShare={shareReadout}
-            onDownload={downloadReadout}
+            onDownloadReadout={downloadReadout}
+            onDownloadMinutes={downloadMinutes}
             onReset={resetMeeting}
           />
         ) : null}
@@ -1337,7 +1337,8 @@ function SummaryScreen({
   closingComments,
   actionStatus,
   onShare,
-  onDownload,
+  onDownloadReadout,
+  onDownloadMinutes,
   onReset,
 }: {
   question: string;
@@ -1347,14 +1348,15 @@ function SummaryScreen({
   closingComments: ClosingComment[];
   actionStatus: string;
   onShare: () => void;
-  onDownload: () => void;
+  onDownloadReadout: () => void;
+  onDownloadMinutes?: () => void;
   onReset: () => void;
 }) {
   return (
     <section className="min-w-0 py-6 lg:py-7">
       <div className="mx-auto max-w-5xl">
         <header className="flex flex-col gap-6 border-b pb-8 md:flex-row md:items-start md:justify-between">
-          <div className="max-w-3xl">
+          <div className="min-w-0 max-w-3xl wrap-anywhere">
             <div className="flex items-center gap-2">
               <CheckCircle2 className="size-4 text-emerald-600" />
               <p className="eyebrow">Meeting complete · Executive readout</p>
@@ -1366,17 +1368,18 @@ function SummaryScreen({
               {question}
             </p>
           </div>
-          <div className="flex shrink-0 flex-wrap gap-2">
-            <Button variant="outline" onClick={onShare} className="rounded-lg">
-              <Share2 className="size-4" /> Share
+          <div className="grid shrink-0 gap-2 sm:flex md:grid">
+            <Button variant="outline" onClick={onShare}>
+              <Share2 className="size-4" /> Share readout
             </Button>
-            <Button
-              variant="outline"
-              onClick={onDownload}
-              className="rounded-lg"
-            >
-              <Download className="size-4" /> Download
+            <Button variant="outline" onClick={onDownloadReadout}>
+              <Download className="size-4" /> Download readout
             </Button>
+            {onDownloadMinutes && (
+              <Button variant="outline" onClick={onDownloadMinutes}>
+                <Download className="size-4" /> Download minutes
+              </Button>
+            )}
           </div>
         </header>
 

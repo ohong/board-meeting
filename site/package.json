@@ -10,7 +10,8 @@
     "build": "vinext build",
     "start": "wrangler dev --config dist/server/wrangler.json",
     "lint": "oxlint app lib components/ui/button.tsx components/ui/dialog.tsx components/ui/input.tsx components/ui/textarea.tsx",
-    "format": "oxfmt"
+    "format": "oxfmt",
+    "test:browser": "bun run build && playwright test"
   },
   "dependencies": {
     "react": "19.2.6",
@@ -46,6 +47,7 @@
     "oxfmt": "0.61.0",
     "oxlint": "1.76.0",
     "oxlint-tsgolint": "7.0.2001",
+    "playwright": "1.66.1",
     "tailwindcss": "4.2.1",
     "typescript": "5.9.3",
     "vite": "8.0.13",

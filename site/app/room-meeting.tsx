@@ -3,7 +3,7 @@
 /* oxlint-disable next/no-img-element -- Bundled archival portraits use a fixed crop in the Sites runtime. */
 
 import { useEffect, useRef } from 'react';
-import { Cable, LoaderCircle, Send } from 'lucide-react';
+import { Cable, Download, LoaderCircle, Send } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
@@ -61,6 +61,7 @@ export function RoomMeetingScreen({
   onDraft,
   onSend,
   onInvite,
+  onDownloadMinutes,
   onEnd,
 }: {
   question: string;
@@ -80,6 +81,7 @@ export function RoomMeetingScreen({
   onDraft: (value: string) => void;
   onSend: () => void;
   onInvite: () => void;
+  onDownloadMinutes?: () => void;
   onEnd: () => void;
 }) {
   const positions =
@@ -224,7 +226,7 @@ export function RoomMeetingScreen({
         </section>
 
         <aside className="minutes-sheet flex min-h-[620px] min-w-0 flex-col bg-[#fbf9f5] text-[#171714] lg:min-h-0">
-          <div className="flex items-center justify-between border-b border-[#d7d0c4] px-5 py-4">
+          <div className="flex items-center justify-between gap-2 border-b border-[#d7d0c4] px-5 py-4">
             <div>
               <h2 className="font-serif text-2xl tracking-[-0.025em]">
                 Minutes
@@ -234,9 +236,15 @@ export function RoomMeetingScreen({
                 {transcript.length === 1 ? 'entry' : 'entries'}
               </p>
             </div>
-            <span className="text-xs text-[#68645c]">
-              {voice ? 'Gemini Live' : 'Text'}
-            </span>
+            {onDownloadMinutes && (
+              <Button
+                variant="outline"
+                onClick={onDownloadMinutes}
+                className="bg-transparent px-2 text-xs sm:text-sm"
+              >
+                <Download className="size-4" /> Download minutes
+              </Button>
+            )}
           </div>
 
           <div

@@ -5,8 +5,19 @@ class BoardMicrophone extends AudioWorkletProcessor {
   phase = 0;
   sum = 0;
   count = 0;
+  stopped = false;
+
+  constructor() {
+    super();
+    this.port.onmessage = ({ data }) => {
+      if (data === 'stop' || data?.type === 'stop') {
+        this.stopped = true;
+      }
+    };
+  }
 
   process(inputs) {
+    if (this.stopped) return false;
     const channel = inputs[0]?.[0];
     if (!channel) return true;
     for (const sample of channel) {

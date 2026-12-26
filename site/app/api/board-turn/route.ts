@@ -7,6 +7,7 @@ import {
   validateResult,
 } from '@/lib/meeting-request';
 import { env } from 'cloudflare:workers';
+import { after } from 'next/server';
 
 import { BOARD_MEMBERS } from '@/lib/board-data';
 import { openEveStream } from '@/lib/eve-stream';
@@ -132,8 +133,8 @@ async function retireSession(
 ) {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 5_000);
-  const request = (action: 'cancel' | 'reset', body?: string) =>
-    fetch(
+  const request = async (action: 'cancel' | 'reset', body?: string) => {
+    const response = await fetch(
       `${configuration.url}/eve/v1/session/${encodeURIComponent(sessionId)}/${action}`,
       {
         method: 'POST',
@@ -146,6 +147,8 @@ async function retireSession(
         signal: controller.signal,
       },
     );
+    await response.body?.cancel().catch(() => undefined);
+  };
 
   try {
     if (cancelFirst) await request('cancel');
@@ -160,6 +163,20 @@ async function retireSession(
     });
   } finally {
     clearTimeout(timeout);
+  }
+}
+
+function scheduleSessionRetirement(
+  configuration: NonNullable<ReturnType<typeof backendConfiguration>>,
+  sessionId: string,
+  cancelFirst: boolean,
+) {
+  const promise = retireSession(configuration, sessionId, cancelFirst);
+  try {
+    after(promise);
+    return Promise.resolve();
+  } catch {
+    return promise;
   }
 }
 
@@ -197,10 +214,13 @@ export async function POST(request: Request) {
 
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), TURN_TIMEOUT_MS);
+  const onAbort = () => controller.abort();
   let sessionId: string | undefined;
-  request.signal.addEventListener('abort', () => controller.abort(), {
-    once: true,
-  });
+  if (request.signal.aborted) {
+    controller.abort();
+  } else {
+    request.signal.addEventListener('abort', onAbort, { once: true });
+  }
 
   try {
     const sessionResponse = await fetch(`${configuration.url}/eve/v1/session`, {
@@ -216,6 +236,7 @@ export async function POST(request: Request) {
       signal: controller.signal,
     });
     if (!sessionResponse.ok) {
+      await sessionResponse.body?.cancel().catch(() => undefined);
       throw new Error('The Eve service rejected the request.');
     }
     const session = (await sessionResponse.json()) as { sessionId?: unknown };
@@ -241,14 +262,16 @@ export async function POST(request: Request) {
           : input.memberId!,
       ),
     );
-    await retireSession(configuration, sessionId, false);
+    await scheduleSessionRetirement(configuration, sessionId, false);
     return Response.json(
       { ok: true, result },
       { headers: { 'cache-control': 'no-store' } },
     );
   } catch (error) {
     const timedOut = controller.signal.aborted && !request.signal.aborted;
-    if (sessionId) await retireSession(configuration, sessionId, true);
+    if (sessionId) {
+      await scheduleSessionRetirement(configuration, sessionId, true);
+    }
     console.error('Live board turn failed', {
       capability: input.capability,
       memberId: input.memberId,
@@ -262,5 +285,6 @@ export async function POST(request: Request) {
     );
   } finally {
     clearTimeout(timeout);
+    request.signal.removeEventListener('abort', onAbort);
   }
 }

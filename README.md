@@ -1,29 +1,44 @@
-# The Best Board Meeting You’ve Ever Had
+# Boardroom
 
-Convene three to six AI advisers modeled on David Senra guests, chair a live board meeting, and leave with an executive readout.
+Bring a decision to three to six AI advisers, chair the meeting and download the minutes and readout. Refreshing clears the session.
 
-This is an ephemeral demo. Refresh starts a new session. There is no auth, database, or saved history.
+## Run the meeting app
 
-## Stack
+Start in `site/`. The repository root serves the Eve backend and redirects visitors to the published site.
 
-Next.js App Router, TypeScript, bun, Vercel eve, OpenAI GPT models (`gpt-5.6-luna` for board turns, `gpt-5.6-terra` for the secretary).
+```bash
+cd site
+bun install
+bun run dev
+```
 
-## Setup
+Open the local URL the server prints. Visit `/board` to choose advisers or `/board?sample=pricing` to try a brief about replacing a free plan with a 14-day trial. You can inspect either screen without a provider key.
+
+For voice, copy `.dev.vars.example` to `.dev.vars` inside `site/`, set `GEMINI_API_KEY` and restart the server. Use localhost or HTTPS for the microphone. See the [site guide](site/README.md) for text meetings, WebMCP guests and access controls. Keep credentials out of Git.
+
+### Test a meeting without API keys
+
+From `site/`, install Chromium once and run the browser tests. They build the site, start a local Worker and mock meeting providers.
+
+```bash
+bunx playwright install chromium
+bun run test:browser
+```
+
+## Check the backend
+
+From the repository root, use Node.js 24 or later and Bun. The `test` script runs Vitest. Plain `bun test` selects Bun’s own runner.
 
 ```bash
 bun install
-bun dev
+bun run test
+bun run typecheck
+bun run build
 ```
 
-Open http://localhost:3000. The app lands on **Choose your board**.
+## Local fal.ai image-to-video
 
-### Live board members
-
-Set `OPENAI_API_KEY` in the environment (local `.env.local` or Vercel project env). Without it, the app shows a setup banner and runs a deterministic mock so the room, orchestration, and WebMCP tools can still be tested.
-
-Do not commit secrets.
-
-### Local fal.ai image-to-video
+Run these optional video commands from the repository root.
 
 Create an **API**-scoped key at [fal.ai/dashboard/keys](https://fal.ai/dashboard/keys), then add it to the repository-root `.env.local`:
 
@@ -50,26 +65,3 @@ bun run video:generate -- --request-id <request-id>
 ```
 
 By default, the MP4 and its `.fal.json` request metadata are saved under `exports/fal-video/`. Existing MP4 files are never overwritten. Run `bun run video:generate -- --help` for every option.
-
-```bash
-bun test
-bun run typecheck
-bun run build
-```
-
-## Demo trio
-
-Search for Daniel Ek, DHH / David Heinemeier Hansson, and Lulu Cheng Meservey. Use **Use example decision**, then **Start Board Meeting**.
-
-## WebMCP
-
-The top-level page registers six site tools:
-
-- `inspect_board_meeting`
-- `join_board_meeting`
-- `contribute_to_board_meeting`
-- `address_board_member`
-- `request_board_synthesis`
-- `get_board_meeting_readout`
-
-**Invite your agent** copies a prompt. The joining agent supplies its own name. Guests cannot end the meeting.

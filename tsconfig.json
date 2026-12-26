@@ -30,5 +30,15 @@
     ".next/dev/types/**/*.ts",
     "**/*.mts"
   ],
-  "exclude": ["node_modules", "site", ".eve", ".output"]
+  "exclude": [
+    "node_modules",
+    "site",
+    ".eve",
+    ".output",
+    "teaser-video",
+    "exports",
+    "coverage",
+    "out",
+    "build"
+  ]
 }
